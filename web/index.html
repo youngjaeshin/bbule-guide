@@ -353,21 +353,29 @@ main{max-width:1200px;margin:0 auto;padding:16px;}
   border-radius:var(--radius);overflow:hidden;
   box-shadow:var(--shadow);margin-bottom:2px;
 }
-.art-col{border-right:1px solid var(--border-light);}
-.art-col:last-child{border-right:none}
+.art-grid.art-grid-flat{grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}
 .art-col-header{
   padding:5px 6px;font-size:0.7rem;font-weight:700;
   text-align:center;background:var(--bg);
-  border-bottom:1px solid var(--border);
+  border-bottom:1px solid var(--border);border-right:1px solid var(--border-light);
   color:var(--text-dim);letter-spacing:0.05em;
 }
+.art-grid-flat .art-col-header{grid-column:1/-1;border-right:none}
+.art-set-band{
+  grid-column:1/-1;padding:3px 8px;font-size:0.66rem;font-weight:700;
+  color:var(--accent);background:var(--bg);
+  border-bottom:1px solid var(--border-light);
+}
+.art-cell{border-right:1px solid var(--border-light);border-bottom:1px solid var(--border-light);min-width:0}
+.art-cell.empty{background:var(--bg);opacity:0.5}
+.art-col-header.last,.art-cell.last{border-right:none}
+.art-grid-flat .art-cell{border-right:1px solid var(--border-light)}
 .art-item{
   display:grid;grid-template-columns:44px 1fr;
-  gap:0;align-items:center;
-  border-bottom:1px solid var(--border-light);
+  gap:0;align-items:start;height:100%;
   cursor:pointer;transition:background 0.12s;min-height:44px;
 }
-.art-item:last-child{border-bottom:none}
+.art-part-m{display:none}
 .art-item:hover{background:var(--accent-light)}
 .art-img{
   width:44px;height:44px;object-fit:contain;padding:3px;
@@ -381,11 +389,18 @@ main{max-width:1200px;margin:0 auto;padding:16px;}
 }
 .art-item-info{padding:3px 5px;min-width:0;overflow:hidden}
 .art-item-name{font-size:0.72rem;font-weight:600;color:var(--text);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.art-item-effects{font-size:0.62rem;color:var(--text-dim);line-height:1.4}
-.art-eff-line{padding:1px 0;word-break:keep-all}
+.art-item-effects{font-size:0.68rem;color:var(--text-dim);line-height:1.45}
+.art-eff-line{padding:1px 0;word-break:keep-all;overflow-wrap:anywhere}
+.art-eff-cond{color:var(--accent);font-size:0.92em}
+.art-eff-sub-head{border-top:1px dashed var(--border);margin:4px 0 1px;padding-top:2px;font-size:0.9em;color:var(--text-muted)}
+.art-eff-line.art-eff-sub{color:var(--text-muted)}
 .art-item-set{font-size:0.58rem;color:var(--accent);font-weight:500}
 @media(max-width:640px){
-  .art-grid{grid-template-columns:1fr}
+  .art-grid,.art-grid.art-grid-flat{grid-template-columns:1fr}
+  .art-col-header{display:none}
+  .art-cell{border-right:none}
+  .art-cell.empty{display:none}
+  .art-part-m{display:inline}
   .art-img,.art-img-placeholder{width:44px;height:44px}
   .art-item{grid-template-columns:44px 1fr}
   .art-item-name{font-size:0.75rem}
@@ -1668,15 +1683,34 @@ function renderArt(){
         <span style="color:${clr}">${g}등급</span> <span>(${items.length}개)</span>
         <span class="arrow">▼</span>
       </div>
-      <div class="rank-body">
-        <div class="art-grid">`;
-    ART_PARTS.forEach(part=>{
-      const partItems=byPart[part]||[];
-      html+=`<div class="art-col">
-        <div class="art-col-header">${esc(part)} (${partItems.length})</div>`;
-      partItems.forEach(a=>{html+=artItemHTML(a);});
-      if(!partItems.length) html+=`<div style="padding:8px;text-align:center;font-size:0.7rem;color:var(--text-muted)">-</div>`;
-      html+=`</div>`;
+      <div class="rank-body">`;
+    // 부위 하나만 고르면 카드를 그냥 흘려 놓고, 전체면 4칸 (한 줄 = 한 세트, 줄 높이 = 그 줄에서 가장 긴 카드)
+    const parts=artPartFilter==='ALL'?ART_PARTS:[artPartFilter];
+    const flat=parts.length===1;
+    html+=`<div class="art-grid${flat?' art-grid-flat':''}">`;
+    parts.forEach((part,pi)=>{
+      html+=`<div class="art-col-header${pi===parts.length-1?' last':''}">${esc(part)} (${(byPart[part]||[]).length})</div>`;
+    });
+    const groups=[],setMap=new Map(),loose=[];
+    items.forEach(a=>{
+      if(!a.set_name){loose.push(a);return;}
+      if(!setMap.has(a.set_name)){const gr={name:a.set_name,items:[]};setMap.set(a.set_name,gr);groups.push(gr);}
+      setMap.get(a.set_name).items.push(a);
+    });
+    if(loose.length)groups.push({name:'',items:loose});
+    const showBand=!flat&&groups.some(gr=>gr.name);
+    groups.forEach(gr=>{
+      const cols=parts.map(p=>gr.items.filter(a=>(a.part_name||'기타')===p));
+      const n=Math.max(0,...cols.map(c=>c.length));
+      if(!n)return;
+      if(showBand)html+=`<div class="art-set-band">${gr.name?esc(gr.name)+' 세트':'세트 없음'}</div>`;
+      for(let r=0;r<n;r++){
+        cols.forEach((c,ci)=>{
+          const last=!flat&&ci===cols.length-1?' last':'';
+          if(c[r])html+=`<div class="art-cell${last}">${artItemHTML(c[r])}</div>`;
+          else if(!flat)html+=`<div class="art-cell empty${last}"></div>`;
+        });
+      }
     });
     html+=`</div></div></div>`;
   });
@@ -1687,34 +1721,29 @@ function renderArt(){
   });
 }
 
+// 조건 붙은 효과: 앞의 (○○ 장착시) · [세트] 부분만 색을 달리함
+function artEffSplit(e){
+  const d=e.description||'';
+  const raw=e.condition&&e.condition.raw_text;
+  if(raw&&d.startsWith(raw))return [raw,d.slice(raw.length).trim()];
+  const m=d.match(/^(\[[^\]]*\])\s*(.*)$/);
+  return m?[m[1],m[2]]:['',d];
+}
+function artEffLineHTML(e){
+  const [c,t]=artEffSplit(e);
+  return c?`<div class="art-eff-line"><span class="art-eff-cond">${esc(c)}</span> ${esc(t)}</div>`:`<div class="art-eff-line">${esc(t)}</div>`;
+}
+
 function artItemHTML(a){
   const effs=a.effects_resolved||[];
   let effectsHTML;
   if(!effs.length){
     effectsHTML='<div class="art-eff-line" style="color:var(--text-muted)">효과 미확인</div>';
-  }else if(a.grade==='유료'&&effs.length>4){
+  }else{
     const main=effs.filter(e=>!e.is_sub);
     const sub=effs.filter(e=>e.is_sub);
-    const lines=[];
-    // Main effects: pair 2 per line, last one solo (condition/set)
-    const lastM=main.length-1;
-    for(let i=0;i<lastM;i+=2){
-      if(i+1<lastM)lines.push(`<div class="art-eff-line">${esc(main[i].description)}, ${esc(main[i+1].description)}</div>`);
-      else lines.push(`<div class="art-eff-line">${esc(main[i].description)}</div>`);
-    }
-    if(lastM>=0)lines.push(`<div class="art-eff-line">${esc(main[lastM].description)}</div>`);
-    // Sub effects (보조옵션) with clear separator
-    if(sub.length){
-      lines.push(`<div style="border-top:1px dashed var(--text-muted);margin:4px 0 2px;opacity:0.4"></div>`);
-      lines.push(`<div class="art-eff-line" style="font-size:0.65rem;color:var(--text-muted);margin-bottom:1px">보조옵션</div>`);
-      for(let i=0;i<sub.length;i+=2){
-        if(i+1<sub.length)lines.push(`<div class="art-eff-line" style="font-size:0.75rem;color:var(--text-muted)">${esc(sub[i].description)}, ${esc(sub[i+1].description)}</div>`);
-        else lines.push(`<div class="art-eff-line" style="font-size:0.75rem;color:var(--text-muted)">${esc(sub[i].description)}</div>`);
-      }
-    }
-    effectsHTML=lines.join('');
-  }else{
-    effectsHTML=effs.map(e=>`<div class="art-eff-line">${esc(e.description)}</div>`).join('');
+    effectsHTML=main.map(artEffLineHTML).join('')
+      +(sub.length?`<div class="art-eff-sub-head">보조옵션</div>`+sub.map(e=>`<div class="art-eff-line art-eff-sub">${esc(e.description)}</div>`).join(''):'');
   }
   let imgHTML;
   if(a.icon!=null&&a.icon>=0){
@@ -1730,7 +1759,7 @@ function artItemHTML(a){
     <div style="display:contents">${imgHTML}</div>
     <div class="art-item-info">
       <div class="art-item-name" title="${esc(a.name)}">${esc(a.name)}</div>
-      ${a.set_name?`<div class="art-item-set">${esc(a.set_name)}</div>`:''}${a.testOnly?`<div class="art-item-set" style="color:var(--text-muted)">테스트 판</div>`:''}
+      <div class="art-item-set"><span class="art-part-m">${esc(a.part_name||'')}${a.set_name?' · ':''}</span>${a.set_name?esc(a.set_name):''}</div>${a.testOnly?`<div class="art-item-set" style="color:var(--text-muted)">테스트 판</div>`:''}
       <div class="art-item-effects">${effectsHTML}</div>
     </div>
   </div>`;
@@ -1771,19 +1800,11 @@ function openArtModal(idx){
         if(a.grade==='유료'&&effects.length>4){
           const main=effects.filter(e=>!e.is_sub);
           const sub=effects.filter(e=>e.is_sub);
-          const lines=[];const lastM=main.length-1;
-          for(let i=0;i<lastM;i+=2){
-            if(i+1<lastM)lines.push(`<div style="background:var(--bg);border-radius:6px;padding:8px 10px;margin-bottom:6px"><div style="font-size:0.85rem;color:var(--text-dim)">${esc(main[i].description)}, ${esc(main[i+1].description)}</div></div>`);
-            else lines.push(`<div style="background:var(--bg);border-radius:6px;padding:8px 10px;margin-bottom:6px"><div style="font-size:0.85rem;color:var(--text-dim)">${esc(main[i].description)}</div></div>`);
-          }
-          if(lastM>=0)lines.push(`<div style="background:var(--bg);border-radius:6px;padding:8px 10px;margin-bottom:6px"><div style="font-size:0.85rem;color:var(--text-dim)">${esc(main[lastM].description)}</div></div>`);
+          const lines=main.map(e=>`<div style="background:var(--bg);border-radius:6px;padding:8px 10px;margin-bottom:6px"><div style="font-size:0.85rem;color:var(--text-dim)">${esc(e.description)}</div></div>`);
           if(sub.length){
             lines.push(`<div style="border-top:1px dashed var(--text-muted);margin:10px 0 6px;opacity:0.4"></div>`);
             lines.push(`<div style="font-size:0.75rem;color:var(--text-muted);margin-bottom:6px">보조옵션</div>`);
-            for(let si=0;si<sub.length;si+=2){
-              if(si+1<sub.length)lines.push(`<div style="background:var(--bg);border-radius:6px;padding:6px 10px;margin-bottom:4px"><div style="font-size:0.8rem;color:var(--text-muted)">${esc(sub[si].description)}, ${esc(sub[si+1].description)}</div></div>`);
-              else lines.push(`<div style="background:var(--bg);border-radius:6px;padding:6px 10px;margin-bottom:4px"><div style="font-size:0.8rem;color:var(--text-muted)">${esc(sub[si].description)}</div></div>`);
-            }
+            sub.forEach(e=>lines.push(`<div style="background:var(--bg);border-radius:6px;padding:6px 10px;margin-bottom:4px"><div style="font-size:0.8rem;color:var(--text-muted)">${esc(e.description)}</div></div>`));
           }
           return lines.join('');
         }
