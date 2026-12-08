@@ -41,7 +41,7 @@
       "captured_at": "2026-11-02T07:53:45.556763+09:00",
       "effects_verified": true
     },
-    "captureStatus": "test_build_data",
+    "captureStatus": "game_data",
     "sourceRecords": [
       {
         "source_type": "game_screenshot",
@@ -53,10 +53,10 @@
       },
       {
         "source_type": "game_data",
-        "source_scope": "test_build values 1890 TEST_6"
+        "source_scope": "game_data values 1890 TEST_6"
       }
     ],
-    "testValues": "1890 TEST_6"
+    "gameValues": "1890"
   },
   {
     "index": 1,
@@ -3229,8 +3229,8 @@
   {
     "index": 54,
     "name": "고딕 플레이트",
-    "set_id": 1000,
-    "set_name": "",
+    "set_id": 57,
+    "set_name": "고딕",
     "icon": 74,
     "rank": 5,
     "grade": "S",
@@ -3306,8 +3306,8 @@
   {
     "index": 55,
     "name": "고딕 쉴드",
-    "set_id": 1000,
-    "set_name": "",
+    "set_id": 57,
+    "set_name": "고딕",
     "icon": 75,
     "rank": 5,
     "grade": "S",
@@ -3670,7 +3670,7 @@
         "is_sub": true
       }
     ],
-    "captureStatus": "test_build_data",
+    "captureStatus": "game_data",
     "sourceRecords": [
       {
         "source_type": "legacy_guide",
@@ -3678,10 +3678,10 @@
       },
       {
         "source_type": "game_data",
-        "source_scope": "test_build values 1890 TEST_6"
+        "source_scope": "game_data values 1890 TEST_6"
       }
     ],
-    "testValues": "1890 TEST_6"
+    "gameValues": "1890"
   },
   {
     "index": 59,
@@ -3782,7 +3782,7 @@
         "is_sub": true
       }
     ],
-    "captureStatus": "test_build_data",
+    "captureStatus": "game_data",
     "sourceRecords": [
       {
         "source_type": "legacy_guide",
@@ -3790,10 +3790,10 @@
       },
       {
         "source_type": "game_data",
-        "source_scope": "test_build values 1890 TEST_6"
+        "source_scope": "game_data values 1890 TEST_6"
       }
     ],
-    "testValues": "1890 TEST_6"
+    "gameValues": "1890"
   },
   {
     "index": 60,
@@ -11633,7 +11633,7 @@
   {
     "index": 168,
     "name": "물소가죽 투구",
-    "set_id": 1001,
+    "set_id": 0,
     "set_name": "",
     "icon": 168,
     "rank": 2,
@@ -11699,7 +11699,7 @@
   {
     "index": 169,
     "name": "물소가죽 갑옷",
-    "set_id": 1001,
+    "set_id": 0,
     "set_name": "",
     "icon": 169,
     "rank": 2,
@@ -12653,7 +12653,7 @@
   {
     "index": 182,
     "name": "물소가죽 방패",
-    "set_id": 1001,
+    "set_id": 0,
     "set_name": "",
     "icon": 182,
     "rank": 2,
@@ -12719,8 +12719,8 @@
   {
     "index": 183,
     "name": "파이렛 후크",
-    "set_id": 1002,
-    "set_name": "",
+    "set_id": 58,
+    "set_name": "파이렛",
     "icon": 183,
     "rank": 6,
     "grade": "G",
@@ -12807,8 +12807,8 @@
   {
     "index": 184,
     "name": "파이렛 세일러 햇",
-    "set_id": 1002,
-    "set_name": "",
+    "set_id": 58,
+    "set_name": "파이렛",
     "icon": 184,
     "rank": 6,
     "grade": "G",
@@ -12902,8 +12902,8 @@
   {
     "index": 185,
     "name": "파이렛 플래그",
-    "set_id": 1002,
-    "set_name": "",
+    "set_id": 58,
+    "set_name": "파이렛",
     "icon": 185,
     "rank": 6,
     "grade": "G",
@@ -15315,8 +15315,8 @@
   {
     "index": 212,
     "name": "툼마스톤 플레이트",
-    "set_id": 1003,
-    "set_name": "",
+    "set_id": 59,
+    "set_name": "툼마스톤",
     "icon": 212,
     "rank": 6,
     "grade": "G",
@@ -15410,8 +15410,8 @@
   {
     "index": 213,
     "name": "툼마스톤 건틀릿",
-    "set_id": 1003,
-    "set_name": "",
+    "set_id": 59,
+    "set_name": "툼마스톤",
     "icon": 213,
     "rank": 6,
     "grade": "G",
@@ -15856,7 +15856,7 @@
       "captured_at": "2026-11-02T08:06:03.965805+09:00",
       "effects_verified": true
     },
-    "captureStatus": "test_build_data",
+    "captureStatus": "game_data",
     "sourceRecords": [
       {
         "source_type": "game_screenshot",
@@ -15868,10 +15868,10 @@
       },
       {
         "source_type": "game_data",
-        "source_scope": "test_build values 1890 TEST_6"
+        "source_scope": "game_data values 1890 TEST_6"
       }
     ],
-    "testValues": "1890 TEST_6"
+    "gameValues": "1890"
   },
   {
     "index": 218,
@@ -16499,7 +16499,7 @@
   {
     "index": 225,
     "name": "아이언플라토 사브레",
-    "set_id": 1004,
+    "set_id": 0,
     "set_name": "",
     "icon": 225,
     "rank": 7,
@@ -16756,8 +16756,8 @@
   {
     "index": 228,
     "name": "캡틴 리더쉽 햇",
-    "set_id": 0,
-    "set_name": "",
+    "set_id": 60,
+    "set_name": "캡틴",
     "icon": 228,
     "rank": 7,
     "grade": "X",
@@ -16999,7 +16999,7 @@
   {
     "index": 231,
     "name": "아이언플라토 플레이트",
-    "set_id": 1004,
+    "set_id": 0,
     "set_name": "",
     "icon": 231,
     "rank": 7,
@@ -17094,7 +17094,7 @@
   {
     "index": 232,
     "name": "쉐이드 로브",
-    "set_id": 1005,
+    "set_id": 0,
     "set_name": "",
     "icon": 232,
     "rank": 7,
@@ -17262,7 +17262,7 @@
       "captured_at": "2026-11-02T08:04:17.524639+09:00",
       "effects_verified": true
     },
-    "captureStatus": "test_build_data",
+    "captureStatus": "game_data",
     "sourceRecords": [
       {
         "source_type": "game_screenshot",
@@ -17274,15 +17274,15 @@
       },
       {
         "source_type": "game_data",
-        "source_scope": "test_build values 1890 TEST_6"
+        "source_scope": "game_data values 1890 TEST_6"
       }
     ],
-    "testValues": "1890 TEST_6"
+    "gameValues": "1890"
   },
   {
     "index": 234,
     "name": "쉐이드 핸드 클로우",
-    "set_id": 1005,
+    "set_id": 0,
     "set_name": "",
     "icon": 234,
     "rank": 7,
@@ -18616,7 +18616,7 @@
   {
     "index": 249,
     "name": "벤젼스 플레임 블레이드",
-    "set_id": 1006,
+    "set_id": 0,
     "set_name": "",
     "icon": 249,
     "rank": 8,
@@ -18704,7 +18704,7 @@
   {
     "index": 250,
     "name": "프로스트 엣지",
-    "set_id": 1006,
+    "set_id": 0,
     "set_name": "",
     "icon": 250,
     "rank": 8,
@@ -19130,7 +19130,7 @@
   {
     "index": 255,
     "name": "드래곤 스케일 아머",
-    "set_id": 1008,
+    "set_id": 0,
     "set_name": "",
     "icon": 255,
     "rank": 8,
@@ -19554,7 +19554,7 @@
       "captured_at": "2026-11-02T08:07:13.546075+09:00",
       "effects_verified": true
     },
-    "captureStatus": "test_build_data",
+    "captureStatus": "game_data",
     "sourceRecords": [
       {
         "source_type": "game_screenshot",
@@ -19566,10 +19566,10 @@
       },
       {
         "source_type": "game_data",
-        "source_scope": "test_build values 1890 TEST_6"
+        "source_scope": "game_data values 1890 TEST_6"
       }
     ],
-    "testValues": "1890 TEST_6"
+    "gameValues": "1890"
   },
   {
     "index": 260,
@@ -22248,7 +22248,7 @@
       "captured_at": "2026-11-02T08:07:35.133257+09:00",
       "effects_verified": true
     },
-    "captureStatus": "test_build_data",
+    "captureStatus": "game_data",
     "sourceRecords": [
       {
         "source_type": "game_screenshot",
@@ -22260,10 +22260,10 @@
       },
       {
         "source_type": "game_data",
-        "source_scope": "test_build values 1890 TEST_6"
+        "source_scope": "game_data values 1890 TEST_6"
       }
     ],
-    "testValues": "1890 TEST_6"
+    "gameValues": "1890"
   },
   {
     "index": 298,
@@ -22715,7 +22715,7 @@
   {
     "index": 303,
     "name": "랜트브룩 프로텍터 아머",
-    "set_id": 1007,
+    "set_id": 0,
     "set_name": "",
     "icon": 300,
     "rank": 8,
@@ -23192,7 +23192,7 @@
   {
     "index": 308,
     "name": "랜트브룩 프로텍터 스피어",
-    "set_id": 1007,
+    "set_id": 0,
     "set_name": "",
     "icon": 308,
     "rank": 8,
@@ -24041,7 +24041,7 @@
   {
     "index": 317,
     "name": "드래곤 게이즈 스워드",
-    "set_id": 1008,
+    "set_id": 0,
     "set_name": "",
     "icon": 317,
     "rank": 8,
@@ -24613,7 +24613,7 @@
       "captured_at": "2026-11-02T08:01:00.619317+09:00",
       "effects_verified": true
     },
-    "captureStatus": "test_build_data",
+    "captureStatus": "game_data",
     "sourceRecords": [
       {
         "source_type": "game_screenshot",
@@ -24625,10 +24625,10 @@
       },
       {
         "source_type": "game_data",
-        "source_scope": "test_build values 1890 TEST_6"
+        "source_scope": "game_data values 1890 TEST_6"
       }
     ],
-    "testValues": "1890 TEST_6"
+    "gameValues": "1890"
   },
   {
     "index": 325,
@@ -26874,7 +26874,7 @@
   {
     "index": 349,
     "name": "센티널 롱 스피어",
-    "set_id": 1009,
+    "set_id": 0,
     "set_name": "",
     "icon": 349,
     "rank": 9,
@@ -26962,7 +26962,7 @@
   {
     "index": 350,
     "name": "센티널 스틸 쉴드",
-    "set_id": 1009,
+    "set_id": 0,
     "set_name": "",
     "icon": 350,
     "rank": 9,
@@ -27050,7 +27050,7 @@
   {
     "index": 351,
     "name": "디시즈드 블랙 아머",
-    "set_id": 1010,
+    "set_id": 0,
     "set_name": "",
     "icon": 351,
     "rank": 9,
@@ -27138,7 +27138,7 @@
   {
     "index": 352,
     "name": "디시즈드 클로우",
-    "set_id": 1010,
+    "set_id": 0,
     "set_name": "",
     "icon": 352,
     "rank": 9,
@@ -27233,7 +27233,7 @@
   {
     "index": 353,
     "name": "카오스 버서커 엑스",
-    "set_id": 1011,
+    "set_id": 0,
     "set_name": "",
     "icon": 353,
     "rank": 9,
@@ -27328,7 +27328,7 @@
   {
     "index": 354,
     "name": "카오스 크리스탈 아머",
-    "set_id": 1011,
+    "set_id": 0,
     "set_name": "",
     "icon": 354,
     "rank": 9,
@@ -27423,7 +27423,7 @@
   {
     "index": 355,
     "name": "몰튼 킹 크러쉬 해머",
-    "set_id": 1012,
+    "set_id": 0,
     "set_name": "",
     "icon": 355,
     "rank": 9,
@@ -27511,7 +27511,7 @@
   {
     "index": 356,
     "name": "몰튼 킹 헤비 스틸 헬름",
-    "set_id": 1012,
+    "set_id": 0,
     "set_name": "",
     "icon": 356,
     "rank": 9,
@@ -28301,7 +28301,7 @@
       "captured_at": "2026-11-02T08:10:16.051894+09:00",
       "effects_verified": true
     },
-    "captureStatus": "test_build_data",
+    "captureStatus": "game_data",
     "sourceRecords": [
       {
         "source_type": "game_screenshot",
@@ -28313,10 +28313,10 @@
       },
       {
         "source_type": "game_data",
-        "source_scope": "test_build values 1890 TEST_6"
+        "source_scope": "game_data values 1890 TEST_6"
       }
     ],
-    "testValues": "1890 TEST_6"
+    "gameValues": "1890"
   },
   {
     "index": 365,
@@ -28394,7 +28394,7 @@
       "captured_at": "2026-11-02T08:10:16.051894+09:00",
       "effects_verified": true
     },
-    "captureStatus": "test_build_data",
+    "captureStatus": "game_data",
     "sourceRecords": [
       {
         "source_type": "game_screenshot",
@@ -28406,10 +28406,10 @@
       },
       {
         "source_type": "game_data",
-        "source_scope": "test_build values 1890 TEST_6"
+        "source_scope": "game_data values 1890 TEST_6"
       }
     ],
-    "testValues": "1890 TEST_6"
+    "gameValues": "1890"
   },
   {
     "index": 366,
@@ -28487,7 +28487,7 @@
       "captured_at": "2026-11-02T08:10:16.051894+09:00",
       "effects_verified": true
     },
-    "captureStatus": "test_build_data",
+    "captureStatus": "game_data",
     "sourceRecords": [
       {
         "source_type": "game_screenshot",
@@ -28499,10 +28499,10 @@
       },
       {
         "source_type": "game_data",
-        "source_scope": "test_build values 1890 TEST_6"
+        "source_scope": "game_data values 1890 TEST_6"
       }
     ],
-    "testValues": "1890 TEST_6"
+    "gameValues": "1890"
   },
   {
     "index": 367,
@@ -28970,7 +28970,7 @@
   {
     "index": 374,
     "name": "음유시인의 악기",
-    "set_id": 1013,
+    "set_id": 0,
     "set_name": "",
     "icon": 374,
     "rank": 2,
@@ -29036,7 +29036,7 @@
   {
     "index": 375,
     "name": "음유시인의 모자",
-    "set_id": 1013,
+    "set_id": 0,
     "set_name": "",
     "icon": 375,
     "rank": 2,
@@ -29245,7 +29245,7 @@
   {
     "index": 378,
     "name": "헌터 보우",
-    "set_id": 1014,
+    "set_id": 0,
     "set_name": "",
     "icon": 378,
     "rank": 5,
@@ -29307,7 +29307,7 @@
       "captured_at": "2026-11-02T08:01:06.406960+09:00",
       "effects_verified": true
     },
-    "captureStatus": "test_build_data",
+    "captureStatus": "game_data",
     "sourceRecords": [
       {
         "source_type": "game_screenshot",
@@ -29319,15 +29319,15 @@
       },
       {
         "source_type": "game_data",
-        "source_scope": "test_build values 1890 TEST_6"
+        "source_scope": "game_data values 1890 TEST_6"
       }
     ],
-    "testValues": "1890 TEST_6"
+    "gameValues": "1890"
   },
   {
     "index": 379,
     "name": "헌터 햇",
-    "set_id": 1014,
+    "set_id": 0,
     "set_name": "",
     "icon": 379,
     "rank": 5,
@@ -29404,7 +29404,7 @@
   {
     "index": 380,
     "name": "네이처 크라운",
-    "set_id": 1015,
+    "set_id": 0,
     "set_name": "",
     "icon": 380,
     "rank": 6,
@@ -29499,7 +29499,7 @@
   {
     "index": 381,
     "name": "네이처 부츠",
-    "set_id": 1015,
+    "set_id": 0,
     "set_name": "",
     "icon": 381,
     "rank": 6,
@@ -29969,7 +29969,7 @@
   {
     "index": 387,
     "name": "헬 포지드 헬름",
-    "set_id": 1016,
+    "set_id": 0,
     "set_name": "",
     "icon": 387,
     "rank": 8,
@@ -30064,7 +30064,7 @@
   {
     "index": 388,
     "name": "헬 포지드 아머",
-    "set_id": 1016,
+    "set_id": 0,
     "set_name": "",
     "icon": 388,
     "rank": 8,
@@ -30557,7 +30557,7 @@
   {
     "index": 394,
     "name": "큐트 걸 스커트",
-    "set_id": 1017,
+    "set_id": 0,
     "set_name": "",
     "icon": 394,
     "rank": 4,
@@ -30799,7 +30799,7 @@
   {
     "index": 397,
     "name": "퍼리 코트",
-    "set_id": 1018,
+    "set_id": 0,
     "set_name": "",
     "icon": 397,
     "rank": 7,
@@ -30989,7 +30989,7 @@
   {
     "index": 399,
     "name": "인퍼널 본 플레이트",
-    "set_id": 1019,
+    "set_id": 0,
     "set_name": "",
     "icon": 399,
     "rank": 9,
@@ -31100,7 +31100,7 @@
   {
     "index": 400,
     "name": "큐트 걸 헤드드레스",
-    "set_id": 1017,
+    "set_id": 0,
     "set_name": "",
     "icon": 400,
     "rank": 4,
@@ -31177,7 +31177,7 @@
   {
     "index": 401,
     "name": "퍼리 바이저",
-    "set_id": 1018,
+    "set_id": 0,
     "set_name": "",
     "icon": 401,
     "rank": 7,
@@ -31272,7 +31272,7 @@
   {
     "index": 402,
     "name": "인퍼널 본 바이저",
-    "set_id": 1019,
+    "set_id": 0,
     "set_name": "",
     "icon": 402,
     "rank": 9,
@@ -34918,7 +34918,7 @@
       "captured_at": "2026-11-02T08:12:48.566535+09:00",
       "effects_verified": true
     },
-    "captureStatus": "test_build_data",
+    "captureStatus": "game_data",
     "sourceRecords": [
       {
         "source_type": "game_screenshot",
@@ -34930,10 +34930,10 @@
       },
       {
         "source_type": "game_data",
-        "source_scope": "test_build values 1890 TEST_6"
+        "source_scope": "game_data values 1890 TEST_6"
       }
     ],
-    "testValues": "1890 TEST_6"
+    "gameValues": "1890"
   },
   {
     "index": 443,
@@ -35287,7 +35287,7 @@
   {
     "index": 447,
     "name": "헬가드 스컬 브레이커",
-    "set_id": 1020,
+    "set_id": 0,
     "set_name": "",
     "icon": 447,
     "rank": 10,
@@ -35375,7 +35375,7 @@
   {
     "index": 448,
     "name": "헬가드 헤드기어",
-    "set_id": 1020,
+    "set_id": 0,
     "set_name": "",
     "icon": 448,
     "rank": 10,
@@ -35463,7 +35463,7 @@
   {
     "index": 449,
     "name": "아케인 메이지 플레이트",
-    "set_id": 1021,
+    "set_id": 0,
     "set_name": "",
     "icon": 449,
     "rank": 10,
@@ -35551,7 +35551,7 @@
   {
     "index": 450,
     "name": "아케인 타아지",
-    "set_id": 1021,
+    "set_id": 0,
     "set_name": "",
     "icon": 450,
     "rank": 10,
@@ -35639,7 +35639,7 @@
   {
     "index": 451,
     "name": "아포칼립스 엑스",
-    "set_id": 1022,
+    "set_id": 0,
     "set_name": "",
     "icon": 451,
     "rank": 10,
@@ -35724,7 +35724,7 @@
   {
     "index": 452,
     "name": "스토커 마스크",
-    "set_id": 1023,
+    "set_id": 0,
     "set_name": "",
     "icon": 452,
     "rank": 10,
@@ -35812,7 +35812,7 @@
   {
     "index": 453,
     "name": "아포칼립스 프로텍터",
-    "set_id": 1022,
+    "set_id": 0,
     "set_name": "",
     "icon": 453,
     "rank": 10,
@@ -35900,7 +35900,7 @@
   {
     "index": 454,
     "name": "스토커 쓰롯 커터",
-    "set_id": 1023,
+    "set_id": 0,
     "set_name": "",
     "icon": 454,
     "rank": 10,
@@ -39554,7 +39554,7 @@
       "captured_at": "2026-11-02T08:05:56.581550+09:00",
       "effects_verified": true
     },
-    "captureStatus": "test_build_data",
+    "captureStatus": "game_data",
     "sourceRecords": [
       {
         "source_type": "game_screenshot",
@@ -39566,10 +39566,10 @@
       },
       {
         "source_type": "game_data",
-        "source_scope": "test_build values 1890 TEST_6"
+        "source_scope": "game_data values 1890 TEST_6"
       }
     ],
-    "testValues": "1890 TEST_6"
+    "gameValues": "1890"
   },
   {
     "index": 496,
@@ -39741,7 +39741,7 @@
       "captured_at": "2026-11-02T08:08:48.889250+09:00",
       "effects_verified": true
     },
-    "captureStatus": "test_build_data",
+    "captureStatus": "game_data",
     "sourceRecords": [
       {
         "source_type": "game_screenshot",
@@ -39753,10 +39753,10 @@
       },
       {
         "source_type": "game_data",
-        "source_scope": "test_build values 1890 TEST_6"
+        "source_scope": "game_data values 1890 TEST_6"
       }
     ],
-    "testValues": "1890 TEST_6"
+    "gameValues": "1890"
   },
   {
     "index": 498,
@@ -39840,7 +39840,7 @@
       "captured_at": "2026-11-02T08:08:48.889250+09:00",
       "effects_verified": true
     },
-    "captureStatus": "test_build_data",
+    "captureStatus": "game_data",
     "sourceRecords": [
       {
         "source_type": "game_screenshot",
@@ -39852,10 +39852,10 @@
       },
       {
         "source_type": "game_data",
-        "source_scope": "test_build values 1890 TEST_6"
+        "source_scope": "game_data values 1890 TEST_6"
       }
     ],
-    "testValues": "1890 TEST_6"
+    "gameValues": "1890"
   },
   {
     "index": 499,
@@ -39939,7 +39939,7 @@
       "captured_at": "2026-11-02T08:08:56.508567+09:00",
       "effects_verified": true
     },
-    "captureStatus": "test_build_data",
+    "captureStatus": "game_data",
     "sourceRecords": [
       {
         "source_type": "game_screenshot",
@@ -39951,10 +39951,10 @@
       },
       {
         "source_type": "game_data",
-        "source_scope": "test_build values 1890 TEST_6"
+        "source_scope": "game_data values 1890 TEST_6"
       }
     ],
-    "testValues": "1890 TEST_6"
+    "gameValues": "1890"
   },
   {
     "index": 500,
@@ -40038,7 +40038,7 @@
       "captured_at": "2026-11-02T08:08:56.508567+09:00",
       "effects_verified": true
     },
-    "captureStatus": "test_build_data",
+    "captureStatus": "game_data",
     "sourceRecords": [
       {
         "source_type": "game_screenshot",
@@ -40050,10 +40050,10 @@
       },
       {
         "source_type": "game_data",
-        "source_scope": "test_build values 1890 TEST_6"
+        "source_scope": "game_data values 1890 TEST_6"
       }
     ],
-    "testValues": "1890 TEST_6"
+    "gameValues": "1890"
   },
   {
     "index": 501,
@@ -43193,7 +43193,7 @@
       "method": "color_normalized_maximum",
       "received_at": "2026-11-02"
     },
-    "captureStatus": "test_build_data",
+    "captureStatus": "game_data",
     "sourceRecords": [
       {
         "source_type": "game_screenshot",
@@ -43227,7 +43227,7 @@
       },
       {
         "source_type": "game_data",
-        "source_scope": "test_build values 1890 TEST_6"
+        "source_scope": "game_data values 1890 TEST_6"
       }
     ],
     "optionEvidence": [
@@ -43352,7 +43352,7 @@
         "status": "color_model_inference"
       }
     ],
-    "testValues": "1890 TEST_6"
+    "gameValues": "1890"
   },
   {
     "index": 535,
@@ -43997,7 +43997,7 @@
   {
     "index": 540,
     "name": "여포 갑옷",
-    "set_id": 1024,
+    "set_id": 0,
     "set_name": "",
     "icon": 500,
     "rank": 11,
@@ -44067,7 +44067,7 @@
       "method": "color_normalized_maximum",
       "received_at": "2026-11-02"
     },
-    "captureStatus": "test_build_data",
+    "captureStatus": "game_data",
     "sourceRecords": [
       {
         "source_type": "game_screenshot",
@@ -44092,7 +44092,7 @@
       },
       {
         "source_type": "game_data",
-        "source_scope": "test_build values 1890 TEST_6"
+        "source_scope": "game_data values 1890 TEST_6"
       }
     ],
     "optionEvidence": [
@@ -44157,7 +44157,7 @@
         "status": "color_model_inference"
       }
     ],
-    "testValues": "1890 TEST_6"
+    "gameValues": "1890"
   },
   {
     "index": 541,
@@ -45231,7 +45231,7 @@
   {
     "index": 551,
     "name": "여포 투구",
-    "set_id": 1024,
+    "set_id": 0,
     "set_name": "",
     "icon": 511,
     "rank": 11,
@@ -45642,7 +45642,7 @@
   {
     "index": 555,
     "name": "아너드 랜스",
-    "set_id": 1025,
+    "set_id": 0,
     "set_name": "",
     "icon": 515,
     "rank": 11,
@@ -45821,7 +45821,7 @@
   {
     "index": 556,
     "name": "아너드 랜서 바이저",
-    "set_id": 1025,
+    "set_id": 0,
     "set_name": "",
     "icon": 516,
     "rank": 11,
@@ -47008,14 +47008,14 @@
         }
       }
     ],
-    "captureStatus": "test_build_data",
-    "testOnly": "1890 TEST_6",
+    "captureStatus": "game_data",
     "sourceRecords": [
       {
         "source_type": "game_data",
-        "source_scope": "test_build 1890 TEST_6"
+        "source_scope": "game_data 1890"
       }
-    ]
+    ],
+    "addedIn": "1890"
   },
   {
     "index": 562,
@@ -47086,14 +47086,14 @@
         }
       }
     ],
-    "captureStatus": "test_build_data",
-    "testOnly": "1890 TEST_6",
+    "captureStatus": "game_data",
     "sourceRecords": [
       {
         "source_type": "game_data",
-        "source_scope": "test_build 1890 TEST_6"
+        "source_scope": "game_data 1890"
       }
-    ]
+    ],
+    "addedIn": "1890"
   },
   {
     "index": 563,
@@ -47164,14 +47164,14 @@
         }
       }
     ],
-    "captureStatus": "test_build_data",
-    "testOnly": "1890 TEST_6",
+    "captureStatus": "game_data",
     "sourceRecords": [
       {
         "source_type": "game_data",
-        "source_scope": "test_build 1890 TEST_6"
+        "source_scope": "game_data 1890"
       }
-    ]
+    ],
+    "addedIn": "1890"
   },
   {
     "index": 564,
@@ -47242,14 +47242,14 @@
         }
       }
     ],
-    "captureStatus": "test_build_data",
-    "testOnly": "1890 TEST_6",
+    "captureStatus": "game_data",
     "sourceRecords": [
       {
         "source_type": "game_data",
-        "source_scope": "test_build 1890 TEST_6"
+        "source_scope": "game_data 1890"
       }
-    ]
+    ],
+    "addedIn": "1890"
   },
   {
     "index": 565,
@@ -47319,14 +47319,14 @@
         }
       }
     ],
-    "captureStatus": "test_build_data",
-    "testOnly": "1890 TEST_6",
+    "captureStatus": "game_data",
     "sourceRecords": [
       {
         "source_type": "game_data",
-        "source_scope": "test_build 1890 TEST_6"
+        "source_scope": "game_data 1890"
       }
-    ]
+    ],
+    "addedIn": "1890"
   },
   {
     "index": 566,
@@ -47396,14 +47396,14 @@
         }
       }
     ],
-    "captureStatus": "test_build_data",
-    "testOnly": "1890 TEST_6",
+    "captureStatus": "game_data",
     "sourceRecords": [
       {
         "source_type": "game_data",
-        "source_scope": "test_build 1890 TEST_6"
+        "source_scope": "game_data 1890"
       }
-    ]
+    ],
+    "addedIn": "1890"
   },
   {
     "index": 567,
@@ -47473,14 +47473,14 @@
         }
       }
     ],
-    "captureStatus": "test_build_data",
-    "testOnly": "1890 TEST_6",
+    "captureStatus": "game_data",
     "sourceRecords": [
       {
         "source_type": "game_data",
-        "source_scope": "test_build 1890 TEST_6"
+        "source_scope": "game_data 1890"
       }
-    ]
+    ],
+    "addedIn": "1890"
   },
   {
     "index": 568,
@@ -47550,14 +47550,14 @@
         }
       }
     ],
-    "captureStatus": "test_build_data",
-    "testOnly": "1890 TEST_6",
+    "captureStatus": "game_data",
     "sourceRecords": [
       {
         "source_type": "game_data",
-        "source_scope": "test_build 1890 TEST_6"
+        "source_scope": "game_data 1890"
       }
-    ]
+    ],
+    "addedIn": "1890"
   },
   {
     "index": 569,
@@ -47627,14 +47627,14 @@
         }
       }
     ],
-    "captureStatus": "test_build_data",
-    "testOnly": "1890 TEST_6",
+    "captureStatus": "game_data",
     "sourceRecords": [
       {
         "source_type": "game_data",
-        "source_scope": "test_build 1890 TEST_6"
+        "source_scope": "game_data 1890"
       }
-    ]
+    ],
+    "addedIn": "1890"
   },
   {
     "index": 570,
@@ -47704,14 +47704,14 @@
         }
       }
     ],
-    "captureStatus": "test_build_data",
-    "testOnly": "1890 TEST_6",
+    "captureStatus": "game_data",
     "sourceRecords": [
       {
         "source_type": "game_data",
-        "source_scope": "test_build 1890 TEST_6"
+        "source_scope": "game_data 1890"
       }
-    ]
+    ],
+    "addedIn": "1890"
   },
   {
     "index": 571,
@@ -47781,14 +47781,14 @@
         }
       }
     ],
-    "captureStatus": "test_build_data",
-    "testOnly": "1890 TEST_6",
+    "captureStatus": "game_data",
     "sourceRecords": [
       {
         "source_type": "game_data",
-        "source_scope": "test_build 1890 TEST_6"
+        "source_scope": "game_data 1890"
       }
-    ]
+    ],
+    "addedIn": "1890"
   },
   {
     "index": 572,
@@ -47858,14 +47858,14 @@
         }
       }
     ],
-    "captureStatus": "test_build_data",
-    "testOnly": "1890 TEST_6",
+    "captureStatus": "game_data",
     "sourceRecords": [
       {
         "source_type": "game_data",
-        "source_scope": "test_build 1890 TEST_6"
+        "source_scope": "game_data 1890"
       }
-    ]
+    ],
+    "addedIn": "1890"
   },
   {
     "index": 573,
@@ -47936,14 +47936,14 @@
         }
       }
     ],
-    "captureStatus": "test_build_data",
-    "testOnly": "1890 TEST_6",
+    "captureStatus": "game_data",
     "sourceRecords": [
       {
         "source_type": "game_data",
-        "source_scope": "test_build 1890 TEST_6"
+        "source_scope": "game_data 1890"
       }
-    ]
+    ],
+    "addedIn": "1890"
   },
   {
     "index": 574,
@@ -48014,14 +48014,14 @@
         }
       }
     ],
-    "captureStatus": "test_build_data",
-    "testOnly": "1890 TEST_6",
+    "captureStatus": "game_data",
     "sourceRecords": [
       {
         "source_type": "game_data",
-        "source_scope": "test_build 1890 TEST_6"
+        "source_scope": "game_data 1890"
       }
-    ]
+    ],
+    "addedIn": "1890"
   },
   {
     "index": 575,
@@ -48091,19 +48091,19 @@
         }
       }
     ],
-    "captureStatus": "test_build_data",
-    "testOnly": "1890 TEST_6",
+    "captureStatus": "game_data",
     "sourceRecords": [
       {
         "source_type": "game_data",
-        "source_scope": "test_build 1890 TEST_6"
+        "source_scope": "game_data 1890"
       }
-    ]
+    ],
+    "addedIn": "1890"
   },
   {
     "index": 576,
     "name": "New툼마스톤 스워드",
-    "set_id": 1003,
+    "set_id": 59,
     "set_name": "툼마스톤",
     "icon": 528,
     "rank": 12,
@@ -48168,19 +48168,19 @@
         }
       }
     ],
-    "captureStatus": "test_build_data",
-    "testOnly": "1890 TEST_6",
+    "captureStatus": "game_data",
     "sourceRecords": [
       {
         "source_type": "game_data",
-        "source_scope": "test_build 1890 TEST_6"
+        "source_scope": "game_data 1890"
       }
-    ]
+    ],
+    "addedIn": "1890"
   },
   {
     "index": 577,
     "name": "New툼마스톤 바이저",
-    "set_id": 1003,
+    "set_id": 59,
     "set_name": "툼마스톤",
     "icon": 529,
     "rank": 12,
@@ -48245,19 +48245,19 @@
         }
       }
     ],
-    "captureStatus": "test_build_data",
-    "testOnly": "1890 TEST_6",
+    "captureStatus": "game_data",
     "sourceRecords": [
       {
         "source_type": "game_data",
-        "source_scope": "test_build 1890 TEST_6"
+        "source_scope": "game_data 1890"
       }
-    ]
+    ],
+    "addedIn": "1890"
   },
   {
     "index": 578,
     "name": "New툼마스톤 플레이트",
-    "set_id": 1003,
+    "set_id": 59,
     "set_name": "툼마스톤",
     "icon": 212,
     "rank": 12,
@@ -48322,19 +48322,19 @@
         }
       }
     ],
-    "captureStatus": "test_build_data",
-    "testOnly": "1890 TEST_6",
+    "captureStatus": "game_data",
     "sourceRecords": [
       {
         "source_type": "game_data",
-        "source_scope": "test_build 1890 TEST_6"
+        "source_scope": "game_data 1890"
       }
-    ]
+    ],
+    "addedIn": "1890"
   },
   {
     "index": 579,
     "name": "New툼마스톤 건틀릿",
-    "set_id": 1003,
+    "set_id": 59,
     "set_name": "툼마스톤",
     "icon": 213,
     "rank": 12,
@@ -48399,19 +48399,19 @@
         }
       }
     ],
-    "captureStatus": "test_build_data",
-    "testOnly": "1890 TEST_6",
+    "captureStatus": "game_data",
     "sourceRecords": [
       {
         "source_type": "game_data",
-        "source_scope": "test_build 1890 TEST_6"
+        "source_scope": "game_data 1890"
       }
-    ]
+    ],
+    "addedIn": "1890"
   },
   {
     "index": 580,
     "name": "New툼마스톤 대거",
-    "set_id": 1003,
+    "set_id": 59,
     "set_name": "툼마스톤",
     "icon": 530,
     "rank": 12,
@@ -48476,19 +48476,19 @@
         }
       }
     ],
-    "captureStatus": "test_build_data",
-    "testOnly": "1890 TEST_6",
+    "captureStatus": "game_data",
     "sourceRecords": [
       {
         "source_type": "game_data",
-        "source_scope": "test_build 1890 TEST_6"
+        "source_scope": "game_data 1890"
       }
-    ]
+    ],
+    "addedIn": "1890"
   },
   {
     "index": 581,
     "name": "New툼마스톤 로브",
-    "set_id": 1003,
+    "set_id": 59,
     "set_name": "툼마스톤",
     "icon": 531,
     "rank": 12,
@@ -48553,14 +48553,14 @@
         }
       }
     ],
-    "captureStatus": "test_build_data",
-    "testOnly": "1890 TEST_6",
+    "captureStatus": "game_data",
     "sourceRecords": [
       {
         "source_type": "game_data",
-        "source_scope": "test_build 1890 TEST_6"
+        "source_scope": "game_data 1890"
       }
-    ]
+    ],
+    "addedIn": "1890"
   },
   {
     "index": 582,
@@ -48623,19 +48623,19 @@
         "source_slot": 4
       }
     ],
-    "captureStatus": "test_build_data",
-    "testOnly": "1890 TEST_6",
+    "captureStatus": "game_data",
     "sourceRecords": [
       {
         "source_type": "game_data",
-        "source_scope": "test_build 1890 TEST_6"
+        "source_scope": "game_data 1890"
       }
-    ]
+    ],
+    "addedIn": "1890"
   },
   {
     "index": 583,
     "name": "New캡틴 플린트락",
-    "set_id": 1026,
+    "set_id": 60,
     "set_name": "캡틴",
     "icon": 535,
     "rank": 11,
@@ -48700,19 +48700,19 @@
         }
       }
     ],
-    "captureStatus": "test_build_data",
-    "testOnly": "1890 TEST_6",
+    "captureStatus": "game_data",
     "sourceRecords": [
       {
         "source_type": "game_data",
-        "source_scope": "test_build 1890 TEST_6"
+        "source_scope": "game_data 1890"
       }
-    ]
+    ],
+    "addedIn": "1890"
   },
   {
     "index": 584,
     "name": "New캡틴 리더쉽 햇",
-    "set_id": 1026,
+    "set_id": 60,
     "set_name": "캡틴",
     "icon": 228,
     "rank": 11,
@@ -48777,19 +48777,19 @@
         }
       }
     ],
-    "captureStatus": "test_build_data",
-    "testOnly": "1890 TEST_6",
+    "captureStatus": "game_data",
     "sourceRecords": [
       {
         "source_type": "game_data",
-        "source_scope": "test_build 1890 TEST_6"
+        "source_scope": "game_data 1890"
       }
-    ]
+    ],
+    "addedIn": "1890"
   },
   {
     "index": 585,
     "name": "New캡틴 레더 코트",
-    "set_id": 1026,
+    "set_id": 60,
     "set_name": "캡틴",
     "icon": 534,
     "rank": 11,
@@ -48854,19 +48854,19 @@
         }
       }
     ],
-    "captureStatus": "test_build_data",
-    "testOnly": "1890 TEST_6",
+    "captureStatus": "game_data",
     "sourceRecords": [
       {
         "source_type": "game_data",
-        "source_scope": "test_build 1890 TEST_6"
+        "source_scope": "game_data 1890"
       }
-    ]
+    ],
+    "addedIn": "1890"
   },
   {
     "index": 586,
     "name": "New캡틴 Q",
-    "set_id": 1026,
+    "set_id": 60,
     "set_name": "캡틴",
     "icon": 533,
     "rank": 11,
@@ -48924,14 +48924,14 @@
         "source_slot": 4
       }
     ],
-    "captureStatus": "test_build_data",
-    "testOnly": "1890 TEST_6",
+    "captureStatus": "game_data",
     "sourceRecords": [
       {
         "source_type": "game_data",
-        "source_scope": "test_build 1890 TEST_6"
+        "source_scope": "game_data 1890"
       }
-    ]
+    ],
+    "addedIn": "1890"
   },
   {
     "index": 587,
@@ -49001,14 +49001,14 @@
         }
       }
     ],
-    "captureStatus": "test_build_data",
-    "testOnly": "1890 TEST_6",
+    "captureStatus": "game_data",
     "sourceRecords": [
       {
         "source_type": "game_data",
-        "source_scope": "test_build 1890 TEST_6"
+        "source_scope": "game_data 1890"
       }
-    ]
+    ],
+    "addedIn": "1890"
   },
   {
     "index": 588,
@@ -49078,14 +49078,14 @@
         }
       }
     ],
-    "captureStatus": "test_build_data",
-    "testOnly": "1890 TEST_6",
+    "captureStatus": "game_data",
     "sourceRecords": [
       {
         "source_type": "game_data",
-        "source_scope": "test_build 1890 TEST_6"
+        "source_scope": "game_data 1890"
       }
-    ]
+    ],
+    "addedIn": "1890"
   },
   {
     "index": 589,
@@ -49155,14 +49155,14 @@
         }
       }
     ],
-    "captureStatus": "test_build_data",
-    "testOnly": "1890 TEST_6",
+    "captureStatus": "game_data",
     "sourceRecords": [
       {
         "source_type": "game_data",
-        "source_scope": "test_build 1890 TEST_6"
+        "source_scope": "game_data 1890"
       }
-    ]
+    ],
+    "addedIn": "1890"
   },
   {
     "index": 590,
@@ -49232,14 +49232,14 @@
         }
       }
     ],
-    "captureStatus": "test_build_data",
-    "testOnly": "1890 TEST_6",
+    "captureStatus": "game_data",
     "sourceRecords": [
       {
         "source_type": "game_data",
-        "source_scope": "test_build 1890 TEST_6"
+        "source_scope": "game_data 1890"
       }
-    ]
+    ],
+    "addedIn": "1890"
   },
   {
     "index": 591,
@@ -49309,14 +49309,14 @@
         }
       }
     ],
-    "captureStatus": "test_build_data",
-    "testOnly": "1890 TEST_6",
+    "captureStatus": "game_data",
     "sourceRecords": [
       {
         "source_type": "game_data",
-        "source_scope": "test_build 1890 TEST_6"
+        "source_scope": "game_data 1890"
       }
-    ]
+    ],
+    "addedIn": "1890"
   },
   {
     "index": 592,
@@ -49386,14 +49386,14 @@
         }
       }
     ],
-    "captureStatus": "test_build_data",
-    "testOnly": "1890 TEST_6",
+    "captureStatus": "game_data",
     "sourceRecords": [
       {
         "source_type": "game_data",
-        "source_scope": "test_build 1890 TEST_6"
+        "source_scope": "game_data 1890"
       }
-    ]
+    ],
+    "addedIn": "1890"
   },
   {
     "index": 593,
@@ -49456,14 +49456,14 @@
         "source_slot": 4
       }
     ],
-    "captureStatus": "test_build_data",
-    "testOnly": "1890 TEST_6",
+    "captureStatus": "game_data",
     "sourceRecords": [
       {
         "source_type": "game_data",
-        "source_scope": "test_build 1890 TEST_6"
+        "source_scope": "game_data 1890"
       }
-    ]
+    ],
+    "addedIn": "1890"
   },
   {
     "index": 594,
@@ -49483,7 +49483,7 @@
       1008
     ],
     "aEffect": [
-      -0.16,
+      -0.12,
       0.12,
       0.1,
       0.014
@@ -49493,9 +49493,9 @@
         "type_code": 50,
         "namespace": "artifact_aType",
         "type_name": "행운 확률",
-        "value": -0.16,
-        "value_display": "-16%",
-        "description": "행운 확률 -16%",
+        "value": -0.12,
+        "value_display": "-12%",
+        "description": "행운 확률 -12%",
         "source_slot": 1
       },
       {
@@ -49526,14 +49526,14 @@
         "source_slot": 4
       }
     ],
-    "captureStatus": "test_build_data",
-    "testOnly": "1890 TEST_6",
+    "captureStatus": "game_data",
     "sourceRecords": [
       {
         "source_type": "game_data",
-        "source_scope": "test_build 1890 TEST_6"
+        "source_scope": "game_data 1890"
       }
-    ]
+    ],
+    "addedIn": "1890"
   },
   {
     "index": 595,
@@ -49596,14 +49596,14 @@
         "source_slot": 4
       }
     ],
-    "captureStatus": "test_build_data",
-    "testOnly": "1890 TEST_6",
+    "captureStatus": "game_data",
     "sourceRecords": [
       {
         "source_type": "game_data",
-        "source_scope": "test_build 1890 TEST_6"
+        "source_scope": "game_data 1890"
       }
-    ]
+    ],
+    "addedIn": "1890"
   },
   {
     "index": 596,
@@ -49666,14 +49666,14 @@
         "source_slot": 4
       }
     ],
-    "captureStatus": "test_build_data",
-    "testOnly": "1890 TEST_6",
+    "captureStatus": "game_data",
     "sourceRecords": [
       {
         "source_type": "game_data",
-        "source_scope": "test_build 1890 TEST_6"
+        "source_scope": "game_data 1890"
       }
-    ]
+    ],
+    "addedIn": "1890"
   },
   {
     "index": 597,
@@ -49743,14 +49743,14 @@
         }
       }
     ],
-    "captureStatus": "test_build_data",
-    "testOnly": "1890 TEST_6",
+    "captureStatus": "game_data",
     "sourceRecords": [
       {
         "source_type": "game_data",
-        "source_scope": "test_build 1890 TEST_6"
+        "source_scope": "game_data 1890"
       }
-    ]
+    ],
+    "addedIn": "1890"
   },
   {
     "index": 598,
@@ -49820,14 +49820,14 @@
         }
       }
     ],
-    "captureStatus": "test_build_data",
-    "testOnly": "1890 TEST_6",
+    "captureStatus": "game_data",
     "sourceRecords": [
       {
         "source_type": "game_data",
-        "source_scope": "test_build 1890 TEST_6"
+        "source_scope": "game_data 1890"
       }
-    ]
+    ],
+    "addedIn": "1890"
   },
   {
     "index": 599,
@@ -49891,14 +49891,14 @@
         "source_slot": 4
       }
     ],
-    "captureStatus": "test_build_data",
-    "testOnly": "1890 TEST_6",
+    "captureStatus": "game_data",
     "sourceRecords": [
       {
         "source_type": "game_data",
-        "source_scope": "test_build 1890 TEST_6"
+        "source_scope": "game_data 1890"
       }
-    ]
+    ],
+    "addedIn": "1890"
   },
   {
     "index": 600,
@@ -49961,14 +49961,14 @@
         "source_slot": 4
       }
     ],
-    "captureStatus": "test_build_data",
-    "testOnly": "1890 TEST_6",
+    "captureStatus": "game_data",
     "sourceRecords": [
       {
         "source_type": "game_data",
-        "source_scope": "test_build 1890 TEST_6"
+        "source_scope": "game_data 1890"
       }
-    ]
+    ],
+    "addedIn": "1890"
   },
   {
     "index": 601,
@@ -50038,14 +50038,14 @@
         }
       }
     ],
-    "captureStatus": "test_build_data",
-    "testOnly": "1890 TEST_6",
+    "captureStatus": "game_data",
     "sourceRecords": [
       {
         "source_type": "game_data",
-        "source_scope": "test_build 1890 TEST_6"
+        "source_scope": "game_data 1890"
       }
-    ]
+    ],
+    "addedIn": "1890"
   },
   {
     "index": 602,
@@ -50115,14 +50115,14 @@
         }
       }
     ],
-    "captureStatus": "test_build_data",
-    "testOnly": "1890 TEST_6",
+    "captureStatus": "game_data",
     "sourceRecords": [
       {
         "source_type": "game_data",
-        "source_scope": "test_build 1890 TEST_6"
+        "source_scope": "game_data 1890"
       }
-    ]
+    ],
+    "addedIn": "1890"
   },
   {
     "index": 603,
@@ -50192,14 +50192,14 @@
         }
       }
     ],
-    "captureStatus": "test_build_data",
-    "testOnly": "1890 TEST_6",
+    "captureStatus": "game_data",
     "sourceRecords": [
       {
         "source_type": "game_data",
-        "source_scope": "test_build 1890 TEST_6"
+        "source_scope": "game_data 1890"
       }
-    ]
+    ],
+    "addedIn": "1890"
   },
   {
     "index": 604,
@@ -50269,14 +50269,14 @@
         }
       }
     ],
-    "captureStatus": "test_build_data",
-    "testOnly": "1890 TEST_6",
+    "captureStatus": "game_data",
     "sourceRecords": [
       {
         "source_type": "game_data",
-        "source_scope": "test_build 1890 TEST_6"
+        "source_scope": "game_data 1890"
       }
-    ]
+    ],
+    "addedIn": "1890"
   },
   {
     "index": 605,
@@ -50346,14 +50346,14 @@
         }
       }
     ],
-    "captureStatus": "test_build_data",
-    "testOnly": "1890 TEST_6",
+    "captureStatus": "game_data",
     "sourceRecords": [
       {
         "source_type": "game_data",
-        "source_scope": "test_build 1890 TEST_6"
+        "source_scope": "game_data 1890"
       }
-    ]
+    ],
+    "addedIn": "1890"
   },
   {
     "index": 606,
@@ -50423,14 +50423,14 @@
         }
       }
     ],
-    "captureStatus": "test_build_data",
-    "testOnly": "1890 TEST_6",
+    "captureStatus": "game_data",
     "sourceRecords": [
       {
         "source_type": "game_data",
-        "source_scope": "test_build 1890 TEST_6"
+        "source_scope": "game_data 1890"
       }
-    ]
+    ],
+    "addedIn": "1890"
   },
   {
     "index": 607,
@@ -50500,14 +50500,14 @@
         }
       }
     ],
-    "captureStatus": "test_build_data",
-    "testOnly": "1890 TEST_6",
+    "captureStatus": "game_data",
     "sourceRecords": [
       {
         "source_type": "game_data",
-        "source_scope": "test_build 1890 TEST_6"
+        "source_scope": "game_data 1890"
       }
-    ]
+    ],
+    "addedIn": "1890"
   },
   {
     "index": 608,
@@ -50577,14 +50577,14 @@
         }
       }
     ],
-    "captureStatus": "test_build_data",
-    "testOnly": "1890 TEST_6",
+    "captureStatus": "game_data",
     "sourceRecords": [
       {
         "source_type": "game_data",
-        "source_scope": "test_build 1890 TEST_6"
+        "source_scope": "game_data 1890"
       }
-    ]
+    ],
+    "addedIn": "1890"
   },
   {
     "index": 609,
@@ -50654,14 +50654,14 @@
         }
       }
     ],
-    "captureStatus": "test_build_data",
-    "testOnly": "1890 TEST_6",
+    "captureStatus": "game_data",
     "sourceRecords": [
       {
         "source_type": "game_data",
-        "source_scope": "test_build 1890 TEST_6"
+        "source_scope": "game_data 1890"
       }
-    ]
+    ],
+    "addedIn": "1890"
   },
   {
     "index": 610,
@@ -50731,13 +50731,229 @@
         }
       }
     ],
-    "captureStatus": "test_build_data",
-    "testOnly": "1890 TEST_6",
+    "captureStatus": "game_data",
     "sourceRecords": [
       {
         "source_type": "game_data",
-        "source_scope": "test_build 1890 TEST_6"
+        "source_scope": "game_data 1890"
       }
-    ]
+    ],
+    "addedIn": "1890"
+  },
+  {
+    "index": 611,
+    "name": "고딕 워 해머",
+    "set_id": 57,
+    "set_name": "고딕",
+    "icon": 561,
+    "rank": 5,
+    "grade": "S",
+    "dropTable": 5,
+    "part": 0,
+    "part_name": "무기",
+    "aType": [
+      33,
+      26,
+      3109
+    ],
+    "aEffect": [
+      0.02,
+      0.2,
+      0.2
+    ],
+    "effects_resolved": [
+      {
+        "type_code": 33,
+        "namespace": "artifact_aType",
+        "type_name": "모든 용병의 베이스 데미지",
+        "value": 0.02,
+        "value_display": "2%",
+        "description": "모든 용병의 베이스 데미지 +2%",
+        "source_slot": 1
+      },
+      {
+        "type_code": 26,
+        "namespace": "artifact_aType",
+        "type_name": "베이스 데미지",
+        "value": 0.2,
+        "value_display": "20%",
+        "description": "베이스 데미지 +20%",
+        "source_slot": 2
+      },
+      {
+        "type_code": 3109,
+        "namespace": "artifact_aType",
+        "type_name": "(고딕 세트 완성시) 추가 클릭 데미지",
+        "value": 0.2,
+        "value_display": "20%",
+        "description": "(고딕 세트 완성시) 추가 클릭 데미지 +20%",
+        "source_slot": 3,
+        "condition": {
+          "kind": "set_completed",
+          "value": "고딕",
+          "raw_text": "(고딕 세트 완성시)",
+          "operator": "complete_set",
+          "negated": false
+        }
+      }
+    ],
+    "captureStatus": "game_data",
+    "sourceRecords": [
+      {
+        "source_type": "game_data",
+        "source_scope": "game_data 1890"
+      }
+    ],
+    "addedIn": "1890"
+  },
+  {
+    "index": 612,
+    "name": "고딕 헬름",
+    "set_id": 57,
+    "set_name": "고딕",
+    "icon": 560,
+    "rank": 5,
+    "grade": "S",
+    "dropTable": 5,
+    "part": 1,
+    "part_name": "투구",
+    "aType": [
+      33,
+      26,
+      3110
+    ],
+    "aEffect": [
+      0.03,
+      0.1,
+      0.06
+    ],
+    "effects_resolved": [
+      {
+        "type_code": 33,
+        "namespace": "artifact_aType",
+        "type_name": "모든 용병의 베이스 데미지",
+        "value": 0.03,
+        "value_display": "3%",
+        "description": "모든 용병의 베이스 데미지 +3%",
+        "source_slot": 1
+      },
+      {
+        "type_code": 26,
+        "namespace": "artifact_aType",
+        "type_name": "베이스 데미지",
+        "value": 0.1,
+        "value_display": "10%",
+        "description": "베이스 데미지 +10%",
+        "source_slot": 2
+      },
+      {
+        "type_code": 3110,
+        "namespace": "artifact_aType",
+        "type_name": "(고딕 세트 완성시) 모든 용병의 추가 클릭 확률",
+        "value": 0.06,
+        "value_display": "6%",
+        "description": "(고딕 세트 완성시) 모든 용병의 추가 클릭 확률 +6%",
+        "source_slot": 3,
+        "condition": {
+          "kind": "set_completed",
+          "value": "고딕",
+          "raw_text": "(고딕 세트 완성시)",
+          "operator": "complete_set",
+          "negated": false
+        }
+      }
+    ],
+    "captureStatus": "game_data",
+    "sourceRecords": [
+      {
+        "source_type": "game_data",
+        "source_scope": "game_data 1890"
+      }
+    ],
+    "addedIn": "1890"
+  },
+  {
+    "index": 613,
+    "name": "파이렛 코트",
+    "set_id": 58,
+    "set_name": "파이렛",
+    "icon": 562,
+    "rank": 6,
+    "grade": "G",
+    "dropTable": 6,
+    "part": 2,
+    "part_name": "갑옷",
+    "aType": [
+      79,
+      55,
+      3111,
+      3112
+    ],
+    "aEffect": [
+      17.0,
+      4.5,
+      0.12,
+      0.24
+    ],
+    "effects_resolved": [
+      {
+        "type_code": 79,
+        "namespace": "artifact_aType",
+        "type_name": "성장 데미지",
+        "value": 17.0,
+        "value_display": "17",
+        "description": "성장 데미지 +17",
+        "source_slot": 1
+      },
+      {
+        "type_code": 55,
+        "namespace": "artifact_aType",
+        "type_name": "모든 용병의 성장 데미지",
+        "value": 4.5,
+        "value_display": "4.5",
+        "description": "모든 용병의 성장 데미지 +4.5",
+        "source_slot": 2
+      },
+      {
+        "type_code": 3111,
+        "namespace": "artifact_aType",
+        "type_name": "(파이렛 세트 완성시) 더블 어택 확률",
+        "value": 0.12,
+        "value_display": "12%",
+        "description": "(파이렛 세트 완성시) 더블 어택 확률 +12%",
+        "source_slot": 3,
+        "condition": {
+          "kind": "set_completed",
+          "value": "파이렛",
+          "raw_text": "(파이렛 세트 완성시)",
+          "operator": "complete_set",
+          "negated": false
+        }
+      },
+      {
+        "type_code": 3112,
+        "namespace": "artifact_aType",
+        "type_name": "(파이렛 세트 완성시) 즉시 공격 속도",
+        "value": 0.24,
+        "value_display": "24%",
+        "description": "(파이렛 세트 완성시) 즉시 공격 속도 +24%",
+        "source_slot": 4,
+        "condition": {
+          "kind": "set_completed",
+          "value": "파이렛",
+          "raw_text": "(파이렛 세트 완성시)",
+          "operator": "complete_set",
+          "negated": false
+        }
+      }
+    ],
+    "captureStatus": "game_data",
+    "sourceRecords": [
+      {
+        "source_type": "game_data",
+        "source_scope": "game_data 1890"
+      }
+    ],
+    "addedIn": "1890"
   }
 ]

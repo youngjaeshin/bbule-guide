@@ -4,7 +4,7 @@
 > APK 바이너리에서 추출한 데이터를 구조화하여 빠른 검색과 필터링이 가능합니다.
 
 **배포 URL**: https://bbule-guide.vercel.app
-**게임 버전**: v.1886a
+**게임 버전**: v.1890
 **가이드 버전**: v1.0
 
 ---
@@ -397,6 +397,6 @@ python3 -m http.server 8000 --directory web
 
 ---
 
-**Last Updated**: 2026-05-27
-**Game Version**: v.1886a
+**Last Updated**: 2026-12-08
+**Game Version**: v.1890
 **Guide Version**: v1.0

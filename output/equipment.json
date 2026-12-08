@@ -48002,7 +48002,7 @@
     "coefficient_0": 0.034,
     "coefficient_20": 0.204,
     "effect_unit": "%",
-    "effect_20_source": "apk_test_build",
+    "effect_20_source": "apk_game_data",
     "can_enhance": true,
     "specializedHeroes": [],
     "image": "images/equip-icon/544.png",
@@ -48010,9 +48010,9 @@
       "namespace": "equipment_mainType",
       "type_code": 22,
       "effect_key": "equipment_mainType:22",
-      "status": "apk_test_build"
+      "status": "apk_game_data"
     },
-    "testOnly": "1890 TEST_6"
+    "addedIn": "1890"
   },
   {
     "index": 545,
@@ -48054,7 +48054,7 @@
     "coefficient_0": 0.038,
     "coefficient_20": 0.228,
     "effect_unit": "%",
-    "effect_20_source": "apk_test_build",
+    "effect_20_source": "apk_game_data",
     "can_enhance": true,
     "specializedHeroes": [],
     "image": "images/equip-icon/545.png",
@@ -48062,9 +48062,9 @@
       "namespace": "equipment_mainType",
       "type_code": 22,
       "effect_key": "equipment_mainType:22",
-      "status": "apk_test_build"
+      "status": "apk_game_data"
     },
-    "testOnly": "1890 TEST_6"
+    "addedIn": "1890"
   },
   {
     "index": 546,
@@ -48106,7 +48106,7 @@
     "coefficient_0": 0.025,
     "coefficient_20": 0.15,
     "effect_unit": "%",
-    "effect_20_source": "apk_test_build",
+    "effect_20_source": "apk_game_data",
     "can_enhance": true,
     "specializedHeroes": [],
     "image": "images/equip-icon/546.png",
@@ -48114,9 +48114,9 @@
       "namespace": "equipment_mainType",
       "type_code": 23,
       "effect_key": "equipment_mainType:23",
-      "status": "apk_test_build"
+      "status": "apk_game_data"
     },
-    "testOnly": "1890 TEST_6"
+    "addedIn": "1890"
   },
   {
     "index": 547,
@@ -48158,7 +48158,7 @@
     "coefficient_0": 0.0008,
     "coefficient_20": 0.0048,
     "effect_unit": "%",
-    "effect_20_source": "apk_test_build",
+    "effect_20_source": "apk_game_data",
     "can_enhance": true,
     "specializedHeroes": [],
     "image": "images/equip-icon/548.png",
@@ -48166,9 +48166,9 @@
       "namespace": "equipment_mainType",
       "type_code": 1024,
       "effect_key": "equipment_mainType:1024",
-      "status": "apk_test_build"
+      "status": "apk_game_data"
     },
-    "testOnly": "1890 TEST_6"
+    "addedIn": "1890"
   },
   {
     "index": 548,
@@ -48210,7 +48210,7 @@
     "coefficient_0": 0.001,
     "coefficient_20": 0.006,
     "effect_unit": "%",
-    "effect_20_source": "apk_test_build",
+    "effect_20_source": "apk_game_data",
     "can_enhance": true,
     "specializedHeroes": [],
     "image": "images/equip-icon/549.png",
@@ -48218,9 +48218,9 @@
       "namespace": "equipment_mainType",
       "type_code": 1024,
       "effect_key": "equipment_mainType:1024",
-      "status": "apk_test_build"
+      "status": "apk_game_data"
     },
-    "testOnly": "1890 TEST_6"
+    "addedIn": "1890"
   },
   {
     "index": 549,
@@ -48262,7 +48262,7 @@
     "coefficient_0": 0.0012,
     "coefficient_20": 0.0072,
     "effect_unit": "%",
-    "effect_20_source": "apk_test_build",
+    "effect_20_source": "apk_game_data",
     "can_enhance": true,
     "specializedHeroes": [
       {
@@ -48275,9 +48275,9 @@
       "namespace": "equipment_mainType",
       "type_code": 1024,
       "effect_key": "equipment_mainType:1024",
-      "status": "apk_test_build"
+      "status": "apk_game_data"
     },
-    "testOnly": "1890 TEST_6"
+    "addedIn": "1890"
   },
   {
     "index": 550,
@@ -48319,7 +48319,7 @@
     "coefficient_0": 0.0014,
     "coefficient_20": 0.0084,
     "effect_unit": "%",
-    "effect_20_source": "apk_test_build",
+    "effect_20_source": "apk_game_data",
     "can_enhance": true,
     "specializedHeroes": [],
     "image": "images/equip-icon/547.png",
@@ -48327,9 +48327,9 @@
       "namespace": "equipment_mainType",
       "type_code": 1024,
       "effect_key": "equipment_mainType:1024",
-      "status": "apk_test_build"
+      "status": "apk_game_data"
     },
-    "testOnly": "1890 TEST_6"
+    "addedIn": "1890"
   },
   {
     "index": 551,
@@ -48371,7 +48371,7 @@
     "coefficient_0": 0.0016,
     "coefficient_20": 0.0096,
     "effect_unit": "%",
-    "effect_20_source": "apk_test_build",
+    "effect_20_source": "apk_game_data",
     "can_enhance": true,
     "specializedHeroes": [],
     "image": "images/equip-icon/551.png",
@@ -48379,9 +48379,9 @@
       "namespace": "equipment_mainType",
       "type_code": 1024,
       "effect_key": "equipment_mainType:1024",
-      "status": "apk_test_build"
+      "status": "apk_game_data"
     },
-    "testOnly": "1890 TEST_6"
+    "addedIn": "1890"
   },
   {
     "index": 552,
@@ -48423,7 +48423,7 @@
     "coefficient_0": 0.0018,
     "coefficient_20": 0.0108,
     "effect_unit": "%",
-    "effect_20_source": "apk_test_build",
+    "effect_20_source": "apk_game_data",
     "can_enhance": true,
     "specializedHeroes": [],
     "image": "images/equip-icon/550.png",
@@ -48431,9 +48431,9 @@
       "namespace": "equipment_mainType",
       "type_code": 1024,
       "effect_key": "equipment_mainType:1024",
-      "status": "apk_test_build"
+      "status": "apk_game_data"
     },
-    "testOnly": "1890 TEST_6"
+    "addedIn": "1890"
   },
   {
     "index": 553,
@@ -48475,7 +48475,7 @@
     "coefficient_0": 0.002,
     "coefficient_20": 0.012,
     "effect_unit": "%",
-    "effect_20_source": "apk_test_build",
+    "effect_20_source": "apk_game_data",
     "can_enhance": true,
     "specializedHeroes": [],
     "image": "images/equip-icon/553.png",
@@ -48483,9 +48483,9 @@
       "namespace": "equipment_mainType",
       "type_code": 539,
       "effect_key": "equipment_mainType:539",
-      "status": "apk_test_build"
+      "status": "apk_game_data"
     },
-    "testOnly": "1890 TEST_6"
+    "addedIn": "1890"
   },
   {
     "index": 554,
@@ -48527,7 +48527,7 @@
     "coefficient_0": 0.09,
     "coefficient_20": 0.09,
     "effect_unit": "%",
-    "effect_20_source": "apk_test_build",
+    "effect_20_source": "apk_game_data",
     "can_enhance": false,
     "specializedHeroes": [],
     "image": "images/equip-icon/554.png",
@@ -48535,9 +48535,9 @@
       "namespace": "equipment_mainType",
       "type_code": 16,
       "effect_key": "equipment_mainType:16",
-      "status": "apk_test_build"
+      "status": "apk_game_data"
     },
-    "testOnly": "1890 TEST_6"
+    "addedIn": "1890"
   },
   {
     "index": 555,
@@ -48579,7 +48579,7 @@
     "coefficient_0": 0.27,
     "coefficient_20": 0.27,
     "effect_unit": "%",
-    "effect_20_source": "apk_test_build",
+    "effect_20_source": "apk_game_data",
     "can_enhance": false,
     "specializedHeroes": [],
     "image": "images/equip-icon/555.png",
@@ -48587,9 +48587,9 @@
       "namespace": "equipment_mainType",
       "type_code": 6,
       "effect_key": "equipment_mainType:6",
-      "status": "apk_test_build"
+      "status": "apk_game_data"
     },
-    "testOnly": "1890 TEST_6"
+    "addedIn": "1890"
   },
   {
     "index": 556,
@@ -48631,7 +48631,7 @@
     "coefficient_0": 0.27,
     "coefficient_20": 0.27,
     "effect_unit": "%",
-    "effect_20_source": "apk_test_build",
+    "effect_20_source": "apk_game_data",
     "can_enhance": false,
     "specializedHeroes": [],
     "image": "images/equip-icon/556.png",
@@ -48639,9 +48639,9 @@
       "namespace": "equipment_mainType",
       "type_code": 27,
       "effect_key": "equipment_mainType:27",
-      "status": "apk_test_build"
+      "status": "apk_game_data"
     },
-    "testOnly": "1890 TEST_6"
+    "addedIn": "1890"
   },
   {
     "index": 557,
@@ -48683,7 +48683,7 @@
     "coefficient_0": 0.09,
     "coefficient_20": 0.09,
     "effect_unit": "%",
-    "effect_20_source": "apk_test_build",
+    "effect_20_source": "apk_game_data",
     "can_enhance": false,
     "specializedHeroes": [],
     "image": "images/equip-icon/557.png",
@@ -48691,9 +48691,9 @@
       "namespace": "equipment_mainType",
       "type_code": 77,
       "effect_key": "equipment_mainType:77",
-      "status": "apk_test_build"
+      "status": "apk_game_data"
     },
-    "testOnly": "1890 TEST_6"
+    "addedIn": "1890"
   },
   {
     "index": 558,
@@ -48735,7 +48735,7 @@
     "coefficient_0": 8.0,
     "coefficient_20": 8.0,
     "effect_unit": "%",
-    "effect_20_source": "apk_test_build",
+    "effect_20_source": "apk_game_data",
     "can_enhance": false,
     "specializedHeroes": [],
     "image": "images/equip-icon/558.png",
@@ -48743,9 +48743,9 @@
       "namespace": "equipment_mainType",
       "type_code": 0,
       "effect_key": "equipment_mainType:0",
-      "status": "apk_test_build"
+      "status": "apk_game_data"
     },
-    "testOnly": "1890 TEST_6"
+    "addedIn": "1890"
   },
   {
     "index": 559,
@@ -48787,7 +48787,7 @@
     "coefficient_0": 7.0,
     "coefficient_20": 7.0,
     "effect_unit": "%",
-    "effect_20_source": "apk_test_build",
+    "effect_20_source": "apk_game_data",
     "can_enhance": false,
     "specializedHeroes": [],
     "image": "images/equip-icon/559.png",
@@ -48795,9 +48795,9 @@
       "namespace": "equipment_mainType",
       "type_code": 3,
       "effect_key": "equipment_mainType:3",
-      "status": "apk_test_build"
+      "status": "apk_game_data"
     },
-    "testOnly": "1890 TEST_6"
+    "addedIn": "1890"
   },
   {
     "index": 560,
@@ -48839,7 +48839,7 @@
     "coefficient_0": 0.003,
     "coefficient_20": 0.018,
     "effect_unit": "%",
-    "effect_20_source": "apk_test_build",
+    "effect_20_source": "apk_game_data",
     "can_enhance": true,
     "specializedHeroes": [],
     "image": "images/equip-icon/560.png",
@@ -48847,9 +48847,9 @@
       "namespace": "equipment_mainType",
       "type_code": 1035,
       "effect_key": "equipment_mainType:1035",
-      "status": "apk_test_build"
+      "status": "apk_game_data"
     },
-    "testOnly": "1890 TEST_6"
+    "addedIn": "1890"
   },
   {
     "index": 561,
@@ -48891,7 +48891,7 @@
     "coefficient_0": 10000.0,
     "coefficient_20": 10000.0,
     "effect_unit": "",
-    "effect_20_source": "apk_test_build",
+    "effect_20_source": "apk_game_data",
     "can_enhance": false,
     "specializedHeroes": [],
     "image": "images/equip-icon/561.png",
@@ -48899,9 +48899,9 @@
       "namespace": "equipment_mainType",
       "type_code": 39,
       "effect_key": "equipment_mainType:39",
-      "status": "apk_test_build"
+      "status": "apk_game_data"
     },
-    "testOnly": "1890 TEST_6"
+    "addedIn": "1890"
   },
   {
     "index": 562,
@@ -48943,7 +48943,7 @@
     "coefficient_0": 0.07,
     "coefficient_20": 0.07,
     "effect_unit": "%",
-    "effect_20_source": "apk_test_build",
+    "effect_20_source": "apk_game_data",
     "can_enhance": false,
     "specializedHeroes": [],
     "image": "images/equip-icon/562.png",
@@ -48951,8 +48951,112 @@
       "namespace": "equipment_mainType",
       "type_code": 264,
       "effect_key": "equipment_mainType:264",
-      "status": "apk_test_build"
+      "status": "apk_game_data"
     },
-    "testOnly": "1890 TEST_6"
+    "addedIn": "1890"
+  },
+  {
+    "index": 563,
+    "name": "블랙 커피",
+    "grade": "B",
+    "icon": 563,
+    "mainType": 91,
+    "mainType_name": "추가 클릭 데미지",
+    "mainEffect": 0.04,
+    "mainEffect_display": 0.04,
+    "mainEffect_desc": "추가 클릭 데미지 +4%",
+    "effect_0": "추가 클릭 데미지 +4%",
+    "effect_20": "추가 클릭 데미지 +24%",
+    "effect_0_g": "",
+    "effect_20_g": "",
+    "rank": 564,
+    "specializedHero": [
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1
+    ],
+    "specializedEffect": 0.0,
+    "isAvailableG": false,
+    "cantPowerUp": false,
+    "specialized_names": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "apkSpecializedEffect": 0.0,
+    "effect_0_value": 4,
+    "effect_20_value": 24,
+    "coefficient_0": 0.04,
+    "coefficient_20": 0.24,
+    "effect_unit": "%",
+    "effect_20_source": "apk_game_data",
+    "can_enhance": true,
+    "specializedHeroes": [],
+    "image": "images/equip-icon/563.png",
+    "effectCode": {
+      "namespace": "equipment_mainType",
+      "type_code": 91,
+      "effect_key": "equipment_mainType:91",
+      "status": "apk_game_data"
+    },
+    "addedIn": "1890"
+  },
+  {
+    "index": 564,
+    "name": "브루탈 건틀렛",
+    "grade": "A",
+    "icon": 564,
+    "mainType": 91,
+    "mainType_name": "추가 클릭 데미지",
+    "mainEffect": 0.043,
+    "mainEffect_display": 0.043,
+    "mainEffect_desc": "추가 클릭 데미지 +4.3%",
+    "effect_0": "추가 클릭 데미지 +4.3%",
+    "effect_20": "추가 클릭 데미지 +25.8%",
+    "effect_0_g": "",
+    "effect_20_g": "",
+    "rank": 565,
+    "specializedHero": [
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1
+    ],
+    "specializedEffect": 0.0,
+    "isAvailableG": false,
+    "cantPowerUp": false,
+    "specialized_names": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "apkSpecializedEffect": 0.0,
+    "effect_0_value": 4.3,
+    "effect_20_value": 25.8,
+    "coefficient_0": 0.043,
+    "coefficient_20": 0.258,
+    "effect_unit": "%",
+    "effect_20_source": "apk_game_data",
+    "can_enhance": true,
+    "specializedHeroes": [],
+    "image": "images/equip-icon/564.png",
+    "effectCode": {
+      "namespace": "equipment_mainType",
+      "type_code": 91,
+      "effect_key": "equipment_mainType:91",
+      "status": "apk_game_data"
+    },
+    "addedIn": "1890"
   }
 ]

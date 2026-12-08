@@ -2,10 +2,10 @@
   "review_date": "2026-11-27",
   "method": "556명을 등급·ID 순서로 각각 읽고 1~5번 스킬 및 고용 패시브를 검토한 후 효과 위치를 직접 지정",
   "source_sha256": "ac549ea3e8875b5c8e9c3cae30355422558fb7ede6409e4a37de589607a2eb03",
-  "reviewed_mercenaries": 556,
-  "reviewed_skills": 2780,
-  "reviewed_effects": 5722,
-  "reviewed_hire_passives": 233,
+  "reviewed_mercenaries": 558,
+  "reviewed_skills": 2790,
+  "reviewed_effects": 5754,
+  "reviewed_hire_passives": 235,
   "profile_semantics": "해당 순수 편성에서 성립하는 피해 타입 제한·비교 조건을 가진 효과. 원문 조건과 추가 참전 조건을 함께 표시.",
   "mercenaries": [
     {
@@ -8314,6 +8314,46 @@
       "status": "individually_reviewed",
       "note": "1~5번 효과와 고용 패시브 확인. 편성에 따른 발동 제한 없음.",
       "effects": []
+    },
+    {
+      "id": -1006,
+      "key": "P/켄신",
+      "reviewed_slots": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "status": "individually_reviewed",
+      "note": "정식 1890 추가 (2026-12-08). 1~5번 효과와 고용 패시브 확인. 4번 마사무네 미장착 조건은 장비 조건이라 편성 제한 아님.",
+      "effects": []
+    },
+    {
+      "id": -1007,
+      "key": "O/소이치",
+      "reviewed_slots": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "status": "individually_reviewed",
+      "note": "정식 1890 추가 (2026-12-08). 5번 마법·카오스 모두 부재 시 즉시 공격 속도 40% 확인. 4번 켄신 참전 효과는 별도.",
+      "effects": [
+        {
+          "slot": 5,
+          "index": 2,
+          "rule_id": "no_magic_chaos",
+          "profiles": [
+            "pure_physical"
+          ],
+          "condition": "마법과 카오스 데미지가 모두 없을 때",
+          "expected_description": "마법과 카오스 데미지가 모두 없을 때 즉시 공격 속도 +40%",
+          "type_code": null
+        }
+      ]
     }
   ]
 }

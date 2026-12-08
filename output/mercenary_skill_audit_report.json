@@ -1,7 +1,7 @@
 {
   "summary": {
-    "same_name_compared": 2754,
-    "missing_candidate": 26,
+    "same_name_compared": 2731,
+    "missing_candidate": 0,
     "masked": 0,
     "malformed": 0,
     "unresolved": 0,
@@ -700,7 +700,7 @@
       "skill_id": 566,
       "skill": "행성파괴",
       "selection": "override",
-      "selected": "연타 불가 / 모든 마법 용병의 최종 데미지 +2%",
+      "selected": "연타 불가 / 모든 마법 용병의 최종 데미지 +2% / 영구적으로 모든 마법 용병의 최종 데미지 +1%",
       "candidates": [
         {
           "source": "mercenary_skills.json",
@@ -714,7 +714,7 @@
             1.0,
             0.025
           ],
-          "text": "데미지 +총 각성수 X +0.75% / 강타 배수 +1 / 적들의 둔화 효과 감소 +2.5%"
+          "text": "데미지 +총 각성수 X +0.5% / 강타 배수 +1 / 적들의 둔화 효과 감소 +2.5%"
         },
         {
           "source": "sub_slot_troops.json",
@@ -728,7 +728,7 @@
             0.02,
             0.0
           ],
-          "text": "연타 확률 -500% / 모든 마법 용병의 최종 데미지 +2%"
+          "text": "연타 불가 / 모든 마법 용병의 최종 데미지 +2%"
         }
       ]
     },
@@ -740,7 +740,7 @@
       "skill_id": 618,
       "skill": "남다른 우정",
       "selection": "override",
-      "selected": "클릭 데미지 +총 각성수 X +0.6% / 크릭서스 참전시 추가 클릭 데미지 +50%",
+      "selected": "클릭 데미지 +총 각성수 X +0.3% / 크릭서스 참전시 추가 클릭 데미지 +50%",
       "candidates": [
         {
           "source": "mercenary_skills.json",
@@ -754,7 +754,7 @@
             0.5,
             0.0
           ],
-          "text": "클릭 데미지 +총 각성수 X +0.6% / 크릭서스 참전시 추가 클릭 데미지 +50%"
+          "text": "클릭 데미지 +총 각성수 X +0.3% / 크릭서스 참전시 추가 클릭 데미지 +50%"
         },
         {
           "source": "mercenary_skills.json",
@@ -1613,240 +1613,5 @@
       ]
     }
   ],
-  "missing_candidate": [
-    {
-      "grade": "A",
-      "mercenary": "자이다",
-      "hero_id": 16,
-      "slot": 2,
-      "skill_id": 628,
-      "skill": "뿔레 조각의 진동",
-      "current": "뿔레조각 드랍 확률 +6%"
-    },
-    {
-      "grade": "S",
-      "mercenary": "히토미",
-      "hero_id": 218,
-      "slot": 5,
-      "skill_id": 334,
-      "skill": "히토미의 귀여움",
-      "current": "모든 혼합 용병의 연타 확률 +4%"
-    },
-    {
-      "grade": "B",
-      "mercenary": "헤라클레스",
-      "hero_id": 224,
-      "slot": 5,
-      "skill_id": 347,
-      "skill": "촉진된 진화+",
-      "current": "클릭 데미지 +200% / 추가 클릭 확률 +40% / 추가 클릭 데미지 +20%"
-    },
-    {
-      "grade": "A",
-      "mercenary": "블리야트",
-      "hero_id": 229,
-      "slot": 5,
-      "skill_id": 352,
-      "skill": "레드의 돌파력",
-      "current": "공격 무효화 관통 +8%"
-    },
-    {
-      "grade": "S",
-      "mercenary": "자이다",
-      "hero_id": 230,
-      "slot": 2,
-      "skill_id": 628,
-      "skill": "뿔레 조각의 진동",
-      "current": "뿔레조각 드랍 확률 +6%"
-    },
-    {
-      "grade": "S",
-      "mercenary": "페로키",
-      "hero_id": 231,
-      "slot": 4,
-      "skill_id": 628,
-      "skill": "뿔레 조각의 진동",
-      "current": "뿔레조각 드랍 확률 +6%"
-    },
-    {
-      "grade": "G",
-      "mercenary": "지이크트",
-      "hero_id": 242,
-      "slot": 2,
-      "skill_id": 628,
-      "skill": "뿔레 조각의 진동",
-      "current": "뿔레조각 드랍 확률 +6%"
-    },
-    {
-      "grade": "X",
-      "mercenary": "헬싱",
-      "hero_id": 259,
-      "slot": 4,
-      "skill_id": 427,
-      "skill": "스워드 오브 툼마",
-      "current": "매 공격시 적 체력 감소 +0.8% / 강타 배수 +1.7"
-    },
-    {
-      "grade": "G",
-      "mercenary": "세뇨르 페퍼",
-      "hero_id": 265,
-      "slot": 2,
-      "skill_id": 628,
-      "skill": "뿔레 조각의 진동",
-      "current": "뿔레조각 드랍 확률 +6%"
-    },
-    {
-      "grade": "X",
-      "mercenary": "조디악",
-      "hero_id": 310,
-      "slot": 1,
-      "skill_id": 553,
-      "skill": "선택적 진화",
-      "current": "없음"
-    },
-    {
-      "grade": "G",
-      "mercenary": "아오마루스",
-      "hero_id": 311,
-      "slot": 1,
-      "skill_id": 556,
-      "skill": "운 전파자",
-      "current": "없음"
-    },
-    {
-      "grade": "G",
-      "mercenary": "이로우",
-      "hero_id": 318,
-      "slot": 5,
-      "skill_id": 565,
-      "skill": "이로우의 이도류",
-      "current": "데미지 +총 각성수 X +0.5% / 강타 배수 +1.0 / 적들의 둔화 효과 감소 +2.5%"
-    },
-    {
-      "grade": "G",
-      "mercenary": "아바돈",
-      "hero_id": 331,
-      "slot": 1,
-      "skill_id": 610,
-      "skill": "아바돈의 꺼진 불꽃",
-      "current": "없음"
-    },
-    {
-      "grade": "H",
-      "mercenary": "랜달",
-      "hero_id": 332,
-      "slot": 1,
-      "skill_id": 612,
-      "skill": "사우스헤이븐을 위하여",
-      "current": "없음"
-    },
-    {
-      "grade": "H",
-      "mercenary": "시그미스",
-      "hero_id": 336,
-      "slot": 1,
-      "skill_id": 621,
-      "skill": "불의 성수",
-      "current": "데미지 편차 +40%"
-    },
-    {
-      "grade": "G",
-      "mercenary": "카메히메",
-      "hero_id": 360,
-      "slot": 1,
-      "skill_id": 678,
-      "skill": "남동생 카메히코",
-      "current": "없음"
-    },
-    {
-      "grade": "G",
-      "mercenary": "카메히메",
-      "hero_id": 360,
-      "slot": 2,
-      "skill_id": 628,
-      "skill": "뿔레 조각의 진동",
-      "current": "뿔레조각 드랍 확률 +6%"
-    },
-    {
-      "grade": "X",
-      "mercenary": "포에베",
-      "hero_id": 383,
-      "slot": 5,
-      "skill_id": 751,
-      "skill": "신탁",
-      "current": "모든 용병의 더블 어택 확률 +2% / 공격시 +8% 확률로 동료들의 다음 트리니티 공격을 강화 / 물리, 마법, 카오스 데미지가 모두 있을 때 적들의 부활 확률 감소 +3%"
-    },
-    {
-      "grade": "A",
-      "mercenary": "리크",
-      "hero_id": 387,
-      "slot": 2,
-      "skill_id": 628,
-      "skill": "뿔레 조각의 진동",
-      "current": "뿔레조각 드랍 확률 +6%"
-    },
-    {
-      "grade": "O",
-      "mercenary": "리크",
-      "hero_id": 388,
-      "slot": 2,
-      "skill_id": 628,
-      "skill": "뿔레 조각의 진동",
-      "current": "뿔레조각 드랍 확률 +6%"
-    },
-    {
-      "grade": "O",
-      "mercenary": "프로스트",
-      "hero_id": 409,
-      "slot": 3,
-      "skill_id": 628,
-      "skill": "뿔레 조각의 진동",
-      "current": "뿔레조각 드랍 확률 +6%"
-    },
-    {
-      "grade": "G",
-      "mercenary": "드로플렛",
-      "hero_id": 437,
-      "slot": 4,
-      "skill_id": 628,
-      "skill": "뿔레 조각의 진동",
-      "current": "뿔레조각 드랍 확률 +6%"
-    },
-    {
-      "grade": "X",
-      "mercenary": "마르셀루스",
-      "hero_id": 443,
-      "slot": 4,
-      "skill_id": 628,
-      "skill": "뿔레 조각의 진동",
-      "current": "뿔레조각 드랍 확률 +6%"
-    },
-    {
-      "grade": "E",
-      "mercenary": "푸시니아",
-      "hero_id": 517,
-      "slot": 1,
-      "skill_id": 1167,
-      "skill": "한푼만 주세요",
-      "current": "골드 획득량 +30% / 501 스테이지 이전 골드 획득량 +120%"
-    },
-    {
-      "grade": "E",
-      "mercenary": "푸시니아",
-      "hero_id": 517,
-      "slot": 2,
-      "skill_id": 1168,
-      "skill": "효과적 구걸법",
-      "current": "추가 데미지 +10000"
-    },
-    {
-      "grade": "E",
-      "mercenary": "푸시니아",
-      "hero_id": 517,
-      "slot": 5,
-      "skill_id": 1169,
-      "skill": "푸시니아의 작업복",
-      "current": "데미지 +200% / 모든 용병의 연타 확률 +2%"
-    }
-  ]
+  "missing_candidate": []
 }
