@@ -1568,7 +1568,7 @@ def extract_artifacts(data: bytes, name_map: list, strings: dict,
     # Part label mapping (confirmed: 0=무기, 1=투구, 2=갑옷, 3=보조)
     PART_LABELS = {0: '무기', 1: '투구', 2: '갑옷', 3: '보조'}
     # Rank → grade mapping (E D C B A S G X H O P Q 유료)
-    RANK_TO_GRADE = {0:'E', 1:'D', 2:'C', 3:'B', 4:'A', 5:'S', 6:'G', 7:'X', 8:'H', 9:'O', 10:'P', 11:'Q', 15:'유료'}
+    RANK_TO_GRADE = {0:'E', 1:'D', 2:'C', 3:'B', 4:'A', 5:'S', 6:'G', 7:'X', 8:'H', 9:'O', 10:'P', 11:'Q', 12:'R', 15:'유료'}
 
     def _g(lst, i, d=None):
         return lst[i] if i < len(lst) else d

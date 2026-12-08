@@ -148,8 +148,13 @@ def scan_all_table_fields(data: bytes) -> Dict[str, Dict[str, int]]:
     Returns dict mapping table_key -> {field_name: byte_offset}.
     """
     result = {}
+    prev = 0
     for tbl_key, first_fn, (s, e) in _TABLE_SCAN_DEFS:
-        off = _find_field_by_name(data, first_fn, s, e)
+        # Tables grow between game versions, so fixed byte ranges drift.
+        # Search in DB table order, starting after the previous table's first field.
+        off = _find_field_by_name(data, first_fn, prev, len(data))
+        if off >= 0:
+            prev = off + 1
         if off < 0:
             result[tbl_key] = {}
             continue
