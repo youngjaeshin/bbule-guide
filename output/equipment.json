@@ -277,7 +277,7 @@
   },
   {
     "index": 3,
-    "name": "대나무 피리",
+    "name": "행운의 대나무 피리",
     "grade": "D",
     "icon": 28,
     "mainType": 35,
@@ -2691,7 +2691,7 @@
       -1,
       -1
     ],
-    "specializedEffect": 5.0,
+    "specializedEffect": 3.0,
     "isAvailableG": false,
     "cantPowerUp": false,
     "specialized_names": [
@@ -2702,7 +2702,7 @@
       "",
       ""
     ],
-    "apkSpecializedEffect": 5.0,
+    "apkSpecializedEffect": 3.0,
     "effect_0_value": 54,
     "effect_20_value": 324,
     "coefficient_0": 0.54,
@@ -2713,7 +2713,7 @@
     "specializedHeroes": [
       {
         "name": "크릭서스",
-        "bonus": 500
+        "bonus": 300
       }
     ],
     "legacySpecializedTargets": [
@@ -4437,7 +4437,7 @@
     "effect_20": "클릭 데미지 +351%",
     "effect_0_g": "",
     "effect_20_g": "",
-    "mainEffectG": 0,
+    "mainEffectG": 1040522936,
     "rank": 49,
     "specializedHero": [
       27,
@@ -6466,7 +6466,7 @@
       -1,
       -1
     ],
-    "specializedEffect": 0.5,
+    "specializedEffect": 5.0,
     "isAvailableG": false,
     "cantPowerUp": false,
     "specialized_names": [
@@ -6477,7 +6477,7 @@
       "",
       ""
     ],
-    "apkSpecializedEffect": 0.5,
+    "apkSpecializedEffect": 5.0,
     "effect_0_value": 7,
     "effect_20_value": 42,
     "coefficient_0": 0.07,
@@ -6488,7 +6488,7 @@
     "specializedHeroes": [
       {
         "name": "오라키리야",
-        "bonus": 50
+        "bonus": 500
       }
     ],
     "legacySpecializedTargets": [
@@ -7550,7 +7550,7 @@
       -1,
       -1
     ],
-    "specializedEffect": 10.0,
+    "specializedEffect": 5.0,
     "isAvailableG": false,
     "cantPowerUp": false,
     "specialized_names": [
@@ -7561,7 +7561,7 @@
       "",
       ""
     ],
-    "apkSpecializedEffect": 10.0,
+    "apkSpecializedEffect": 5.0,
     "effect_0_value": 15,
     "effect_20_value": 90,
     "coefficient_0": 0.15,
@@ -7572,7 +7572,7 @@
     "specializedHeroes": [
       {
         "name": "크릭서스",
-        "bonus": 1000
+        "bonus": 500
       }
     ],
     "legacySpecializedTargets": [
@@ -10112,7 +10112,7 @@
       -1,
       -1
     ],
-    "specializedEffect": 3.5,
+    "specializedEffect": 2.5,
     "isAvailableG": false,
     "cantPowerUp": false,
     "specialized_names": [
@@ -10123,7 +10123,7 @@
       "",
       ""
     ],
-    "apkSpecializedEffect": 3.5,
+    "apkSpecializedEffect": 2.5,
     "effect_0_value": 18,
     "effect_20_value": 108,
     "coefficient_0": 0.18,
@@ -10134,7 +10134,7 @@
     "specializedHeroes": [
       {
         "name": "재거",
-        "bonus": 350
+        "bonus": 250
       }
     ],
     "legacySpecializedTargets": [
@@ -14042,7 +14042,7 @@
       -1,
       -1
     ],
-    "specializedEffect": 1.5,
+    "specializedEffect": 3.0,
     "isAvailableG": true,
     "cantPowerUp": false,
     "specialized_names": [
@@ -14053,7 +14053,7 @@
       "",
       ""
     ],
-    "apkSpecializedEffect": 1.5,
+    "apkSpecializedEffect": 3.0,
     "effect_0_value": 90,
     "effect_20_value": 540,
     "coefficient_0": 0.9,
@@ -14064,7 +14064,7 @@
     "specializedHeroes": [
       {
         "name": "이그레",
-        "bonus": 150
+        "bonus": 300
       }
     ],
     "legacySpecializedTargets": [
@@ -15857,14 +15857,14 @@
     "icon": 175,
     "mainType": 26,
     "mainType_name": "베이스 데미지",
-    "mainEffect": 0.008,
-    "mainEffect_display": 0.032,
-    "mainEffect_desc": "베이스 데미지 +3.2%",
-    "effect_0": "베이스 데미지 +3.2%",
-    "effect_20": "베이스 데미지 +19.2%",
-    "effect_0_g": "베이스 데미지 3%",
-    "effect_20_g": "베이스 데미지 18%",
-    "mainEffectG": 1008981770,
+    "mainEffect": 0.009,
+    "mainEffect_display": 0.036,
+    "mainEffect_desc": "베이스 데미지 +3.6%",
+    "effect_0": "베이스 데미지 +3.6%",
+    "effect_20": "베이스 데미지 +21.6%",
+    "effect_0_g": "베이스 데미지 3.6%",
+    "effect_20_g": "베이스 데미지 21.6%",
+    "mainEffectG": 1011129254,
     "rank": 174,
     "specializedHero": [
       -1,
@@ -15886,10 +15886,10 @@
       ""
     ],
     "apkSpecializedEffect": 0.0,
-    "effect_0_value": 3.2,
-    "effect_20_value": 19.2,
-    "coefficient_0": 0.032,
-    "coefficient_20": 0.192,
+    "effect_0_value": 3.6,
+    "effect_20_value": 21.6,
+    "coefficient_0": 0.036,
+    "coefficient_20": 0.216,
     "effect_unit": "%",
     "effect_20_source": "calculated_from_screen_0",
     "can_enhance": true,
@@ -19797,7 +19797,7 @@
       -1,
       -1
     ],
-    "specializedEffect": 6.0,
+    "specializedEffect": 2.0,
     "isAvailableG": false,
     "cantPowerUp": false,
     "specialized_names": [
@@ -19808,7 +19808,7 @@
       "",
       ""
     ],
-    "apkSpecializedEffect": 6.0,
+    "apkSpecializedEffect": 2.0,
     "effect_0_value": 25,
     "effect_20_value": 150,
     "coefficient_0": 0.25,
@@ -19819,7 +19819,7 @@
     "specializedHeroes": [
       {
         "name": "칼리아",
-        "bonus": 600
+        "bonus": 200
       }
     ],
     "legacySpecializedTargets": [
@@ -20582,7 +20582,7 @@
     "effect_20": "강타 배수 +2.64",
     "effect_0_g": "",
     "effect_20_g": "",
-    "mainEffectG": 0,
+    "mainEffectG": 1054951342,
     "rank": 227,
     "specializedHero": [
       -1,
@@ -22476,7 +22476,7 @@
       -1,
       -1
     ],
-    "specializedEffect": 0.4,
+    "specializedEffect": 1.44,
     "isAvailableG": false,
     "cantPowerUp": false,
     "specialized_names": [
@@ -22487,7 +22487,7 @@
       "",
       ""
     ],
-    "apkSpecializedEffect": 0.4,
+    "apkSpecializedEffect": 1.44,
     "effect_0_value": 5,
     "effect_20_value": 30,
     "coefficient_0": 5.0,
@@ -22498,7 +22498,7 @@
     "specializedHeroes": [
       {
         "name": "컴카이",
-        "bonus": 40
+        "bonus": 144
       }
     ],
     "legacySpecializedTargets": [
@@ -23445,7 +23445,7 @@
       -1,
       -1
     ],
-    "specializedEffect": 0.85,
+    "specializedEffect": 1.0,
     "isAvailableG": false,
     "cantPowerUp": false,
     "specialized_names": [
@@ -23456,7 +23456,7 @@
       "",
       ""
     ],
-    "apkSpecializedEffect": 0.85,
+    "apkSpecializedEffect": 1.0,
     "effect_0_value": 0.85,
     "effect_20_value": 5.1,
     "coefficient_0": 0.0085,
@@ -23467,7 +23467,7 @@
     "specializedHeroes": [
       {
         "name": "애라",
-        "bonus": 85
+        "bonus": 100
       }
     ],
     "legacySpecializedTargets": [
@@ -25728,7 +25728,7 @@
       -1,
       -1
     ],
-    "specializedEffect": 2.5,
+    "specializedEffect": 6.66,
     "isAvailableG": false,
     "cantPowerUp": false,
     "specialized_names": [
@@ -25739,7 +25739,7 @@
       "",
       ""
     ],
-    "apkSpecializedEffect": 2.5,
+    "apkSpecializedEffect": 6.66,
     "effect_0_value": 6,
     "effect_20_value": 36,
     "coefficient_0": 0.06,
@@ -25750,7 +25750,7 @@
     "specializedHeroes": [
       {
         "name": "크스트레스",
-        "bonus": 250
+        "bonus": 666
       }
     ],
     "legacySpecializedTargets": [
@@ -36736,7 +36736,7 @@
     "effect_20": "치명타 확률 +9%",
     "effect_0_g": "",
     "effect_20_g": "",
-    "mainEffectG": 1011129254,
+    "mainEffectG": 1014350479,
     "rank": 412,
     "specializedHero": [
       394,
@@ -36828,7 +36828,7 @@
     "effect_20": "치명타 확률 +10.2%",
     "effect_0_g": "",
     "effect_20_g": "",
-    "mainEffectG": 1013276738,
+    "mainEffectG": 1015759766,
     "rank": 413,
     "specializedHero": [
       398,
@@ -37796,7 +37796,7 @@
     "effect_20": "치명타 확률 +7.2%",
     "effect_0_g": "",
     "effect_20_g": "",
-    "mainEffectG": 1008981770,
+    "mainEffectG": 1011129254,
     "rank": 424,
     "specializedHero": [
       55,
@@ -37888,7 +37888,7 @@
     "effect_20": "치명타 확률 +7.8%",
     "effect_0_g": "",
     "effect_20_g": "",
-    "mainEffectG": 1010055512,
+    "mainEffectG": 1012202996,
     "rank": 425,
     "specializedHero": [
       427,
@@ -40947,7 +40947,7 @@
     "effect_20": "치명타 확률 +7.2%",
     "effect_0_g": "",
     "effect_20_g": "",
-    "mainEffectG": 1008981770,
+    "mainEffectG": 1011129254,
     "rank": 461,
     "specializedHero": [
       -1,
@@ -41028,7 +41028,7 @@
     "effect_20": "치명타 확률 +7.8%",
     "effect_0_g": "",
     "effect_20_g": "",
-    "mainEffectG": 1010055512,
+    "mainEffectG": 1012202996,
     "rank": 462,
     "specializedHero": [
       501,
@@ -41120,7 +41120,7 @@
     "effect_20": "치명타 확률 +9%",
     "effect_0_g": "",
     "effect_20_g": "",
-    "mainEffectG": 1011129254,
+    "mainEffectG": 1014350479,
     "rank": 463,
     "specializedHero": [
       -1,
@@ -41904,7 +41904,7 @@
     "effect_20": "치명타 확률 +6.6%",
     "effect_0_g": "",
     "effect_20_g": "",
-    "mainEffectG": 1007908028,
+    "mainEffectG": 1010055512,
     "rank": 472,
     "specializedHero": [
       149,
@@ -41996,7 +41996,7 @@
     "effect_20": "치명타 확률 +7.2%",
     "effect_0_g": "",
     "effect_20_g": "",
-    "mainEffectG": 1008981770,
+    "mainEffectG": 1011129254,
     "rank": 473,
     "specializedHero": [
       32,
@@ -42272,7 +42272,7 @@
     "effect_20": "치명타 확률 +5.4%",
     "effect_0_g": "",
     "effect_20_g": "",
-    "mainEffectG": 1006834287,
+    "mainEffectG": 1007908028,
     "rank": 476,
     "specializedHero": [
       508,
@@ -42364,7 +42364,7 @@
     "effect_20": "치명타 확률 +4.8%",
     "effect_0_g": "",
     "effect_20_g": "",
-    "mainEffectG": 1004888130,
+    "mainEffectG": 1006834287,
     "rank": 477,
     "specializedHero": [
       265,
@@ -42640,7 +42640,7 @@
     "effect_20": "강화 불가 (기존 자료)",
     "effect_0_g": "",
     "effect_20_g": "",
-    "mainEffectG": 1067030938,
+    "mainEffectG": 1061997773,
     "rank": 480,
     "specializedHero": [
       -1,
@@ -42721,7 +42721,7 @@
     "effect_20": "강화 불가 (기존 자료)",
     "effect_0_g": "",
     "effect_20_g": "",
-    "mainEffectG": 1065353216,
+    "mainEffectG": 1060320051,
     "rank": 481,
     "specializedHero": [
       -1,
@@ -42802,7 +42802,7 @@
     "effect_20": "강화 불가 (기존 자료)",
     "effect_0_g": "",
     "effect_20_g": "",
-    "mainEffectG": 1047904911,
+    "mainEffectG": 1042536202,
     "rank": 482,
     "specializedHero": [
       -1,
@@ -42883,7 +42883,7 @@
     "effect_20": "강화 불가 (기존 자료)",
     "effect_0_g": "",
     "effect_20_g": "",
-    "mainEffectG": 1045220557,
+    "mainEffectG": 1041194025,
     "rank": 483,
     "specializedHero": [
       -1,
@@ -44617,7 +44617,7 @@
     "effect_20": "치명타 확률 +7.2%",
     "effect_0_g": "",
     "effect_20_g": "",
-    "mainEffectG": 1008981770,
+    "mainEffectG": 1011129254,
     "rank": 504,
     "specializedHero": [
       483,

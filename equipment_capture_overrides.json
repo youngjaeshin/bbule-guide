@@ -2446,10 +2446,10 @@
       "specializedHeroes": [
         {
           "name": "크릭서스",
-          "bonus": 500
+          "bonus": 300
         }
       ],
-      "specializedEffect": 5.0,
+      "specializedEffect": 3.0,
       "legacySpecializedTargets": [
         {
           "name": "크릭서스",
@@ -2491,6 +2491,15 @@
           "displayed_value": 324,
           "red_delta": 270
         }
+      },
+      "gameDataUpdate": {
+        "version": "1890",
+        "source": "game_data",
+        "date": "2026-12-08",
+        "fields": [
+          "specializedEffect",
+          "specializedHeroes.bonus"
+        ]
       }
     },
     "84": {
@@ -2759,7 +2768,7 @@
       }
     },
     "3": {
-      "name": "대나무 피리",
+      "name": "행운의 대나무 피리",
       "grade": "D",
       "mainType_name": "모든 용병의 추가 데미지",
       "mainEffect_display": 600.0,
@@ -2821,6 +2830,14 @@
           "displayed_value": 3600,
           "red_delta": 3000
         }
+      },
+      "gameDataUpdate": {
+        "version": "1890",
+        "source": "game_data",
+        "date": "2026-12-08",
+        "fields": [
+          "name"
+        ]
       }
     },
     "109": {
@@ -4330,10 +4347,10 @@
       "specializedHeroes": [
         {
           "name": "크릭서스",
-          "bonus": 1000
+          "bonus": 500
         }
       ],
-      "specializedEffect": 10.0,
+      "specializedEffect": 5.0,
       "legacySpecializedTargets": [
         {
           "name": "크릭서스",
@@ -4375,6 +4392,15 @@
           "displayed_value": 15,
           "red_delta": 0
         }
+      },
+      "gameDataUpdate": {
+        "version": "1890",
+        "source": "game_data",
+        "date": "2026-12-08",
+        "fields": [
+          "specializedEffect",
+          "specializedHeroes.bonus"
+        ]
       }
     },
     "37": {
@@ -4525,10 +4551,10 @@
       "specializedHeroes": [
         {
           "name": "재거",
-          "bonus": 350
+          "bonus": 250
         }
       ],
-      "specializedEffect": 3.5,
+      "specializedEffect": 2.5,
       "legacySpecializedTargets": [
         {
           "name": "재거",
@@ -4570,6 +4596,15 @@
           "displayed_value": 18,
           "red_delta": 0
         }
+      },
+      "gameDataUpdate": {
+        "version": "1890",
+        "source": "game_data",
+        "date": "2026-12-08",
+        "fields": [
+          "specializedEffect",
+          "specializedHeroes.bonus"
+        ]
       }
     },
     "9": {
@@ -16680,10 +16715,10 @@
       "specializedHeroes": [
         {
           "name": "오라키리야",
-          "bonus": 50
+          "bonus": 500
         }
       ],
-      "specializedEffect": 0.5,
+      "specializedEffect": 5.0,
       "legacySpecializedTargets": [
         {
           "name": "오라키리야",
@@ -16725,6 +16760,15 @@
           "displayed_value": 42,
           "red_delta": 35
         }
+      },
+      "gameDataUpdate": {
+        "version": "1890",
+        "source": "game_data",
+        "date": "2026-12-08",
+        "fields": [
+          "specializedEffect",
+          "specializedHeroes.bonus"
+        ]
       }
     },
     "171": {
@@ -17050,14 +17094,14 @@
       "name": "뿔레의 납골단지",
       "grade": "S",
       "mainType_name": "베이스 데미지",
-      "mainEffect_display": 0.032,
-      "mainEffect_desc": "베이스 데미지 +3.2%",
-      "effect_0": "베이스 데미지 +3.2%",
-      "effect_20": "베이스 데미지 +19.2%",
-      "effect_0_value": 3.2,
-      "effect_20_value": 19.2,
-      "coefficient_0": 0.032,
-      "coefficient_20": 0.192,
+      "mainEffect_display": 0.036,
+      "mainEffect_desc": "베이스 데미지 +3.6%",
+      "effect_0": "베이스 데미지 +3.6%",
+      "effect_20": "베이스 데미지 +21.6%",
+      "effect_0_value": 3.6,
+      "effect_20_value": 21.6,
+      "coefficient_0": 0.036,
+      "coefficient_20": 0.216,
       "effect_unit": "%",
       "effect_20_source": "calculated_from_screen_0",
       "can_enhance": true,
@@ -17099,7 +17143,15 @@
           "red_delta": 0.32
         }
       },
-      "gUpgradeSource": "existing_data_not_directly_captured"
+      "gUpgradeSource": "existing_data_not_directly_captured",
+      "gameDataUpdate": {
+        "version": "1890",
+        "source": "game_data",
+        "date": "2026-12-08",
+        "fields": [
+          "mainEffect"
+        ]
+      }
     },
     "67": {
       "name": "사티로스의 클로우",
@@ -18408,10 +18460,10 @@
       "specializedHeroes": [
         {
           "name": "이그레",
-          "bonus": 150
+          "bonus": 300
         }
       ],
-      "specializedEffect": 1.5,
+      "specializedEffect": 3.0,
       "legacySpecializedTargets": [
         {
           "name": "이그레",
@@ -18454,7 +18506,16 @@
           "red_delta": 9
         }
       },
-      "gUpgradeSource": "existing_data_not_directly_captured"
+      "gUpgradeSource": "existing_data_not_directly_captured",
+      "gameDataUpdate": {
+        "version": "1890",
+        "source": "game_data",
+        "date": "2026-12-08",
+        "fields": [
+          "specializedEffect",
+          "specializedHeroes.bonus"
+        ]
+      }
     },
     "159": {
       "name": "이모텝의 목걸이",
@@ -21677,10 +21738,10 @@
       "specializedHeroes": [
         {
           "name": "크스트레스",
-          "bonus": 250
+          "bonus": 666
         }
       ],
-      "specializedEffect": 2.5,
+      "specializedEffect": 6.66,
       "legacySpecializedTargets": [
         {
           "name": "크스트레스",
@@ -21722,6 +21783,15 @@
           "displayed_value": 36,
           "red_delta": 30
         }
+      },
+      "gameDataUpdate": {
+        "version": "1890",
+        "source": "game_data",
+        "date": "2026-12-08",
+        "fields": [
+          "specializedEffect",
+          "specializedHeroes.bonus"
+        ]
       }
     },
     "268": {
@@ -21796,10 +21866,10 @@
       "specializedHeroes": [
         {
           "name": "칼리아",
-          "bonus": 600
+          "bonus": 200
         }
       ],
-      "specializedEffect": 6.0,
+      "specializedEffect": 2.0,
       "legacySpecializedTargets": [
         {
           "name": "칼리아",
@@ -21841,6 +21911,15 @@
           "displayed_value": 150,
           "red_delta": 125
         }
+      },
+      "gameDataUpdate": {
+        "version": "1890",
+        "source": "game_data",
+        "date": "2026-12-08",
+        "fields": [
+          "specializedEffect",
+          "specializedHeroes.bonus"
+        ]
       }
     },
     "210": {
@@ -27819,10 +27898,10 @@
       "specializedHeroes": [
         {
           "name": "컴카이",
-          "bonus": 40
+          "bonus": 144
         }
       ],
-      "specializedEffect": 0.4,
+      "specializedEffect": 1.44,
       "legacySpecializedTargets": [
         {
           "name": "컴카이",
@@ -27864,6 +27943,15 @@
           "displayed_value": 5,
           "red_delta": 0
         }
+      },
+      "gameDataUpdate": {
+        "version": "1890",
+        "source": "game_data",
+        "date": "2026-12-08",
+        "fields": [
+          "specializedEffect",
+          "specializedHeroes.bonus"
+        ]
       }
     },
     "228": {
@@ -28695,10 +28783,10 @@
       "specializedHeroes": [
         {
           "name": "애라",
-          "bonus": 85
+          "bonus": 100
         }
       ],
-      "specializedEffect": 0.85,
+      "specializedEffect": 1.0,
       "legacySpecializedTargets": [
         {
           "name": "애라",
@@ -28740,6 +28828,15 @@
           "displayed_value": 0.85,
           "red_delta": 0
         }
+      },
+      "gameDataUpdate": {
+        "version": "1890",
+        "source": "game_data",
+        "date": "2026-12-08",
+        "fields": [
+          "specializedEffect",
+          "specializedHeroes.bonus"
+        ]
       }
     },
     "231": {
