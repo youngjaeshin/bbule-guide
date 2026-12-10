@@ -117189,7 +117189,7 @@
  },
  {
   "gameId": 556,
-  "idSource": "game_db_1890",
+  "idSource": "game_db_1891",
   "portrait": "",
   "race": "인간",
   "house": "없음",
@@ -117199,7 +117199,20 @@
   "damageType": "물리",
   "canG": true,
   "canAwaken": true,
-  "exclusiveItems": [],
+  "exclusiveItems": [
+   {
+    "name": "켄신의 장갑",
+    "effect": 100
+   },
+   {
+    "name": "켄신의 브레이서",
+    "effect": 444
+   },
+   {
+    "name": "마사무네",
+    "effect": 200
+   }
+  ],
   "id": -1006,
   "name": "켄신",
   "grade": "P",
@@ -117212,15 +117225,15 @@
     "gameSkillId": 1389,
     "이름": "살인의 기적",
     "설명": "켄신은 기적적으로 살인을 통해 더 나은 존재가 되었습니다.",
-    "효과": "기적 확률 +8% / 아이템 효과 증폭 +12% / 아티팩트 효과 증폭 +12% / 영구적으로 모든 용병의 치명타 배수 증폭 +1.2%",
-    "표시": "살인의 기적 / 기적 확률 +8% / 아이템 효과 증폭 +12% / 아티팩트 효과 증폭 +12% / 영구적으로 모든 용병의 치명타 배수 증폭 +1.2%",
+    "효과": "기적 확률 +10% / 아이템 효과 증폭 +12% / 아티팩트 효과 증폭 +12% / 영구적으로 모든 용병의 치명타 배수 증폭 +1.2%",
+    "표시": "살인의 기적 / 기적 확률 +10% / 아이템 효과 증폭 +12% / 아티팩트 효과 증폭 +12% / 영구적으로 모든 용병의 치명타 배수 증폭 +1.2%",
     "effectsResolved": [
      {
       "type_code": 1205,
       "type_name": "기적 확률",
-      "value": 0.08,
-      "value_display": "+8%",
-      "description": "기적 확률 +8%",
+      "value": 0.1,
+      "value_display": "+10%",
+      "description": "기적 확률 +10%",
       "mapping_status": "verified_existing_code",
       "effect_key": "game1890:P/켄신:1:1",
       "scope": "skill",
@@ -117310,8 +117323,8 @@
     "gameSkillId": 1394,
     "이름": "살인자의 미소",
     "설명": "진정으로 살인을 즐기는 자들은 전장에서 미소가 끊이지 않습니다.",
-    "효과": "봉인 무효화 확률 +12% / 공포 극복 확률 +8% / 개성이 잔인함인 용병의 행운 배수 +[잔인함] 용병 수 X 0.16",
-    "표시": "살인자의 미소 / 봉인 무효화 확률 +12% / 공포 극복 확률 +8% / 개성이 잔인함인 용병의 행운 배수 +[잔인함] 용병 수 X 0.16",
+    "효과": "봉인 무효화 확률 +12% / 공포 극복 확률 +8% / 개성이 잔인함인 용병의 행운 배수 +[잔인함] 용병 수 X 0.2",
+    "표시": "살인자의 미소 / 봉인 무효화 확률 +12% / 공포 극복 확률 +8% / 개성이 잔인함인 용병의 행운 배수 +[잔인함] 용병 수 X 0.2",
     "effectsResolved": [
      {
       "type_code": 1062,
@@ -117338,9 +117351,9 @@
      {
       "type_code": 589,
       "type_name": "개성이 잔인함인 용병의 행운 배수 +[잔인함] 용병 수 X",
-      "value": 0.16,
-      "value_display": "0.16",
-      "description": "개성이 잔인함인 용병의 행운 배수 +[잔인함] 용병 수 X 0.16",
+      "value": 0.2,
+      "value_display": "0.2",
+      "description": "개성이 잔인함인 용병의 행운 배수 +[잔인함] 용병 수 X 0.2",
       "mapping_status": "verified_existing_code",
       "effect_key": "game1890:P/켄신:3:3",
       "scope": "skill",
@@ -117353,8 +117366,8 @@
     "gameSkillId": 1392,
     "이름": "켄신의 이도류",
     "설명": "켄신이 수많은 적들을 베며 터득한 검술 입니다. 한손으로는 신속한 공격을 다른 한손으로는 치명적인 공격을 가합니다.",
-    "효과": "연타 확률 +28% / 같은 대상 일반 공격시 데미지 중첩 +0.6% / 마사무네 미장착시 치명타 확률과 치명타 딜레이 감소 +20%",
-    "표시": "켄신의 이도류 / 연타 확률 +28% / 같은 대상 일반 공격시 데미지 중첩 +0.6% / 마사무네 미장착시 치명타 확률과 치명타 딜레이 감소 +20%",
+    "효과": "연타 확률 +28% / 같은 대상 일반 공격시 데미지 중첩 +0.8% / 마사무네 장착시 연타 간격 감소 +7% / 마사무네 미장착시 치명타 확률과 치명타 딜레이 감소 +24%",
+    "표시": "켄신의 이도류 / 연타 확률 +28% / 같은 대상 일반 공격시 데미지 중첩 +0.8% / 마사무네 장착시 연타 간격 감소 +7% / 마사무네 미장착시 치명타 확률과 치명타 딜레이 감소 +24%",
     "effectsResolved": [
      {
       "type_code": 32,
@@ -117370,9 +117383,9 @@
      {
       "type_code": 193,
       "type_name": "같은 대상 일반 공격시 데미지 중첩",
-      "value": 0.006,
-      "value_display": "+0.6%",
-      "description": "같은 대상 일반 공격시 데미지 중첩 +0.6%",
+      "value": 0.008,
+      "value_display": "+0.8%",
+      "description": "같은 대상 일반 공격시 데미지 중첩 +0.8%",
       "mapping_status": "verified_existing_code",
       "effect_key": "game1890:P/켄신:4:2",
       "scope": "skill",
@@ -117380,12 +117393,25 @@
      },
      {
       "type_code": null,
-      "type_name": "마사무네 미장착시 치명타 확률과 치명타 딜레이 감소",
-      "value": 0.2,
-      "value_display": "+20%",
-      "description": "마사무네 미장착시 치명타 확률과 치명타 딜레이 감소 +20%",
+      "type_name": "마사무네 장착시 연타 간격 감소",
+      "value": 0.07,
+      "value_display": "+7%",
+      "description": "마사무네 장착시 연타 간격 감소 +7%",
       "mapping_status": "unmapped_new_effect",
+      "condition": "마사무네 장착시",
+      "game_code": 805,
       "effect_key": "game1890:P/켄신:4:3",
+      "scope": "skill",
+      "source_slot": 4
+     },
+     {
+      "type_code": null,
+      "type_name": "마사무네 미장착시 치명타 확률과 치명타 딜레이 감소",
+      "value": 0.24,
+      "value_display": "+24%",
+      "description": "마사무네 미장착시 치명타 확률과 치명타 딜레이 감소 +24%",
+      "mapping_status": "unmapped_new_effect",
+      "effect_key": "game1890:P/켄신:4:4",
       "condition": "마사무네 미장착시",
       "game_code": 805,
       "scope": "skill",
@@ -117398,15 +117424,15 @@
     "gameSkillId": 1393,
     "이름": "살인 본능+",
     "설명": "켄신은 머리로 생각하기 전에 몸이 본능적으로 반응하여 살인을 합니다.",
-    "효과": "공격 속도 +45% / 피격 지속시간 감소 +40% / 데미지 +총 각성수 X 0.4%",
-    "표시": "살인 본능+ / 공격 속도 +45% / 피격 지속시간 감소 +40% / 데미지 +총 각성수 X 0.4%",
+    "효과": "공격 속도 +60% / 피격 지속시간 감소 +40% / 데미지 +총 각성수 X 0.5%",
+    "표시": "살인 본능+ / 공격 속도 +60% / 피격 지속시간 감소 +40% / 데미지 +총 각성수 X 0.5%",
     "effectsResolved": [
      {
       "type_code": 9,
       "type_name": "공격 속도",
-      "value": 0.45,
-      "value_display": "+45%",
-      "description": "공격 속도 +45%",
+      "value": 0.6,
+      "value_display": "+60%",
+      "description": "공격 속도 +60%",
       "mapping_status": "verified_existing_code",
       "effect_key": "game1890:P/켄신:5:1",
       "scope": "skill",
@@ -117426,9 +117452,9 @@
      {
       "type_code": 119,
       "type_name": "데미지 +총 각성수 X",
-      "value": 0.004,
-      "value_display": "0.4%",
-      "description": "데미지 +총 각성수 X 0.4%",
+      "value": 0.005,
+      "value_display": "0.5%",
+      "description": "데미지 +총 각성수 X 0.5%",
       "mapping_status": "verified_existing_code",
       "effect_key": "game1890:P/켄신:5:3",
       "scope": "skill",
@@ -117454,10 +117480,10 @@
   ],
   "captureEvidence": {
    "source": "game_codex_screen_and_db",
-   "game_version": "v.1890a",
+   "game_version": "v.1891",
    "boost_factor": 1,
    "review": "visually_checked_original",
-   "note": "용병 도감(미보유, Lv0) 화면 + 정식 1890 게임 DB",
+   "note": "용병 도감(미보유, Lv0) 화면(v.1890a) + 정식 1891 게임 DB 값",
    "unmapped_codes_policy": "null_code_preserve_condition_exclude_from_numeric_effects"
   },
   "attackCooldown": 1.61,
@@ -117484,7 +117510,7 @@
  },
  {
   "gameId": 557,
-  "idSource": "game_db_1890",
+  "idSource": "game_db_1891",
   "portrait": "",
   "race": "인간",
   "house": "없음",
@@ -117494,7 +117520,12 @@
   "damageType": "물리",
   "canG": true,
   "canAwaken": true,
-  "exclusiveItems": [],
+  "exclusiveItems": [
+   {
+    "name": "루비 귀걸이",
+    "effect": 1200
+   }
+  ],
   "id": -1007,
   "name": "소이치",
   "grade": "O",
@@ -117507,8 +117538,8 @@
     "gameSkillId": 1390,
     "이름": "히토키리",
     "설명": "소이치의 검술은 너무 뛰어나 때로는 검을 휘두르지 않았는데도 적들이 베어지곤 합니다.",
-    "효과": "적들의 물리 저항력 감소 +6% / 적들의 반사 확률 감소 +4% / 즉시 공격 데미지 +40% / 영구적으로 즉시 공격 데미지 +3%",
-    "표시": "히토키리 / 적들의 물리 저항력 감소 +6% / 적들의 반사 확률 감소 +4% / 즉시 공격 데미지 +40% / 영구적으로 즉시 공격 데미지 +3%",
+    "효과": "적들의 물리 저항력 감소 +6% / 적들의 무력화 효과 감소 +5% / 즉시 공격 데미지 +45% / 영구적으로 즉시 공격 데미지 +3%",
+    "표시": "히토키리 / 적들의 물리 저항력 감소 +6% / 적들의 무력화 효과 감소 +5% / 즉시 공격 데미지 +45% / 영구적으로 즉시 공격 데미지 +3%",
     "effectsResolved": [
      {
       "type_code": 51,
@@ -117522,11 +117553,11 @@
       "source_slot": 1
      },
      {
-      "type_code": 539,
-      "type_name": "적들의 반사 확률 감소",
-      "value": 0.04,
-      "value_display": "+4%",
-      "description": "적들의 반사 확률 감소 +4%",
+      "type_code": 1175,
+      "type_name": "적들의 무력화 효과 감소",
+      "value": 0.05,
+      "value_display": "+5%",
+      "description": "적들의 무력화 효과 감소 +5%",
       "mapping_status": "verified_existing_code",
       "effect_key": "game1890:O/소이치:1:2",
       "scope": "skill",
@@ -117535,9 +117566,9 @@
      {
       "type_code": 1172,
       "type_name": "즉시 공격 데미지",
-      "value": 0.4,
-      "value_display": "+40%",
-      "description": "즉시 공격 데미지 +40%",
+      "value": 0.45,
+      "value_display": "+45%",
+      "description": "즉시 공격 데미지 +45%",
       "mapping_status": "verified_existing_code",
       "effect_key": "game1890:O/소이치:1:3",
       "scope": "skill",
@@ -117562,15 +117593,15 @@
     "gameSkillId": 1391,
     "이름": "루비 귀걸이+",
     "설명": "폭력적인 기운이 가득차 진동하는 루비 귀걸이입니다. 소이치에게는 행운의 상징이라고 합니다.",
-    "효과": "쥬얼 효과 증폭 +16% / 모든 물리 용병의 행운 확률 +3% / 루비 귀걸이 장착시 기적 확률 +9%",
-    "표시": "루비 귀걸이+ / 쥬얼 효과 증폭 +16% / 모든 물리 용병의 행운 확률 +3% / 루비 귀걸이 장착시 기적 확률 +9%",
+    "효과": "쥬얼 효과 증폭 +18% / 모든 물리 용병의 행운 확률 +3% / 루비 귀걸이 장착시 기적 확률 +12%",
+    "표시": "루비 귀걸이+ / 쥬얼 효과 증폭 +18% / 모든 물리 용병의 행운 확률 +3% / 루비 귀걸이 장착시 기적 확률 +12%",
     "effectsResolved": [
      {
       "type_code": 1178,
       "type_name": "쥬얼 효과 증폭",
-      "value": 0.16,
-      "value_display": "+16%",
-      "description": "쥬얼 효과 증폭 +16%",
+      "value": 0.18,
+      "value_display": "+18%",
+      "description": "쥬얼 효과 증폭 +18%",
       "mapping_status": "verified_existing_code",
       "effect_key": "game1890:O/소이치:2:1",
       "scope": "skill",
@@ -117590,9 +117621,9 @@
      {
       "type_code": null,
       "type_name": "루비 귀걸이 장착시 기적 확률",
-      "value": 0.09,
-      "value_display": "+9%",
-      "description": "루비 귀걸이 장착시 기적 확률 +9%",
+      "value": 0.12,
+      "value_display": "+12%",
+      "description": "루비 귀걸이 장착시 기적 확률 +12%",
       "mapping_status": "unmapped_new_effect",
       "effect_key": "game1890:O/소이치:2:3",
       "condition": "루비 귀걸이 장착시",
@@ -117607,8 +117638,8 @@
     "gameSkillId": 1394,
     "이름": "살인자의 미소",
     "설명": "진정으로 살인을 즐기는 자들은 전장에서 미소가 끊이지 않습니다.",
-    "효과": "봉인 무효화 확률 +12% / 공포 극복 확률 +8% / 개성이 잔인함인 용병의 행운 배수 +[잔인함] 용병 수 X 0.16",
-    "표시": "살인자의 미소 / 봉인 무효화 확률 +12% / 공포 극복 확률 +8% / 개성이 잔인함인 용병의 행운 배수 +[잔인함] 용병 수 X 0.16",
+    "효과": "봉인 무효화 확률 +12% / 공포 극복 확률 +8% / 개성이 잔인함인 용병의 행운 배수 +[잔인함] 용병 수 X 0.2",
+    "표시": "살인자의 미소 / 봉인 무효화 확률 +12% / 공포 극복 확률 +8% / 개성이 잔인함인 용병의 행운 배수 +[잔인함] 용병 수 X 0.2",
     "effectsResolved": [
      {
       "type_code": 1062,
@@ -117635,9 +117666,9 @@
      {
       "type_code": 589,
       "type_name": "개성이 잔인함인 용병의 행운 배수 +[잔인함] 용병 수 X",
-      "value": 0.16,
-      "value_display": "0.16",
-      "description": "개성이 잔인함인 용병의 행운 배수 +[잔인함] 용병 수 X 0.16",
+      "value": 0.2,
+      "value_display": "0.2",
+      "description": "개성이 잔인함인 용병의 행운 배수 +[잔인함] 용병 수 X 0.2",
       "mapping_status": "verified_existing_code",
       "effect_key": "game1890:O/소이치:3:3",
       "scope": "skill",
@@ -117650,15 +117681,15 @@
     "gameSkillId": 1395,
     "이름": "깊은 동질감+",
     "설명": "자신과 같은 즐거움을 깨달은 켄신을 보면 깊은 동질감을 느낍니다.",
-    "효과": "치명타 확률 +12% / 데미지 +[켄신] 각성수 X 2.4% / 켄신 참전시 적들의 회피 확률 감소와 모든 용병의 봉인 무효화 확률 +4%",
-    "표시": "깊은 동질감+ / 치명타 확률 +12% / 데미지 +[켄신] 각성수 X 2.4% / 켄신 참전시 적들의 회피 확률 감소와 모든 용병의 봉인 무효화 확률 +4%",
+    "효과": "치명타 확률 +18% / 데미지 +[켄신] 각성수 X 2.4% / 켄신 참전시 적들의 회피 확률 감소와 모든 용병의 봉인 무효화 확률 +6%",
+    "표시": "깊은 동질감+ / 치명타 확률 +18% / 데미지 +[켄신] 각성수 X 2.4% / 켄신 참전시 적들의 회피 확률 감소와 모든 용병의 봉인 무효화 확률 +6%",
     "effectsResolved": [
      {
       "type_code": 307,
       "type_name": "치명타 확률",
-      "value": 0.12,
-      "value_display": "+12%",
-      "description": "치명타 확률 +12%",
+      "value": 0.18,
+      "value_display": "+18%",
+      "description": "치명타 확률 +18%",
       "mapping_status": "verified_existing_code",
       "effect_key": "game1890:O/소이치:4:1",
       "scope": "skill",
@@ -117678,9 +117709,9 @@
      {
       "type_code": null,
       "type_name": "켄신 참전시 적들의 회피 확률 감소와 모든 용병의 봉인 무효화 확률",
-      "value": 0.04,
-      "value_display": "+4%",
-      "description": "켄신 참전시 적들의 회피 확률 감소와 모든 용병의 봉인 무효화 확률 +4%",
+      "value": 0.06,
+      "value_display": "+6%",
+      "description": "켄신 참전시 적들의 회피 확률 감소와 모든 용병의 봉인 무효화 확률 +6%",
       "mapping_status": "unmapped_new_effect",
       "effect_key": "game1890:O/소이치:4:3",
       "condition": "켄신 참전시",
@@ -117695,8 +117726,8 @@
     "gameSkillId": 1396,
     "이름": "살인 충동+",
     "설명": "소이치는 살인에 대한 억제하기 힘든 충동을 가지고 있습니다.",
-    "효과": "연타 불가 / 강타 배수 +3 / 마법과 카오스 데미지가 모두 없을 때 즉시 공격 속도 +40%",
-    "표시": "살인 충동+ / 연타 불가 / 강타 배수 +3 / 마법과 카오스 데미지가 모두 없을 때 즉시 공격 속도 +40%",
+    "효과": "연타 불가 / 강타 배수 +3 / 마법과 카오스 데미지가 모두 없을 때 즉시 공격 속도 +45%",
+    "표시": "살인 충동+ / 연타 불가 / 강타 배수 +3 / 마법과 카오스 데미지가 모두 없을 때 즉시 공격 속도 +45%",
     "effectsResolved": [
      {
       "type_code": null,
@@ -117727,9 +117758,9 @@
      {
       "type_code": null,
       "type_name": "마법과 카오스 데미지가 모두 없을 때 즉시 공격 속도",
-      "value": 0.4,
-      "value_display": "+40%",
-      "description": "마법과 카오스 데미지가 모두 없을 때 즉시 공격 속도 +40%",
+      "value": 0.45,
+      "value_display": "+45%",
+      "description": "마법과 카오스 데미지가 모두 없을 때 즉시 공격 속도 +45%",
       "mapping_status": "unmapped_new_effect",
       "effect_key": "game1890:O/소이치:5:3",
       "condition": "마법과 카오스 데미지가 모두 없을 때",
@@ -117757,10 +117788,10 @@
   ],
   "captureEvidence": {
    "source": "game_codex_screen_and_db",
-   "game_version": "v.1890a",
+   "game_version": "v.1891",
    "boost_factor": 1,
    "review": "visually_checked_original",
-   "note": "용병 도감(미보유, Lv0) 화면 + 정식 1890 게임 DB",
+   "note": "용병 도감(미보유, Lv0) 화면(v.1890a) + 정식 1891 게임 DB 값",
    "unmapped_codes_policy": "null_code_preserve_condition_exclude_from_numeric_effects"
   },
   "attackCooldown": 2.72,
