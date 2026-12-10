@@ -19333,7 +19333,7 @@
     },
     {
       "gameId": 556,
-      "idSource": "game_db_1891",
+      "idSource": "game_db_1892",
       "portrait": "",
       "race": "인간",
       "house": "없음",
@@ -19369,8 +19369,8 @@
           "gameSkillId": 1389,
           "이름": "살인의 기적",
           "설명": "켄신은 기적적으로 살인을 통해 더 나은 존재가 되었습니다.",
-          "효과": "기적 확률 +10% / 아이템 효과 증폭 +12% / 아티팩트 효과 증폭 +12%",
-          "표시": "살인의 기적 / 기적 확률 +10% / 아이템 효과 증폭 +12% / 아티팩트 효과 증폭 +12%",
+          "효과": "기적 확률 +10% / 연타 데미지 증폭 +12% / 아이템 효과 증폭 +12% / 아티팩트 효과 증폭 +12%",
+          "표시": "살인의 기적 / 기적 확률 +10% / 연타 데미지 증폭 +12% / 아이템 효과 증폭 +12% / 아티팩트 효과 증폭 +12%",
           "effectsResolved": [
             {
               "type_code": 1205,
@@ -19382,13 +19382,24 @@
               "effect_key": "game1890:P/켄신:1:1"
             },
             {
+              "type_code": 1002,
+              "type_name": "연타 데미지 증폭",
+              "value": 0.12,
+              "value_display": "+12%",
+              "description": "연타 데미지 증폭 +12%",
+              "mapping_status": "verified_existing_code",
+              "game_code": 1002,
+              "effect_key": "game1890:P/켄신:1:2"
+            },
+            {
               "type_code": 353,
               "type_name": "아이템 효과 증폭",
               "value": 0.12,
               "value_display": "+12%",
               "description": "아이템 효과 증폭 +12%",
               "mapping_status": "verified_existing_code",
-              "effect_key": "game1890:P/켄신:1:2"
+              "game_code": 1221,
+              "effect_key": "game1890:P/켄신:1:3"
             },
             {
               "type_code": 354,
@@ -19397,7 +19408,8 @@
               "value_display": "+12%",
               "description": "아티팩트 효과 증폭 +12%",
               "mapping_status": "verified_existing_code",
-              "effect_key": "game1890:P/켄신:1:3"
+              "game_code": 1221,
+              "effect_key": "game1890:P/켄신:1:4"
             }
           ]
         },
@@ -19443,9 +19455,19 @@
           "gameSkillId": 1394,
           "이름": "살인자의 미소",
           "설명": "진정으로 살인을 즐기는 자들은 전장에서 미소가 끊이지 않습니다.",
-          "효과": "봉인 무효화 확률 +12% / 공포 극복 확률 +8% / 개성이 잔인함인 용병의 행운 배수 +[잔인함] 용병 수 X 0.2",
-          "표시": "살인자의 미소 / 봉인 무효화 확률 +12% / 공포 극복 확률 +8% / 개성이 잔인함인 용병의 행운 배수 +[잔인함] 용병 수 X 0.2",
+          "효과": "공포 극복 확률 +12% / 봉인 무효화 확률 +12% / 개성이 잔인함인 용병의 행운 배수 +[잔인함] 용병 수 X 0.2 / 모든 용병의 행운 배수 +[잔인함] 용병 수 X 0.06",
+          "표시": "살인자의 미소 / 공포 극복 확률 +12% / 봉인 무효화 확률 +12% / 개성이 잔인함인 용병의 행운 배수 +[잔인함] 용병 수 X 0.2 / 모든 용병의 행운 배수 +[잔인함] 용병 수 X 0.06",
           "effectsResolved": [
+            {
+              "type_code": 175,
+              "type_name": "공포 극복 확률",
+              "value": 0.12,
+              "value_display": "+12%",
+              "description": "공포 극복 확률 +12%",
+              "mapping_status": "verified_existing_code",
+              "game_code": 1222,
+              "effect_key": "game1890:P/켄신:3:1"
+            },
             {
               "type_code": 1062,
               "type_name": "봉인 무효화 확률",
@@ -19453,15 +19475,7 @@
               "value_display": "+12%",
               "description": "봉인 무효화 확률 +12%",
               "mapping_status": "verified_existing_code",
-              "effect_key": "game1890:P/켄신:3:1"
-            },
-            {
-              "type_code": 175,
-              "type_name": "공포 극복 확률",
-              "value": 0.08,
-              "value_display": "+8%",
-              "description": "공포 극복 확률 +8%",
-              "mapping_status": "verified_existing_code",
+              "game_code": 1222,
               "effect_key": "game1890:P/켄신:3:2"
             },
             {
@@ -19472,6 +19486,16 @@
               "description": "개성이 잔인함인 용병의 행운 배수 +[잔인함] 용병 수 X 0.2",
               "mapping_status": "verified_existing_code",
               "effect_key": "game1890:P/켄신:3:3"
+            },
+            {
+              "type_code": 1223,
+              "type_name": "모든 용병의 행운 배수 +[잔인함] 용병 수 X",
+              "value": 0.06,
+              "value_display": "0.06",
+              "description": "모든 용병의 행운 배수 +[잔인함] 용병 수 X 0.06",
+              "mapping_status": "verified_existing_code",
+              "game_code": 1223,
+              "effect_key": "game1890:P/켄신:3:4"
             }
           ]
         },
@@ -19579,10 +19603,10 @@
       ],
       "captureEvidence": {
         "source": "game_codex_screen_and_db",
-        "game_version": "v.1891",
+        "game_version": "v.1892",
         "boost_factor": 1,
         "review": "visually_checked_original",
-        "note": "용병 도감(미보유, Lv0) 화면(v.1890a) + 정식 1891 게임 DB 값",
+        "note": "용병 도감(미보유, Lv0) 화면(v.1890a) + 정식 1892 게임 DB 값",
         "unmapped_codes_policy": "null_code_preserve_condition_exclude_from_numeric_effects"
       },
       "attackCooldown": 1.61,
@@ -19595,7 +19619,7 @@
     },
     {
       "gameId": 557,
-      "idSource": "game_db_1891",
+      "idSource": "game_db_1892",
       "portrait": "",
       "race": "인간",
       "house": "없음",
@@ -19623,8 +19647,8 @@
           "gameSkillId": 1390,
           "이름": "히토키리",
           "설명": "소이치의 검술은 너무 뛰어나 때로는 검을 휘두르지 않았는데도 적들이 베어지곤 합니다.",
-          "효과": "적들의 물리 저항력 감소 +6% / 적들의 무력화 효과 감소 +5% / 즉시 공격 데미지 +45%",
-          "표시": "히토키리 / 적들의 물리 저항력 감소 +6% / 적들의 무력화 효과 감소 +5% / 즉시 공격 데미지 +45%",
+          "효과": "적들의 물리 저항력 감소 +6% / 적들의 무력화 효과 감소 +6% / 즉시 공격 데미지 +45%",
+          "표시": "히토키리 / 적들의 물리 저항력 감소 +6% / 적들의 무력화 효과 감소 +6% / 즉시 공격 데미지 +45%",
           "effectsResolved": [
             {
               "type_code": 51,
@@ -19638,9 +19662,9 @@
             {
               "type_code": 1175,
               "type_name": "적들의 무력화 효과 감소",
-              "value": 0.05,
-              "value_display": "+5%",
-              "description": "적들의 무력화 효과 감소 +5%",
+              "value": 0.06,
+              "value_display": "+6%",
+              "description": "적들의 무력화 효과 감소 +6%",
               "mapping_status": "verified_existing_code",
               "effect_key": "game1890:O/소이치:1:2"
             },
@@ -19699,9 +19723,19 @@
           "gameSkillId": 1394,
           "이름": "살인자의 미소",
           "설명": "진정으로 살인을 즐기는 자들은 전장에서 미소가 끊이지 않습니다.",
-          "효과": "봉인 무효화 확률 +12% / 공포 극복 확률 +8% / 개성이 잔인함인 용병의 행운 배수 +[잔인함] 용병 수 X 0.2",
-          "표시": "살인자의 미소 / 봉인 무효화 확률 +12% / 공포 극복 확률 +8% / 개성이 잔인함인 용병의 행운 배수 +[잔인함] 용병 수 X 0.2",
+          "효과": "공포 극복 확률 +12% / 봉인 무효화 확률 +12% / 개성이 잔인함인 용병의 행운 배수 +[잔인함] 용병 수 X 0.2 / 모든 용병의 행운 배수 +[잔인함] 용병 수 X 0.06",
+          "표시": "살인자의 미소 / 공포 극복 확률 +12% / 봉인 무효화 확률 +12% / 개성이 잔인함인 용병의 행운 배수 +[잔인함] 용병 수 X 0.2 / 모든 용병의 행운 배수 +[잔인함] 용병 수 X 0.06",
           "effectsResolved": [
+            {
+              "type_code": 175,
+              "type_name": "공포 극복 확률",
+              "value": 0.12,
+              "value_display": "+12%",
+              "description": "공포 극복 확률 +12%",
+              "mapping_status": "verified_existing_code",
+              "game_code": 1222,
+              "effect_key": "game1890:O/소이치:3:1"
+            },
             {
               "type_code": 1062,
               "type_name": "봉인 무효화 확률",
@@ -19709,15 +19743,7 @@
               "value_display": "+12%",
               "description": "봉인 무효화 확률 +12%",
               "mapping_status": "verified_existing_code",
-              "effect_key": "game1890:O/소이치:3:1"
-            },
-            {
-              "type_code": 175,
-              "type_name": "공포 극복 확률",
-              "value": 0.08,
-              "value_display": "+8%",
-              "description": "공포 극복 확률 +8%",
-              "mapping_status": "verified_existing_code",
+              "game_code": 1222,
               "effect_key": "game1890:O/소이치:3:2"
             },
             {
@@ -19728,6 +19754,16 @@
               "description": "개성이 잔인함인 용병의 행운 배수 +[잔인함] 용병 수 X 0.2",
               "mapping_status": "verified_existing_code",
               "effect_key": "game1890:O/소이치:3:3"
+            },
+            {
+              "type_code": 1223,
+              "type_name": "모든 용병의 행운 배수 +[잔인함] 용병 수 X",
+              "value": 0.06,
+              "value_display": "0.06",
+              "description": "모든 용병의 행운 배수 +[잔인함] 용병 수 X 0.06",
+              "mapping_status": "verified_existing_code",
+              "game_code": 1223,
+              "effect_key": "game1890:O/소이치:3:4"
             }
           ]
         },
@@ -19775,8 +19811,8 @@
           "gameSkillId": 1396,
           "이름": "살인 충동+",
           "설명": "소이치는 살인에 대한 억제하기 힘든 충동을 가지고 있습니다.",
-          "효과": "연타 불가 / 강타 배수 +3 / 마법과 카오스 데미지가 모두 없을 때 즉시 공격 속도 +45%",
-          "표시": "살인 충동+ / 연타 불가 / 강타 배수 +3 / 마법과 카오스 데미지가 모두 없을 때 즉시 공격 속도 +45%",
+          "효과": "연타 불가 / 치명타 배수 증폭 +30% / 마법과 카오스 데미지가 모두 없을 때 즉시 공격 속도 +45%",
+          "표시": "살인 충동+ / 연타 불가 / 치명타 배수 증폭 +30% / 마법과 카오스 데미지가 모두 없을 때 즉시 공격 속도 +45%",
           "effectsResolved": [
             {
               "type_code": null,
@@ -19792,11 +19828,11 @@
               "effect_key": "game1890:O/소이치:5:1"
             },
             {
-              "type_code": 26,
-              "type_name": "강타 배수",
-              "value": 3.0,
-              "value_display": "+3",
-              "description": "강타 배수 +3",
+              "type_code": 1003,
+              "type_name": "치명타 배수 증폭",
+              "value": 0.3,
+              "value_display": "+30%",
+              "description": "치명타 배수 증폭 +30%",
               "mapping_status": "verified_existing_code",
               "effect_key": "game1890:O/소이치:5:2"
             },
@@ -19830,10 +19866,10 @@
       ],
       "captureEvidence": {
         "source": "game_codex_screen_and_db",
-        "game_version": "v.1891",
+        "game_version": "v.1892",
         "boost_factor": 1,
         "review": "visually_checked_original",
-        "note": "용병 도감(미보유, Lv0) 화면(v.1890a) + 정식 1891 게임 DB 값",
+        "note": "용병 도감(미보유, Lv0) 화면(v.1890a) + 정식 1892 게임 DB 값",
         "unmapped_codes_policy": "null_code_preserve_condition_exclude_from_numeric_effects"
       },
       "attackCooldown": 2.72,
