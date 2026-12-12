@@ -19333,7 +19333,7 @@
     },
     {
       "gameId": 556,
-      "idSource": "game_db_1892",
+      "idSource": "game_db_1893",
       "portrait": "",
       "race": "인간",
       "house": "없음",
@@ -19369,8 +19369,8 @@
           "gameSkillId": 1389,
           "이름": "살인의 기적",
           "설명": "켄신은 기적적으로 살인을 통해 더 나은 존재가 되었습니다.",
-          "효과": "기적 확률 +10% / 연타 데미지 증폭 +12% / 아이템 효과 증폭 +12% / 아티팩트 효과 증폭 +12%",
-          "표시": "살인의 기적 / 기적 확률 +10% / 연타 데미지 증폭 +12% / 아이템 효과 증폭 +12% / 아티팩트 효과 증폭 +12%",
+          "효과": "기적 확률 +10% / 연타 데미지 증폭 +6% / 아이템 효과 증폭 +12% / 아티팩트 효과 증폭 +12%",
+          "표시": "살인의 기적 / 기적 확률 +10% / 연타 데미지 증폭 +6% / 아이템 효과 증폭 +12% / 아티팩트 효과 증폭 +12%",
           "effectsResolved": [
             {
               "type_code": 1205,
@@ -19384,9 +19384,9 @@
             {
               "type_code": 1002,
               "type_name": "연타 데미지 증폭",
-              "value": 0.12,
-              "value_display": "+12%",
-              "description": "연타 데미지 증폭 +12%",
+              "value": 0.06,
+              "value_display": "+6%",
+              "description": "연타 데미지 증폭 +6%",
               "mapping_status": "verified_existing_code",
               "game_code": 1002,
               "effect_key": "game1890:P/켄신:1:2"
@@ -19603,10 +19603,10 @@
       ],
       "captureEvidence": {
         "source": "game_codex_screen_and_db",
-        "game_version": "v.1892",
+        "game_version": "v.1893",
         "boost_factor": 1,
         "review": "visually_checked_original",
-        "note": "용병 도감(미보유, Lv0) 화면(v.1890a) + 정식 1892 게임 DB 값",
+        "note": "용병 도감(미보유, Lv0) 화면(v.1890a) + 정식 1893 게임 DB 값",
         "unmapped_codes_policy": "null_code_preserve_condition_exclude_from_numeric_effects"
       },
       "attackCooldown": 1.61,
@@ -19619,7 +19619,7 @@
     },
     {
       "gameId": 557,
-      "idSource": "game_db_1892",
+      "idSource": "game_db_1893",
       "portrait": "",
       "race": "인간",
       "house": "없음",
@@ -19866,10 +19866,10 @@
       ],
       "captureEvidence": {
         "source": "game_codex_screen_and_db",
-        "game_version": "v.1892",
+        "game_version": "v.1893",
         "boost_factor": 1,
         "review": "visually_checked_original",
-        "note": "용병 도감(미보유, Lv0) 화면(v.1890a) + 정식 1892 게임 DB 값",
+        "note": "용병 도감(미보유, Lv0) 화면(v.1890a) + 정식 1893 게임 DB 값",
         "unmapped_codes_policy": "null_code_preserve_condition_exclude_from_numeric_effects"
       },
       "attackCooldown": 2.72,
