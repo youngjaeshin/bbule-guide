@@ -3634,8 +3634,9 @@
         "type_code": -1,
         "type_name": "[아르케로",
         "value": 0.2,
-        "value_display": "0.24",
-        "description": "[아르케로 위도우메이커] 모든 용병의 클릭 성장 데미지 0.2"
+        "value_display": "0.14",
+        "description": "[아르케로 위도우메이커] 모든 용병의 클릭 성장 데미지 0.14",
+        "display_factor": 0.7
       },
       {
         "type_code": -3,
@@ -3746,8 +3747,9 @@
         "type_code": -1,
         "type_name": "[아르케로",
         "value": 12.0,
-        "value_display": "5",
-        "description": "[아르케로 새비지 스컬] 모든 용병의 성장 데미지 12"
+        "value_display": "48",
+        "description": "[아르케로 새비지 스컬] 모든 용병의 성장 데미지 48",
+        "display_factor": 4.0
       },
       {
         "type_code": -3,
@@ -4272,8 +4274,9 @@
         "type_code": -1,
         "type_name": "성장",
         "value": 0,
-        "value_display": "25",
-        "description": "성장 데미지 25"
+        "value_display": "39",
+        "description": "성장 데미지 39",
+        "display_factor": 1.56
       },
       {
         "type_code": -1,
@@ -4721,8 +4724,9 @@
         "type_code": -1,
         "type_name": "성장",
         "value": 0,
-        "value_display": "27",
-        "description": "성장 데미지 27"
+        "value_display": "42.12",
+        "description": "성장 데미지 42.12",
+        "display_factor": 1.56
       },
       {
         "type_code": -1,
@@ -5177,8 +5181,9 @@
         "type_code": -1,
         "type_name": "성장",
         "value": 0,
-        "value_display": "44",
-        "description": "성장 데미지 44"
+        "value_display": "68.64",
+        "description": "성장 데미지 68.64",
+        "display_factor": 1.56
       },
       {
         "type_code": -1,
@@ -11993,9 +11998,10 @@
         "namespace": "artifact_aType",
         "type_name": "성장 데미지",
         "value": 10.0,
-        "value_display": "10",
-        "description": "성장 데미지 +10",
-        "source_slot": 2
+        "value_display": "15.6",
+        "description": "성장 데미지 +15.6",
+        "source_slot": 2,
+        "display_factor": 1.56
       },
       {
         "type_code": 224,
@@ -12070,9 +12076,10 @@
         "namespace": "artifact_aType",
         "type_name": "성장 데미지",
         "value": 10.0,
-        "value_display": "10",
-        "description": "성장 데미지 +10",
-        "source_slot": 2
+        "value_display": "15.6",
+        "description": "성장 데미지 +15.6",
+        "source_slot": 2,
+        "display_factor": 1.56
       },
       {
         "type_code": 434,
@@ -12147,9 +12154,10 @@
         "namespace": "artifact_aType",
         "type_name": "성장 데미지",
         "value": 10.0,
-        "value_display": "10",
-        "description": "성장 데미지 +10",
-        "source_slot": 2
+        "value_display": "15.6",
+        "description": "성장 데미지 +15.6",
+        "source_slot": 2,
+        "display_factor": 1.56
       },
       {
         "type_code": 568,
@@ -12224,9 +12232,10 @@
         "namespace": "artifact_aType",
         "type_name": "성장 데미지",
         "value": 10.0,
-        "value_display": "10",
-        "description": "성장 데미지 +10",
-        "source_slot": 2
+        "value_display": "15.6",
+        "description": "성장 데미지 +15.6",
+        "source_slot": 2,
+        "display_factor": 1.56
       },
       {
         "type_code": 569,
@@ -15820,8 +15829,8 @@
         "namespace": "artifact_aType",
         "type_name": "(개성 델로어 마법학교 장착시) 모든 용병 의 성장 데미지",
         "value": 2.6,
-        "value_display": "2.6",
-        "description": "(개성 델로어 마법학교 장착시) 모든 용병 의 성장 데미지 +2.6",
+        "value_display": "10.4",
+        "description": "(개성 델로어 마법학교 장착시) 모든 용병 의 성장 데미지 +10.4",
         "source_slot": 3,
         "condition": {
           "kind": "personality",
@@ -15829,15 +15838,16 @@
           "raw_text": "(개성 델로어 마법학교 장착시)",
           "operator": "requires",
           "negated": false
-        }
+        },
+        "display_factor": 4.0
       },
       {
         "type_code": 472,
         "namespace": "artifact_aType",
         "type_name": "(델로어 세트 완성시) 모든 용병의 성장 데미지",
         "value": 5.2,
-        "value_display": "5.2",
-        "description": "(델로어 세트 완성시) 모든 용병의 성장 데미지 +5.2",
+        "value_display": "20.8",
+        "description": "(델로어 세트 완성시) 모든 용병의 성장 데미지 +20.8",
         "source_slot": 4,
         "condition": {
           "kind": "set_completed",
@@ -15845,7 +15855,8 @@
           "raw_text": "(델로어 세트 완성시)",
           "operator": "complete_set",
           "negated": false
-        }
+        },
+        "display_factor": 4.0
       }
     ],
     "captureEvidence": {
@@ -15999,9 +16010,10 @@
         "namespace": "artifact_aType",
         "type_name": "성장 데미지",
         "value": 20.0,
-        "value_display": "20",
-        "description": "성장 데미지 +20",
-        "source_slot": 2
+        "value_display": "31.2",
+        "description": "성장 데미지 +31.2",
+        "source_slot": 2,
+        "display_factor": 1.56
       },
       {
         "type_code": 84,
@@ -16552,8 +16564,8 @@
         "namespace": "artifact_aType",
         "type_name": "(아티팩트 아이언플라토 플레이트 장착시) 성장 데미지",
         "value": 6.0,
-        "value_display": "6",
-        "description": "(아티팩트 아이언플라토 플레이트 장착시) 성장 데미지 +6",
+        "value_display": "9.36",
+        "description": "(아티팩트 아이언플라토 플레이트 장착시) 성장 데미지 +9.36",
         "source_slot": 4,
         "condition": {
           "kind": "artifact_equipped",
@@ -16561,7 +16573,8 @@
           "raw_text": "(아티팩트 아이언플라토 플레이트 장착시)",
           "operator": "requires",
           "negated": false
-        }
+        },
+        "display_factor": 1.56
       }
     ],
     "captureEvidence": {
@@ -17215,18 +17228,20 @@
         "namespace": "artifact_aType",
         "type_name": "모든 용병의 성장 데미지",
         "value": 4.9,
-        "value_display": "4.9",
-        "description": "모든 용병의 성장 데미지 +4.9",
-        "source_slot": 1
+        "value_display": "19.6",
+        "description": "모든 용병의 성장 데미지 +19.6",
+        "source_slot": 1,
+        "display_factor": 4.0
       },
       {
         "type_code": 59,
         "namespace": "artifact_aType",
         "type_name": "모든 용병의 클릭 성장 데미지",
         "value": 0.05,
-        "value_display": "0.05",
-        "description": "모든 용병의 클릭 성장 데미지 +0.05",
-        "source_slot": 2
+        "value_display": "0.035",
+        "description": "모든 용병의 클릭 성장 데미지 +0.035",
+        "source_slot": 2,
+        "display_factor": 0.7
       },
       {
         "type_code": 76,
@@ -18739,9 +18754,10 @@
         "namespace": "artifact_aType",
         "type_name": "성장 데미지",
         "value": 20.0,
-        "value_display": "20",
-        "description": "성장 데미지 +20",
-        "source_slot": 2
+        "value_display": "31.2",
+        "description": "성장 데미지 +31.2",
+        "source_slot": 2,
+        "display_factor": 1.56
       },
       {
         "type_code": 44,
@@ -19785,9 +19801,10 @@
         "namespace": "artifact_aType",
         "type_name": "성장 데미지",
         "value": 20.0,
-        "value_display": "20",
-        "description": "성장 데미지 +20",
-        "source_slot": 2
+        "value_display": "31.2",
+        "description": "성장 데미지 +31.2",
+        "source_slot": 2,
+        "display_factor": 1.56
       },
       {
         "type_code": 6,
@@ -22217,18 +22234,20 @@
         "namespace": "artifact_aType",
         "type_name": "모든 용병의 성장 데미지",
         "value": 5.2,
-        "value_display": "5.2",
-        "description": "모든 용병의 성장 데미지 +5.2",
-        "source_slot": 2
+        "value_display": "20.8",
+        "description": "모든 용병의 성장 데미지 +20.8",
+        "source_slot": 2,
+        "display_factor": 4.0
       },
       {
         "type_code": 59,
         "namespace": "artifact_aType",
         "type_name": "모든 용병의 클릭 성장 데미지",
         "value": 0.15,
-        "value_display": "0.15",
-        "description": "모든 용병의 클릭 성장 데미지 +0.15",
-        "source_slot": 3
+        "value_display": "0.105",
+        "description": "모든 용병의 클릭 성장 데미지 +0.105",
+        "source_slot": 3,
+        "display_factor": 0.7
       },
       {
         "type_code": 71,
@@ -22303,9 +22322,10 @@
         "namespace": "artifact_aType",
         "type_name": "성장 데미지",
         "value": 34.0,
-        "value_display": "34",
-        "description": "성장 데미지 +34",
-        "source_slot": 2
+        "value_display": "53.04",
+        "description": "성장 데미지 +53.04",
+        "source_slot": 2,
+        "display_factor": 1.56
       },
       {
         "type_code": 284,
@@ -22680,8 +22700,8 @@
         "namespace": "artifact_aType",
         "type_name": "(아티팩트 프로비던스 로브 장착시) 모든 용병의 클릭 성장 데미지",
         "value": 0.1,
-        "value_display": "0.1",
-        "description": "(아티팩트 프로비던스 로브 장착시) 모든 용병의 클릭 성장 데미지 +0.1",
+        "value_display": "0.07",
+        "description": "(아티팩트 프로비던스 로브 장착시) 모든 용병의 클릭 성장 데미지 +0.07",
         "source_slot": 4,
         "condition": {
           "kind": "artifact_equipped",
@@ -22689,7 +22709,8 @@
           "raw_text": "(아티팩트 프로비던스 로브 장착시)",
           "operator": "requires",
           "negated": false
-        }
+        },
+        "display_factor": 0.7
       }
     ],
     "captureEvidence": {
@@ -22852,9 +22873,10 @@
         "namespace": "artifact_aType",
         "type_name": "성장 데미지",
         "value": 20.0,
-        "value_display": "20",
-        "description": "성장 데미지 +20",
-        "source_slot": 1
+        "value_display": "31.2",
+        "description": "성장 데미지 +31.2",
+        "source_slot": 1,
+        "display_factor": 1.56
       },
       {
         "type_code": 18,
@@ -22879,8 +22901,8 @@
         "namespace": "artifact_aType",
         "type_name": "(쉐도우 레이븐 세트 완성시) 성장 데미지",
         "value": 12.0,
-        "value_display": "12",
-        "description": "(쉐도우 레이븐 세트 완성시) 성장 데미지 +12",
+        "value_display": "18.72",
+        "description": "(쉐도우 레이븐 세트 완성시) 성장 데미지 +18.72",
         "source_slot": 4,
         "condition": {
           "kind": "set_completed",
@@ -22888,7 +22910,8 @@
           "raw_text": "(쉐도우 레이븐 세트 완성시)",
           "operator": "complete_set",
           "negated": false
-        }
+        },
+        "display_factor": 1.56
       }
     ],
     "captureEvidence": {
@@ -23258,8 +23281,8 @@
         "namespace": "artifact_aType",
         "type_name": "(개성 동정 장착시) 성장 데미지",
         "value": 6.0,
-        "value_display": "6",
-        "description": "(개성 동정 장착시) 성장 데미지 +6",
+        "value_display": "9.36",
+        "description": "(개성 동정 장착시) 성장 데미지 +9.36",
         "source_slot": 3,
         "condition": {
           "kind": "personality",
@@ -23267,15 +23290,16 @@
           "raw_text": "(개성 동정 장착시)",
           "operator": "requires",
           "negated": false
-        }
+        },
+        "display_factor": 1.56
       },
       {
         "type_code": 497,
         "namespace": "artifact_aType",
         "type_name": "(아티팩트 랜트브룩 프로텍터 아머 장착시) 성장 데미지",
         "value": 10.0,
-        "value_display": "10",
-        "description": "(아티팩트 랜트브룩 프로텍터 아머 장착시) 성장 데미지 +10",
+        "value_display": "15.6",
+        "description": "(아티팩트 랜트브룩 프로텍터 아머 장착시) 성장 데미지 +15.6",
         "source_slot": 4,
         "condition": {
           "kind": "artifact_equipped",
@@ -23283,7 +23307,8 @@
           "raw_text": "(아티팩트 랜트브룩 프로텍터 아머 장착시)",
           "operator": "requires",
           "negated": false
-        }
+        },
+        "display_factor": 1.56
       }
     ],
     "captureEvidence": {
@@ -23918,8 +23943,8 @@
         "namespace": "artifact_aType",
         "type_name": "(아티팩트 발할라 이너 사이트 후드 장착시 ) 성장 데미지",
         "value": 6.0,
-        "value_display": "6",
-        "description": "(아티팩트 발할라 이너 사이트 후드 장착시 ) 성장 데미지 +6",
+        "value_display": "9.36",
+        "description": "(아티팩트 발할라 이너 사이트 후드 장착시 ) 성장 데미지 +9.36",
         "source_slot": 4,
         "condition": {
           "kind": "artifact_equipped",
@@ -23927,7 +23952,8 @@
           "raw_text": "(아티팩트 발할라 이너 사이트 후드 장착시 )",
           "operator": "requires",
           "negated": false
-        }
+        },
+        "display_factor": 1.56
       }
     ],
     "captureEvidence": {
@@ -24593,8 +24619,8 @@
         "namespace": "artifact_aType",
         "type_name": "(종교 콰소스 장착시) 모든 용병의 성장 데미지",
         "value": 3.0,
-        "value_display": "3",
-        "description": "(종교 콰소스 장착시) 모든 용병의 성장 데미지 +3",
+        "value_display": "12",
+        "description": "(종교 콰소스 장착시) 모든 용병의 성장 데미지 +12",
         "source_slot": 3,
         "condition": {
           "kind": "religion",
@@ -24602,7 +24628,8 @@
           "raw_text": "(종교 콰소스 장착시)",
           "operator": "requires",
           "negated": false
-        }
+        },
+        "display_factor": 4.0
       }
     ],
     "captureEvidence": {
@@ -26022,8 +26049,8 @@
         "namespace": "artifact_aType",
         "type_name": "(아티팩트 파라곤 스파이어드 헬름 장착시) 성장 데미지",
         "value": 20.0,
-        "value_display": "20",
-        "description": "(아티팩트 파라곤 스파이어드 헬름 장착시) 성장 데미지 +20",
+        "value_display": "31.2",
+        "description": "(아티팩트 파라곤 스파이어드 헬름 장착시) 성장 데미지 +31.2",
         "source_slot": 4,
         "condition": {
           "kind": "artifact_equipped",
@@ -26031,7 +26058,8 @@
           "raw_text": "(아티팩트 파라곤 스파이어드 헬름 장착시)",
           "operator": "requires",
           "negated": false
-        }
+        },
+        "display_factor": 1.56
       }
     ],
     "captureEvidence": {
@@ -28072,9 +28100,10 @@
         "namespace": "artifact_aType",
         "type_name": "성장 데미지",
         "value": 32.0,
-        "value_display": "32",
-        "description": "성장 데미지 +32",
-        "source_slot": 1
+        "value_display": "49.92",
+        "description": "성장 데미지 +49.92",
+        "source_slot": 1,
+        "display_factor": 1.56
       },
       {
         "type_code": 50,
@@ -28365,17 +28394,18 @@
         "namespace": "artifact_aType",
         "type_name": "모든 용병의 클릭 성장 데미지",
         "value": 0.2,
-        "value_display": "0.2",
-        "description": "모든 용병의 클릭 성장 데미지 +0.2",
-        "source_slot": 3
+        "value_display": "0.14",
+        "description": "모든 용병의 클릭 성장 데미지 +0.14",
+        "source_slot": 3,
+        "display_factor": 0.7
       },
       {
         "type_code": 318,
         "namespace": "artifact_aType",
         "type_name": "(종족 악마 장착시) 모든 용병의 성장 데미 지",
         "value": 6.66,
-        "value_display": "6.66",
-        "description": "(종족 악마 장착시) 모든 용병의 성장 데미 지 +6.66",
+        "value_display": "26.64",
+        "description": "(종족 악마 장착시) 모든 용병의 성장 데미 지 +26.64",
         "source_slot": 4,
         "condition": {
           "kind": "race",
@@ -28383,7 +28413,8 @@
           "raw_text": "(종족 악마 장착시)",
           "operator": "requires",
           "negated": false
-        }
+        },
+        "display_factor": 4.0
       }
     ],
     "captureEvidence": {
@@ -28458,9 +28489,10 @@
         "namespace": "artifact_aType",
         "type_name": "모든 용병의 성장 데미지",
         "value": 6.0,
-        "value_display": "6",
-        "description": "모든 용병의 성장 데미지 +6",
-        "source_slot": 3
+        "value_display": "24",
+        "description": "모든 용병의 성장 데미지 +24",
+        "source_slot": 3,
+        "display_factor": 4.0
       },
       {
         "type_code": 319,
@@ -29287,8 +29319,8 @@
         "namespace": "artifact_aType",
         "type_name": "(아티팩트 헌터 햇 장착시) 모든 용병의 성 장 데미지",
         "value": 0.72,
-        "value_display": "0.72",
-        "description": "(아티팩트 헌터 햇 장착시) 모든 용병의 성 장 데미지 +0.72",
+        "value_display": "2.88",
+        "description": "(아티팩트 헌터 햇 장착시) 모든 용병의 성 장 데미지 +2.88",
         "source_slot": 3,
         "condition": {
           "kind": "artifact_equipped",
@@ -29296,7 +29328,8 @@
           "raw_text": "(아티팩트 헌터 햇 장착시)",
           "operator": "requires",
           "negated": false
-        }
+        },
+        "display_factor": 4.0
       }
     ],
     "captureEvidence": {
@@ -34699,8 +34732,8 @@
         "namespace": "artifact_aType",
         "type_name": "(종족개장착시) 성장 데미지",
         "value": 18.0,
-        "value_display": "18",
-        "description": "(종족개장착시) 성장 데미지 +18",
+        "value_display": "28.08",
+        "description": "(종족개장착시) 성장 데미지 +28.08",
         "source_slot": 3,
         "condition": {
           "kind": "race",
@@ -34708,15 +34741,16 @@
           "raw_text": "(종족개장착시)",
           "operator": "requires",
           "negated": false
-        }
+        },
+        "display_factor": 1.56
       },
       {
         "type_code": 358,
         "namespace": "artifact_aType",
         "type_name": "(개성 잔인함 장착시) 성장 데미지",
         "value": 18.0,
-        "value_display": "18",
-        "description": "(개성 잔인함 장착시) 성장 데미지 +18",
+        "value_display": "28.08",
+        "description": "(개성 잔인함 장착시) 성장 데미지 +28.08",
         "source_slot": 4,
         "condition": {
           "kind": "personality",
@@ -34724,7 +34758,8 @@
           "raw_text": "(개성 잔인함 장착시)",
           "operator": "requires",
           "negated": false
-        }
+        },
+        "display_factor": 1.56
       }
     ],
     "captureEvidence": {
@@ -34873,17 +34908,18 @@
         "namespace": "artifact_aType",
         "type_name": "모든 용병의 클릭 성장 데미지",
         "value": 0.33,
-        "value_display": "0.33",
-        "description": "모든 용병의 클릭 성장 데미지 +0.33",
-        "source_slot": 2
+        "value_display": "0.231",
+        "description": "모든 용병의 클릭 성장 데미지 +0.231",
+        "source_slot": 2,
+        "display_factor": 0.7
       },
       {
         "type_code": 360,
         "namespace": "artifact_aType",
         "type_name": "(성별 남성 장착시) 모든 용병의 성장 데미지",
         "value": 8.0,
-        "value_display": "8",
-        "description": "(성별 남성 장착시) 모든 용병의 성장 데미지 +8",
+        "value_display": "32",
+        "description": "(성별 남성 장착시) 모든 용병의 성장 데미지 +32",
         "source_slot": 3,
         "condition": {
           "kind": "gender",
@@ -34891,15 +34927,16 @@
           "raw_text": "(성별 남성 장착시)",
           "operator": "requires",
           "negated": false
-        }
+        },
+        "display_factor": 4.0
       },
       {
         "type_code": 361,
         "namespace": "artifact_aType",
         "type_name": "(성별 여성 장착시) 모든 용병의 성장 데미지",
         "value": 10.0,
-        "value_display": "10",
-        "description": "(성별 여성 장착시) 모든 용병의 성장 데미지 +10",
+        "value_display": "40",
+        "description": "(성별 여성 장착시) 모든 용병의 성장 데미지 +40",
         "source_slot": 4,
         "condition": {
           "kind": "gender",
@@ -34907,7 +34944,8 @@
           "raw_text": "(성별 여성 장착시)",
           "operator": "requires",
           "negated": false
-        }
+        },
+        "display_factor": 4.0
       }
     ],
     "captureEvidence": {
@@ -36020,9 +36058,10 @@
         "namespace": "artifact_aType",
         "type_name": "성장 데미지",
         "value": 50.0,
-        "value_display": "50",
-        "description": "성장 데미지 +50",
-        "source_slot": 2
+        "value_display": "78",
+        "description": "성장 데미지 +78",
+        "source_slot": 2,
+        "display_factor": 1.56
       },
       {
         "type_code": 43,
@@ -36038,8 +36077,8 @@
         "namespace": "artifact_aType",
         "type_name": "(종족 언데드 장착시) 성장 데미지",
         "value": 40.0,
-        "value_display": "40",
-        "description": "(종족 언데드 장착시) 성장 데미지 +40",
+        "value_display": "62.4",
+        "description": "(종족 언데드 장착시) 성장 데미지 +62.4",
         "source_slot": 4,
         "condition": {
           "kind": "race",
@@ -36047,7 +36086,8 @@
           "raw_text": "(종족 언데드 장착시)",
           "operator": "requires",
           "negated": false
-        }
+        },
+        "display_factor": 1.56
       }
     ],
     "captureEvidence": {
@@ -36184,9 +36224,10 @@
         "namespace": "artifact_aType",
         "type_name": "성장 데미지",
         "value": 56.0,
-        "value_display": "56",
-        "description": "성장 데미지 +56",
-        "source_slot": 1
+        "value_display": "87.36",
+        "description": "성장 데미지 +87.36",
+        "source_slot": 1,
+        "display_factor": 1.56
       },
       {
         "type_code": 80,
@@ -43152,9 +43193,10 @@
         "namespace": "artifact_aType",
         "type_name": "성장 데미지",
         "value": 66.0,
-        "value_display": "66",
-        "description": "성장 데미지 +66",
-        "source_slot": 1
+        "value_display": "102.96",
+        "description": "성장 데미지 +102.96",
+        "source_slot": 1,
+        "display_factor": 1.56
       },
       {
         "type_code": 80,
@@ -43170,18 +43212,20 @@
         "namespace": "artifact_aType",
         "type_name": "모든 용병의 성장 데미지",
         "value": 14.6,
-        "value_display": "14.6",
-        "description": "모든 용병의 성장 데미지 +14.6",
-        "source_slot": 3
+        "value_display": "58.4",
+        "description": "모든 용병의 성장 데미지 +58.4",
+        "source_slot": 3,
+        "display_factor": 4.0
       },
       {
         "type_code": 59,
         "namespace": "artifact_aType",
         "type_name": "모든 용병의 클릭 성장 데미지",
         "value": 0.37,
-        "value_display": "0.37",
-        "description": "모든 용병의 클릭 성장 데미지 +0.37",
-        "source_slot": 4
+        "value_display": "0.259",
+        "description": "모든 용병의 클릭 성장 데미지 +0.259",
+        "source_slot": 4,
+        "display_factor": 0.7
       }
     ],
     "captureEvidence": {
@@ -45847,9 +45891,10 @@
         "namespace": "artifact_aType",
         "type_name": "성장 데미지",
         "value": 62.0,
-        "value_display": "62",
-        "description": "성장 데미지 +62",
-        "source_slot": 1
+        "value_display": "96.72",
+        "description": "성장 데미지 +96.72",
+        "source_slot": 1,
+        "display_factor": 1.56
       },
       {
         "type_code": 80,
@@ -46987,9 +47032,10 @@
         "namespace": "artifact_aType",
         "type_name": "모든 용병의 성장 데미지",
         "value": 16.0,
-        "value_display": "16",
-        "description": "모든 용병의 성장 데미지 +16",
-        "source_slot": 3
+        "value_display": "64",
+        "description": "모든 용병의 성장 데미지 +64",
+        "source_slot": 3,
+        "display_factor": 4.0
       },
       {
         "type_code": 452,
@@ -48738,9 +48784,10 @@
         "namespace": "artifact_aType",
         "type_name": "성장 데미지",
         "value": 66.0,
-        "value_display": "66",
-        "description": "성장 데미지 +66",
-        "source_slot": 1
+        "value_display": "102.96",
+        "description": "성장 데미지 +102.96",
+        "source_slot": 1,
+        "display_factor": 1.56
       },
       {
         "type_code": 80,
@@ -48910,18 +48957,20 @@
         "namespace": "artifact_aType",
         "type_name": "모든 용병의 성장 데미지",
         "value": 14.6,
-        "value_display": "14.6",
-        "description": "모든 용병의 성장 데미지 +14.6",
-        "source_slot": 3
+        "value_display": "58.4",
+        "description": "모든 용병의 성장 데미지 +58.4",
+        "source_slot": 3,
+        "display_factor": 4.0
       },
       {
         "type_code": 59,
         "namespace": "artifact_aType",
         "type_name": "모든 용병의 클릭 성장 데미지",
         "value": 0.37,
-        "value_display": "0.37",
-        "description": "모든 용병의 클릭 성장 데미지 +0.37",
-        "source_slot": 4
+        "value_display": "0.259",
+        "description": "모든 용병의 클릭 성장 데미지 +0.259",
+        "source_slot": 4,
+        "display_factor": 0.7
       }
     ],
     "captureStatus": "game_data",
@@ -49424,9 +49473,10 @@
         "namespace": "artifact_aType",
         "type_name": "성장 데미지",
         "value": 72.0,
-        "value_display": "72",
-        "description": "성장 데미지 +72",
-        "source_slot": 1
+        "value_display": "112.32",
+        "description": "성장 데미지 +112.32",
+        "source_slot": 1,
+        "display_factor": 1.56
       },
       {
         "type_code": 80,
@@ -50901,18 +50951,20 @@
         "namespace": "artifact_aType",
         "type_name": "성장 데미지",
         "value": 17.0,
-        "value_display": "17",
-        "description": "성장 데미지 +17",
-        "source_slot": 1
+        "value_display": "26.52",
+        "description": "성장 데미지 +26.52",
+        "source_slot": 1,
+        "display_factor": 1.56
       },
       {
         "type_code": 55,
         "namespace": "artifact_aType",
         "type_name": "모든 용병의 성장 데미지",
         "value": 4.5,
-        "value_display": "4.5",
-        "description": "모든 용병의 성장 데미지 +4.5",
-        "source_slot": 2
+        "value_display": "18",
+        "description": "모든 용병의 성장 데미지 +18",
+        "source_slot": 2,
+        "display_factor": 4.0
       },
       {
         "type_code": 3111,

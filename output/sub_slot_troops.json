@@ -4496,7 +4496,7 @@
     "effects": [
       0.03,
       0.03,
-      0.02
+      0.03
     ],
     "effects_resolved": [
       {
@@ -4516,9 +4516,9 @@
       {
         "type_code": 430,
         "type_name": "개성이 베디스펍인 용병의 행운 확률 +[베디스펍] 용병 수 X%",
-        "value": 0.02,
-        "value_display": "2",
-        "description": "개성이 베디스펍인 용병의 행운 확률 +[베디스펍] 용병 수 X 2%"
+        "value": 0.03,
+        "value_display": "3",
+        "description": "개성이 베디스펍인 용병의 행운 확률 +[베디스펍] 용병 수 X 3%"
       }
     ],
     "randomValue": 0

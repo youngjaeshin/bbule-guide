@@ -11093,10 +11093,10 @@
               "source_slot": 2,
               "type_code": 488,
               "type_name": "종족이 무형체인 용병의 행운 확률 +[무형체] 용병 수 X",
-              "value": 0.008,
-              "value_display": "0.8%",
-              "description": "종족이 무형체인 용병의 행운 확률 +[무형체] 용병 수 X 0.8%",
-              "observed_display": "0.8%"
+              "value": 0.012,
+              "value_display": "1.2%",
+              "description": "종족이 무형체인 용병의 행운 확률 +[무형체] 용병 수 X 1.2%",
+              "observed_display": "1.2%"
             }
           ],
           "evidence": {
@@ -11107,7 +11107,8 @@
             "checkbox_state": "unchecked_or_not_shown",
             "game_version": "v.1886a",
             "captured_at": "2026-11-02T11:50:36.826017+09:00",
-            "review": "visually_confirmed_increase_excluded_values"
+            "review": "visually_confirmed_increase_excluded_values",
+            "game_db_update": "v.1897 무형의 존재감 값 (게임 DB 2026-12-17)"
           }
         },
         "1": {
@@ -13842,17 +13843,17 @@
             {
               "type_code": 487,
               "type_name": "종족이 무형체인 용병의 최종 데미지 +[무형체] 용병 수 X",
-              "value": 0.012,
-              "value_display": "1.2%",
-              "description": "종족이 무형체인 용병의 최종 데미지 +[무형체] 용병 수 X 1.2%",
+              "value": 0.016,
+              "value_display": "1.6%",
+              "description": "종족이 무형체인 용병의 최종 데미지 +[무형체] 용병 수 X 1.6%",
               "observed_display": null
             },
             {
               "type_code": 488,
               "type_name": "종족이 무형체인 용병의 행운 확률 +[무형체] 용병 수 X",
-              "value": 0.008,
-              "value_display": "0.8%",
-              "description": "종족이 무형체인 용병의 행운 확률 +[무형체] 용병 수 X 0.8%",
+              "value": 0.012,
+              "value_display": "1.2%",
+              "description": "종족이 무형체인 용병의 행운 확률 +[무형체] 용병 수 X 1.2%",
               "observed_display": null
             }
           ]
@@ -13886,17 +13887,17 @@
             {
               "type_code": 487,
               "type_name": "종족이 무형체인 용병의 최종 데미지 +[무형체] 용병 수 X",
-              "value": 0.012,
-              "value_display": "1.2%",
-              "description": "종족이 무형체인 용병의 최종 데미지 +[무형체] 용병 수 X 1.2%",
+              "value": 0.016,
+              "value_display": "1.6%",
+              "description": "종족이 무형체인 용병의 최종 데미지 +[무형체] 용병 수 X 1.6%",
               "observed_display": null
             },
             {
               "type_code": 488,
               "type_name": "종족이 무형체인 용병의 행운 확률 +[무형체] 용병 수 X",
-              "value": 0.008,
-              "value_display": "0.8%",
-              "description": "종족이 무형체인 용병의 행운 확률 +[무형체] 용병 수 X 0.8%",
+              "value": 0.012,
+              "value_display": "1.2%",
+              "description": "종족이 무형체인 용병의 행운 확률 +[무형체] 용병 수 X 1.2%",
               "observed_display": null
             }
           ]
