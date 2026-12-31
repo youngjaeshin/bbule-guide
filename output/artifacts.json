@@ -3585,7 +3585,7 @@
       7.2,
       0.24,
       0.24,
-      0.2
+      0.3
     ],
     "effects_resolved": [
       {
@@ -3633,10 +3633,10 @@
       {
         "type_code": -1,
         "type_name": "[아르케로",
-        "value": 0.2,
-        "value_display": "0.14",
-        "description": "[아르케로 위도우메이커] 모든 용병의 클릭 성장 데미지 0.14",
-        "display_factor": 0.7
+        "value": 0.3,
+        "value_display": "0.298",
+        "description": "[아르케로 위도우메이커] 모든 용병의 클릭 성장 데미지 0.298",
+        "display_factor": 0.994
       },
       {
         "type_code": -3,
@@ -3682,7 +3682,7 @@
         "source_scope": "game_data values 1890 TEST_6"
       }
     ],
-    "gameValues": "1890"
+    "gameValues": "1903"
   },
   {
     "index": 59,
@@ -3705,7 +3705,7 @@
       49999.0,
       0.99,
       0.019,
-      12.0
+      24.0
     ],
     "effects_resolved": [
       {
@@ -3746,10 +3746,10 @@
       {
         "type_code": -1,
         "type_name": "[아르케로",
-        "value": 12.0,
-        "value_display": "48",
-        "description": "[아르케로 새비지 스컬] 모든 용병의 성장 데미지 48",
-        "display_factor": 4.0
+        "value": 24.0,
+        "value_display": "24",
+        "description": "[아르케로 새비지 스컬] 모든 용병의 성장 데미지 24",
+        "display_factor": 1.0
       },
       {
         "type_code": -3,
@@ -3795,7 +3795,7 @@
         "source_scope": "game_data values 1890 TEST_6"
       }
     ],
-    "gameValues": "1890"
+    "gameValues": "1903"
   },
   {
     "index": 60,
@@ -4273,10 +4273,10 @@
       {
         "type_code": -1,
         "type_name": "성장",
-        "value": 0,
-        "value_display": "39",
-        "description": "성장 데미지 39",
-        "display_factor": 1.56
+        "value": 50.0,
+        "value_display": "50",
+        "description": "성장 데미지 50",
+        "display_factor": 1.0
       },
       {
         "type_code": -1,
@@ -4352,7 +4352,8 @@
         "source_type": "legacy_guide",
         "source_scope": "effects_not_independently_rechecked"
       }
-    ]
+    ],
+    "gameValues": "1903"
   },
   {
     "index": 65,
@@ -4723,10 +4724,10 @@
       {
         "type_code": -1,
         "type_name": "성장",
-        "value": 0,
-        "value_display": "42.12",
-        "description": "성장 데미지 42.12",
-        "display_factor": 1.56
+        "value": 54.0,
+        "value_display": "54",
+        "description": "성장 데미지 54",
+        "display_factor": 1.0
       },
       {
         "type_code": -1,
@@ -4809,7 +4810,8 @@
         "source_type": "legacy_guide",
         "source_scope": "effects_not_independently_rechecked"
       }
-    ]
+    ],
+    "gameValues": "1903"
   },
   {
     "index": 69,
@@ -5180,10 +5182,10 @@
       {
         "type_code": -1,
         "type_name": "성장",
-        "value": 0,
-        "value_display": "68.64",
-        "description": "성장 데미지 68.64",
-        "display_factor": 1.56
+        "value": 88.0,
+        "value_display": "88",
+        "description": "성장 데미지 88",
+        "display_factor": 1.0
       },
       {
         "type_code": -1,
@@ -5259,7 +5261,8 @@
         "source_type": "legacy_guide",
         "source_scope": "effects_not_independently_rechecked"
       }
-    ]
+    ],
+    "gameValues": "1903"
   },
   {
     "index": 73,
@@ -11980,7 +11983,7 @@
     ],
     "aEffect": [
       0.07,
-      10.0,
+      20.0,
       12.0
     ],
     "effects_resolved": [
@@ -11997,11 +12000,11 @@
         "type_code": 79,
         "namespace": "artifact_aType",
         "type_name": "성장 데미지",
-        "value": 10.0,
-        "value_display": "15.6",
-        "description": "성장 데미지 +15.6",
+        "value": 20.0,
+        "value_display": "20",
+        "description": "성장 데미지 +20",
         "source_slot": 2,
-        "display_factor": 1.56
+        "display_factor": 1.0
       },
       {
         "type_code": 224,
@@ -12038,7 +12041,8 @@
         "captured_at": "2026-11-02T07:58:55.184912+09:00",
         "effects_verified": true
       }
-    ]
+    ],
+    "gameValues": "1903"
   },
   {
     "index": 174,
@@ -12058,7 +12062,7 @@
     ],
     "aEffect": [
       0.2,
-      10.0,
+      20.0,
       0.1
     ],
     "effects_resolved": [
@@ -12075,11 +12079,11 @@
         "type_code": 79,
         "namespace": "artifact_aType",
         "type_name": "성장 데미지",
-        "value": 10.0,
-        "value_display": "15.6",
-        "description": "성장 데미지 +15.6",
+        "value": 20.0,
+        "value_display": "20",
+        "description": "성장 데미지 +20",
         "source_slot": 2,
-        "display_factor": 1.56
+        "display_factor": 1.0
       },
       {
         "type_code": 434,
@@ -12116,7 +12120,8 @@
         "captured_at": "2026-11-02T07:58:55.184912+09:00",
         "effects_verified": true
       }
-    ]
+    ],
+    "gameValues": "1903"
   },
   {
     "index": 175,
@@ -12136,7 +12141,7 @@
     ],
     "aEffect": [
       0.07,
-      10.0,
+      20.0,
       0.015
     ],
     "effects_resolved": [
@@ -12153,11 +12158,11 @@
         "type_code": 79,
         "namespace": "artifact_aType",
         "type_name": "성장 데미지",
-        "value": 10.0,
-        "value_display": "15.6",
-        "description": "성장 데미지 +15.6",
+        "value": 20.0,
+        "value_display": "20",
+        "description": "성장 데미지 +20",
         "source_slot": 2,
-        "display_factor": 1.56
+        "display_factor": 1.0
       },
       {
         "type_code": 568,
@@ -12194,7 +12199,8 @@
         "captured_at": "2026-11-02T07:59:02.714839+09:00",
         "effects_verified": true
       }
-    ]
+    ],
+    "gameValues": "1903"
   },
   {
     "index": 176,
@@ -12214,7 +12220,7 @@
     ],
     "aEffect": [
       0.008,
-      10.0,
+      20.0,
       0.06
     ],
     "effects_resolved": [
@@ -12231,11 +12237,11 @@
         "type_code": 79,
         "namespace": "artifact_aType",
         "type_name": "성장 데미지",
-        "value": 10.0,
-        "value_display": "15.6",
-        "description": "성장 데미지 +15.6",
+        "value": 20.0,
+        "value_display": "20",
+        "description": "성장 데미지 +20",
         "source_slot": 2,
-        "display_factor": 1.56
+        "display_factor": 1.0
       },
       {
         "type_code": 569,
@@ -12272,7 +12278,8 @@
         "captured_at": "2026-11-02T07:59:02.714839+09:00",
         "effects_verified": true
       }
-    ]
+    ],
+    "gameValues": "1903"
   },
   {
     "index": 177,
@@ -15617,7 +15624,7 @@
       470
     ],
     "aEffect": [
-      0.03,
+      0.06,
       0.06,
       0.03,
       0.08
@@ -15627,9 +15634,9 @@
         "type_code": 21,
         "namespace": "artifact_aType",
         "type_name": "모든 용병의 강타 배수",
-        "value": 0.03,
-        "value_display": "0.03",
-        "description": "모든 용병의 강타 배수 +0.03",
+        "value": 0.06,
+        "value_display": "0.06",
+        "description": "모든 용병의 강타 배수 +0.06",
         "source_slot": 1
       },
       {
@@ -15692,7 +15699,8 @@
         "captured_at": "2026-11-02T08:06:03.965805+09:00",
         "effects_verified": true
       }
-    ]
+    ],
+    "gameValues": "1903"
   },
   {
     "index": 216,
@@ -15802,8 +15810,8 @@
     "aEffect": [
       0.06,
       0.1,
-      2.6,
-      5.2
+      4.1,
+      8.2
     ],
     "effects_resolved": [
       {
@@ -15828,9 +15836,9 @@
         "type_code": 247,
         "namespace": "artifact_aType",
         "type_name": "(개성 델로어 마법학교 장착시) 모든 용병 의 성장 데미지",
-        "value": 2.6,
-        "value_display": "10.4",
-        "description": "(개성 델로어 마법학교 장착시) 모든 용병 의 성장 데미지 +10.4",
+        "value": 4.1,
+        "value_display": "4.1",
+        "description": "(개성 델로어 마법학교 장착시) 모든 용병 의 성장 데미지 +4.1",
         "source_slot": 3,
         "condition": {
           "kind": "personality",
@@ -15839,15 +15847,15 @@
           "operator": "requires",
           "negated": false
         },
-        "display_factor": 4.0
+        "display_factor": 1.0
       },
       {
         "type_code": 472,
         "namespace": "artifact_aType",
         "type_name": "(델로어 세트 완성시) 모든 용병의 성장 데미지",
-        "value": 5.2,
-        "value_display": "20.8",
-        "description": "(델로어 세트 완성시) 모든 용병의 성장 데미지 +20.8",
+        "value": 8.2,
+        "value_display": "8.2",
+        "description": "(델로어 세트 완성시) 모든 용병의 성장 데미지 +8.2",
         "source_slot": 4,
         "condition": {
           "kind": "set_completed",
@@ -15856,7 +15864,7 @@
           "operator": "complete_set",
           "negated": false
         },
-        "display_factor": 4.0
+        "display_factor": 1.0
       }
     ],
     "captureEvidence": {
@@ -15882,7 +15890,7 @@
         "source_scope": "game_data values 1890 TEST_6"
       }
     ],
-    "gameValues": "1890"
+    "gameValues": "1903"
   },
   {
     "index": 218,
@@ -15902,7 +15910,7 @@
       473
     ],
     "aEffect": [
-      0.008,
+      0.016,
       0.05,
       0.4,
       0.3
@@ -15912,9 +15920,9 @@
         "type_code": 92,
         "namespace": "artifact_aType",
         "type_name": "모든 용병의 추가 클릭 데미지",
-        "value": 0.008,
-        "value_display": "0.8%",
-        "description": "모든 용병의 추가 클릭 데미지 +0.8%",
+        "value": 0.016,
+        "value_display": "1.6%",
+        "description": "모든 용병의 추가 클릭 데미지 +1.6%",
         "source_slot": 1
       },
       {
@@ -15970,7 +15978,8 @@
         "captured_at": "2026-11-02T08:06:11.445523+09:00",
         "effects_verified": true
       }
-    ]
+    ],
+    "gameValues": "1903"
   },
   {
     "index": 219,
@@ -15991,7 +16000,7 @@
     ],
     "aEffect": [
       0.1,
-      20.0,
+      40.0,
       0.4,
       0.5
     ],
@@ -16009,11 +16018,11 @@
         "type_code": 79,
         "namespace": "artifact_aType",
         "type_name": "성장 데미지",
-        "value": 20.0,
-        "value_display": "31.2",
-        "description": "성장 데미지 +31.2",
+        "value": 40.0,
+        "value_display": "40",
+        "description": "성장 데미지 +40",
         "source_slot": 2,
-        "display_factor": 1.56
+        "display_factor": 1.0
       },
       {
         "type_code": 84,
@@ -16059,7 +16068,8 @@
         "captured_at": "2026-11-02T08:04:08.983021+09:00",
         "effects_verified": true
       }
-    ]
+    ],
+    "gameValues": "1903"
   },
   {
     "index": 220,
@@ -16529,7 +16539,7 @@
       0.08,
       0.04,
       0.3,
-      6.0
+      12.0
     ],
     "effects_resolved": [
       {
@@ -16563,9 +16573,9 @@
         "type_code": 474,
         "namespace": "artifact_aType",
         "type_name": "(아티팩트 아이언플라토 플레이트 장착시) 성장 데미지",
-        "value": 6.0,
-        "value_display": "9.36",
-        "description": "(아티팩트 아이언플라토 플레이트 장착시) 성장 데미지 +9.36",
+        "value": 12.0,
+        "value_display": "12",
+        "description": "(아티팩트 아이언플라토 플레이트 장착시) 성장 데미지 +12",
         "source_slot": 4,
         "condition": {
           "kind": "artifact_equipped",
@@ -16574,7 +16584,7 @@
           "operator": "requires",
           "negated": false
         },
-        "display_factor": 1.56
+        "display_factor": 1.0
       }
     ],
     "captureEvidence": {
@@ -16595,7 +16605,8 @@
         "captured_at": "2026-11-02T08:06:25.324342+09:00",
         "effects_verified": true
       }
-    ]
+    ],
+    "gameValues": "1903"
   },
   {
     "index": 226,
@@ -17217,8 +17228,8 @@
       255
     ],
     "aEffect": [
-      4.9,
-      0.05,
+      7.8,
+      0.075,
       0.08,
       0.04
     ],
@@ -17227,21 +17238,21 @@
         "type_code": 55,
         "namespace": "artifact_aType",
         "type_name": "모든 용병의 성장 데미지",
-        "value": 4.9,
-        "value_display": "19.6",
-        "description": "모든 용병의 성장 데미지 +19.6",
+        "value": 7.8,
+        "value_display": "7.8",
+        "description": "모든 용병의 성장 데미지 +7.8",
         "source_slot": 1,
-        "display_factor": 4.0
+        "display_factor": 1.0
       },
       {
         "type_code": 59,
         "namespace": "artifact_aType",
         "type_name": "모든 용병의 클릭 성장 데미지",
-        "value": 0.05,
-        "value_display": "0.035",
-        "description": "모든 용병의 클릭 성장 데미지 +0.035",
+        "value": 0.075,
+        "value_display": "0.075",
+        "description": "모든 용병의 클릭 성장 데미지 +0.075",
         "source_slot": 2,
-        "display_factor": 0.7
+        "display_factor": 0.994
       },
       {
         "type_code": 76,
@@ -17292,7 +17303,7 @@
         "source_scope": "game_data values 1890 TEST_6"
       }
     ],
-    "gameValues": "1890"
+    "gameValues": "1903"
   },
   {
     "index": 234,
@@ -17671,7 +17682,7 @@
       559
     ],
     "aEffect": [
-      0.02,
+      0.04,
       0.05,
       0.08,
       0.12
@@ -17681,9 +17692,9 @@
         "type_code": 21,
         "namespace": "artifact_aType",
         "type_name": "모든 용병의 강타 배수",
-        "value": 0.02,
-        "value_display": "0.02",
-        "description": "모든 용병의 강타 배수 +0.02",
+        "value": 0.04,
+        "value_display": "0.04",
+        "description": "모든 용병의 강타 배수 +0.04",
         "source_slot": 1
       },
       {
@@ -17739,7 +17750,8 @@
         "captured_at": "2026-11-02T08:04:31.444092+09:00",
         "effects_verified": true
       }
-    ]
+    ],
+    "gameValues": "1903"
   },
   {
     "index": 239,
@@ -18303,7 +18315,7 @@
     "aEffect": [
       0.888,
       0.0444,
-      0.0666,
+      0.1,
       0.00888
     ],
     "effects_resolved": [
@@ -18329,9 +18341,9 @@
         "type_code": 21,
         "namespace": "artifact_aType",
         "type_name": "모든 용병의 강타 배수",
-        "value": 0.0666,
-        "value_display": "0.067",
-        "description": "모든 용병의 강타 배수 +0.067",
+        "value": 0.1,
+        "value_display": "0.1",
+        "description": "모든 용병의 강타 배수 +0.1",
         "source_slot": 3
       },
       {
@@ -18369,7 +18381,8 @@
         "captured_at": "2026-11-02T08:04:54.005123+09:00",
         "effects_verified": true
       }
-    ]
+    ],
+    "gameValues": "1903"
   },
   {
     "index": 246,
@@ -18735,7 +18748,7 @@
     ],
     "aEffect": [
       9.0,
-      20.0,
+      40.0,
       0.06,
       0.07
     ],
@@ -18753,11 +18766,11 @@
         "type_code": 79,
         "namespace": "artifact_aType",
         "type_name": "성장 데미지",
-        "value": 20.0,
-        "value_display": "31.2",
-        "description": "성장 데미지 +31.2",
+        "value": 40.0,
+        "value_display": "40",
+        "description": "성장 데미지 +40",
         "source_slot": 2,
-        "display_factor": 1.56
+        "display_factor": 1.0
       },
       {
         "type_code": 44,
@@ -18803,7 +18816,8 @@
         "captured_at": "2026-11-02T08:06:56.562888+09:00",
         "effects_verified": true
       }
-    ]
+    ],
+    "gameValues": "1903"
   },
   {
     "index": 251,
@@ -19782,7 +19796,7 @@
     ],
     "aEffect": [
       0.11,
-      20.0,
+      40.0,
       0.36,
       2.4
     ],
@@ -19800,11 +19814,11 @@
         "type_code": 79,
         "namespace": "artifact_aType",
         "type_name": "성장 데미지",
-        "value": 20.0,
-        "value_display": "31.2",
-        "description": "성장 데미지 +31.2",
+        "value": 40.0,
+        "value_display": "40",
+        "description": "성장 데미지 +40",
         "source_slot": 2,
-        "display_factor": 1.56
+        "display_factor": 1.0
       },
       {
         "type_code": 6,
@@ -19850,7 +19864,8 @@
         "captured_at": "2026-11-02T08:07:27.472839+09:00",
         "effects_verified": true
       }
-    ]
+    ],
+    "gameValues": "1903"
   },
   {
     "index": 263,
@@ -22215,8 +22230,8 @@
     ],
     "aEffect": [
       0.55,
-      5.2,
-      0.15,
+      8.2,
+      0.225,
       0.06
     ],
     "effects_resolved": [
@@ -22233,21 +22248,21 @@
         "type_code": 55,
         "namespace": "artifact_aType",
         "type_name": "모든 용병의 성장 데미지",
-        "value": 5.2,
-        "value_display": "20.8",
-        "description": "모든 용병의 성장 데미지 +20.8",
+        "value": 8.2,
+        "value_display": "8.2",
+        "description": "모든 용병의 성장 데미지 +8.2",
         "source_slot": 2,
-        "display_factor": 4.0
+        "display_factor": 1.0
       },
       {
         "type_code": 59,
         "namespace": "artifact_aType",
         "type_name": "모든 용병의 클릭 성장 데미지",
-        "value": 0.15,
-        "value_display": "0.105",
-        "description": "모든 용병의 클릭 성장 데미지 +0.105",
+        "value": 0.225,
+        "value_display": "0.224",
+        "description": "모든 용병의 클릭 성장 데미지 +0.224",
         "source_slot": 3,
-        "display_factor": 0.7
+        "display_factor": 0.994
       },
       {
         "type_code": 71,
@@ -22282,7 +22297,7 @@
         "source_scope": "game_data values 1890 TEST_6"
       }
     ],
-    "gameValues": "1890"
+    "gameValues": "1903"
   },
   {
     "index": 298,
@@ -22303,7 +22318,7 @@
     ],
     "aEffect": [
       12.0,
-      34.0,
+      68.0,
       0.16,
       0.08
     ],
@@ -22321,11 +22336,11 @@
         "type_code": 79,
         "namespace": "artifact_aType",
         "type_name": "성장 데미지",
-        "value": 34.0,
-        "value_display": "53.04",
-        "description": "성장 데미지 +53.04",
+        "value": 68.0,
+        "value_display": "68",
+        "description": "성장 데미지 +68",
         "source_slot": 2,
-        "display_factor": 1.56
+        "display_factor": 1.0
       },
       {
         "type_code": 284,
@@ -22378,7 +22393,8 @@
         "captured_at": "2026-11-02T08:06:48.041800+09:00",
         "effects_verified": true
       }
-    ]
+    ],
+    "gameValues": "1903"
   },
   {
     "index": 299,
@@ -22665,7 +22681,7 @@
       0.08,
       0.4,
       0.1,
-      0.1
+      0.15
     ],
     "effects_resolved": [
       {
@@ -22699,9 +22715,9 @@
         "type_code": 495,
         "namespace": "artifact_aType",
         "type_name": "(아티팩트 프로비던스 로브 장착시) 모든 용병의 클릭 성장 데미지",
-        "value": 0.1,
-        "value_display": "0.07",
-        "description": "(아티팩트 프로비던스 로브 장착시) 모든 용병의 클릭 성장 데미지 +0.07",
+        "value": 0.15,
+        "value_display": "0.149",
+        "description": "(아티팩트 프로비던스 로브 장착시) 모든 용병의 클릭 성장 데미지 +0.149",
         "source_slot": 4,
         "condition": {
           "kind": "artifact_equipped",
@@ -22710,7 +22726,7 @@
           "operator": "requires",
           "negated": false
         },
-        "display_factor": 0.7
+        "display_factor": 0.994
       }
     ],
     "captureEvidence": {
@@ -22731,7 +22747,8 @@
         "captured_at": "2026-11-02T08:06:56.562888+09:00",
         "effects_verified": true
       }
-    ]
+    ],
+    "gameValues": "1903"
   },
   {
     "index": 303,
@@ -22862,21 +22879,21 @@
       498
     ],
     "aEffect": [
-      20.0,
+      40.0,
       0.06,
       0.006,
-      12.0
+      24.0
     ],
     "effects_resolved": [
       {
         "type_code": 79,
         "namespace": "artifact_aType",
         "type_name": "성장 데미지",
-        "value": 20.0,
-        "value_display": "31.2",
-        "description": "성장 데미지 +31.2",
+        "value": 40.0,
+        "value_display": "40",
+        "description": "성장 데미지 +40",
         "source_slot": 1,
-        "display_factor": 1.56
+        "display_factor": 1.0
       },
       {
         "type_code": 18,
@@ -22900,9 +22917,9 @@
         "type_code": 498,
         "namespace": "artifact_aType",
         "type_name": "(쉐도우 레이븐 세트 완성시) 성장 데미지",
-        "value": 12.0,
-        "value_display": "18.72",
-        "description": "(쉐도우 레이븐 세트 완성시) 성장 데미지 +18.72",
+        "value": 24.0,
+        "value_display": "24",
+        "description": "(쉐도우 레이븐 세트 완성시) 성장 데미지 +24",
         "source_slot": 4,
         "condition": {
           "kind": "set_completed",
@@ -22911,7 +22928,7 @@
           "operator": "complete_set",
           "negated": false
         },
-        "display_factor": 1.56
+        "display_factor": 1.0
       }
     ],
     "captureEvidence": {
@@ -22932,7 +22949,8 @@
         "captured_at": "2026-11-02T08:07:44.572088+09:00",
         "effects_verified": true
       }
-    ]
+    ],
+    "gameValues": "1903"
   },
   {
     "index": 305,
@@ -23232,8 +23250,8 @@
     "aEffect": [
       8.0,
       0.06,
-      6.0,
-      10.0
+      12.0,
+      20.0
     ],
     "effects_resolved": [
       {
@@ -23280,9 +23298,9 @@
         "type_code": 291,
         "namespace": "artifact_aType",
         "type_name": "(개성 동정 장착시) 성장 데미지",
-        "value": 6.0,
-        "value_display": "9.36",
-        "description": "(개성 동정 장착시) 성장 데미지 +9.36",
+        "value": 12.0,
+        "value_display": "12",
+        "description": "(개성 동정 장착시) 성장 데미지 +12",
         "source_slot": 3,
         "condition": {
           "kind": "personality",
@@ -23291,15 +23309,15 @@
           "operator": "requires",
           "negated": false
         },
-        "display_factor": 1.56
+        "display_factor": 1.0
       },
       {
         "type_code": 497,
         "namespace": "artifact_aType",
         "type_name": "(아티팩트 랜트브룩 프로텍터 아머 장착시) 성장 데미지",
-        "value": 10.0,
-        "value_display": "15.6",
-        "description": "(아티팩트 랜트브룩 프로텍터 아머 장착시) 성장 데미지 +15.6",
+        "value": 20.0,
+        "value_display": "20",
+        "description": "(아티팩트 랜트브룩 프로텍터 아머 장착시) 성장 데미지 +20",
         "source_slot": 4,
         "condition": {
           "kind": "artifact_equipped",
@@ -23308,7 +23326,7 @@
           "operator": "requires",
           "negated": false
         },
-        "display_factor": 1.56
+        "display_factor": 1.0
       }
     ],
     "captureEvidence": {
@@ -23329,7 +23347,8 @@
         "captured_at": "2026-11-02T08:07:57.504614+09:00",
         "effects_verified": true
       }
-    ]
+    ],
+    "gameValues": "1903"
   },
   {
     "index": 309,
@@ -23901,7 +23920,7 @@
       0.6,
       0.03,
       0.3,
-      6.0
+      12.0
     ],
     "effects_resolved": [
       {
@@ -23942,9 +23961,9 @@
         "type_code": 508,
         "namespace": "artifact_aType",
         "type_name": "(아티팩트 발할라 이너 사이트 후드 장착시 ) 성장 데미지",
-        "value": 6.0,
-        "value_display": "9.36",
-        "description": "(아티팩트 발할라 이너 사이트 후드 장착시 ) 성장 데미지 +9.36",
+        "value": 12.0,
+        "value_display": "12",
+        "description": "(아티팩트 발할라 이너 사이트 후드 장착시 ) 성장 데미지 +12",
         "source_slot": 4,
         "condition": {
           "kind": "artifact_equipped",
@@ -23953,7 +23972,7 @@
           "operator": "requires",
           "negated": false
         },
-        "display_factor": 1.56
+        "display_factor": 1.0
       }
     ],
     "captureEvidence": {
@@ -23974,7 +23993,8 @@
         "captured_at": "2026-11-02T08:08:19.156124+09:00",
         "effects_verified": true
       }
-    ]
+    ],
+    "gameValues": "1903"
   },
   {
     "index": 316,
@@ -24593,7 +24613,7 @@
     "aEffect": [
       0.02,
       0.06,
-      3.0
+      4.8
     ],
     "effects_resolved": [
       {
@@ -24618,9 +24638,9 @@
         "type_code": 299,
         "namespace": "artifact_aType",
         "type_name": "(종교 콰소스 장착시) 모든 용병의 성장 데미지",
-        "value": 3.0,
-        "value_display": "12",
-        "description": "(종교 콰소스 장착시) 모든 용병의 성장 데미지 +12",
+        "value": 4.8,
+        "value_display": "4.8",
+        "description": "(종교 콰소스 장착시) 모든 용병의 성장 데미지 +4.8",
         "source_slot": 3,
         "condition": {
           "kind": "religion",
@@ -24629,7 +24649,7 @@
           "operator": "requires",
           "negated": false
         },
-        "display_factor": 4.0
+        "display_factor": 1.0
       }
     ],
     "captureEvidence": {
@@ -24655,7 +24675,7 @@
         "source_scope": "game_data values 1890 TEST_6"
       }
     ],
-    "gameValues": "1890"
+    "gameValues": "1903"
   },
   {
     "index": 325,
@@ -24784,7 +24804,7 @@
     "aEffect": [
       0.6,
       0.01,
-      0.1,
+      0.15,
       0.1
     ],
     "effects_resolved": [
@@ -24826,9 +24846,9 @@
       {
         "type_code": -1,
         "type_name": "모든",
-        "value": 0,
-        "value_display": "10%",
-        "description": "모든 용병의 추가 클릭 데미지 10%"
+        "value": 0.15,
+        "value_display": "15%",
+        "description": "모든 용병의 추가 클릭 데미지 15%"
       },
       {
         "type_code": -1,
@@ -24876,7 +24896,8 @@
         "source_type": "legacy_guide",
         "source_scope": "effects_not_independently_rechecked"
       }
-    ]
+    ],
+    "gameValues": "1903"
   },
   {
     "index": 327,
@@ -26014,7 +26035,7 @@
       0.02,
       0.08,
       0.012,
-      20.0
+      40.0
     ],
     "effects_resolved": [
       {
@@ -26048,9 +26069,9 @@
         "type_code": 525,
         "namespace": "artifact_aType",
         "type_name": "(아티팩트 파라곤 스파이어드 헬름 장착시) 성장 데미지",
-        "value": 20.0,
-        "value_display": "31.2",
-        "description": "(아티팩트 파라곤 스파이어드 헬름 장착시) 성장 데미지 +31.2",
+        "value": 40.0,
+        "value_display": "40",
+        "description": "(아티팩트 파라곤 스파이어드 헬름 장착시) 성장 데미지 +40",
         "source_slot": 4,
         "condition": {
           "kind": "artifact_equipped",
@@ -26059,7 +26080,7 @@
           "operator": "requires",
           "negated": false
         },
-        "display_factor": 1.56
+        "display_factor": 1.0
       }
     ],
     "captureEvidence": {
@@ -26080,7 +26101,8 @@
         "captured_at": "2026-11-02T08:11:12.904230+09:00",
         "effects_verified": true
       }
-    ]
+    ],
+    "gameValues": "1903"
   },
   {
     "index": 340,
@@ -27652,7 +27674,7 @@
       0.6,
       0.45,
       0.08,
-      0.045
+      0.05
     ],
     "effects_resolved": [
       {
@@ -27686,9 +27708,9 @@
         "type_code": 310,
         "namespace": "artifact_aType",
         "type_name": "(개성 일루미나티 대학교 장착시) 모든 용 병의 추가 클릭 데미지",
-        "value": 0.045,
-        "value_display": "4.5%",
-        "description": "(개성 일루미나티 대학교 장착시) 모든 용 병의 추가 클릭 데미지 +4.5%",
+        "value": 0.05,
+        "value_display": "5%",
+        "description": "(개성 일루미나티 대학교 장착시) 모든 용 병의 추가 클릭 데미지 +5%",
         "source_slot": 4,
         "condition": {
           "kind": "personality",
@@ -27717,7 +27739,8 @@
         "captured_at": "2026-11-02T08:09:53.786232+09:00",
         "effects_verified": true
       }
-    ]
+    ],
+    "gameValues": "1903"
   },
   {
     "index": 358,
@@ -28089,7 +28112,7 @@
       315
     ],
     "aEffect": [
-      32.0,
+      64.0,
       0.035,
       0.05,
       0.4
@@ -28099,11 +28122,11 @@
         "type_code": 79,
         "namespace": "artifact_aType",
         "type_name": "성장 데미지",
-        "value": 32.0,
-        "value_display": "49.92",
-        "description": "성장 데미지 +49.92",
+        "value": 64.0,
+        "value_display": "64",
+        "description": "성장 데미지 +64",
         "source_slot": 1,
-        "display_factor": 1.56
+        "display_factor": 1.0
       },
       {
         "type_code": 50,
@@ -28158,7 +28181,8 @@
         "captured_at": "2026-11-02T08:10:07.694125+09:00",
         "effects_verified": true
       }
-    ]
+    ],
+    "gameValues": "1903"
   },
   {
     "index": 363,
@@ -28367,8 +28391,8 @@
     "aEffect": [
       0.666,
       0.01,
-      0.2,
-      6.66
+      0.3,
+      10.6
     ],
     "effects_resolved": [
       {
@@ -28393,19 +28417,19 @@
         "type_code": 59,
         "namespace": "artifact_aType",
         "type_name": "모든 용병의 클릭 성장 데미지",
-        "value": 0.2,
-        "value_display": "0.14",
-        "description": "모든 용병의 클릭 성장 데미지 +0.14",
+        "value": 0.3,
+        "value_display": "0.298",
+        "description": "모든 용병의 클릭 성장 데미지 +0.298",
         "source_slot": 3,
-        "display_factor": 0.7
+        "display_factor": 0.994
       },
       {
         "type_code": 318,
         "namespace": "artifact_aType",
         "type_name": "(종족 악마 장착시) 모든 용병의 성장 데미 지",
-        "value": 6.66,
-        "value_display": "26.64",
-        "description": "(종족 악마 장착시) 모든 용병의 성장 데미 지 +26.64",
+        "value": 10.6,
+        "value_display": "10.6",
+        "description": "(종족 악마 장착시) 모든 용병의 성장 데미 지 +10.6",
         "source_slot": 4,
         "condition": {
           "kind": "race",
@@ -28414,7 +28438,7 @@
           "operator": "requires",
           "negated": false
         },
-        "display_factor": 4.0
+        "display_factor": 1.0
       }
     ],
     "captureEvidence": {
@@ -28440,7 +28464,7 @@
         "source_scope": "game_data values 1890 TEST_6"
       }
     ],
-    "gameValues": "1890"
+    "gameValues": "1903"
   },
   {
     "index": 366,
@@ -28462,7 +28486,7 @@
     "aEffect": [
       0.4,
       1.4,
-      6.0,
+      9.6,
       0.04
     ],
     "effects_resolved": [
@@ -28488,11 +28512,11 @@
         "type_code": 55,
         "namespace": "artifact_aType",
         "type_name": "모든 용병의 성장 데미지",
-        "value": 6.0,
-        "value_display": "24",
-        "description": "모든 용병의 성장 데미지 +24",
+        "value": 9.6,
+        "value_display": "9.6",
+        "description": "모든 용병의 성장 데미지 +9.6",
         "source_slot": 3,
-        "display_factor": 4.0
+        "display_factor": 1.0
       },
       {
         "type_code": 319,
@@ -28534,7 +28558,7 @@
         "source_scope": "game_data values 1890 TEST_6"
       }
     ],
-    "gameValues": "1890"
+    "gameValues": "1903"
   },
   {
     "index": 367,
@@ -28551,16 +28575,16 @@
       21
     ],
     "aEffect": [
-      0.017
+      0.034
     ],
     "effects_resolved": [
       {
         "type_code": 21,
         "namespace": "artifact_aType",
         "type_name": "모든 용병의 강타 배수",
-        "value": 0.017,
-        "value_display": "0.017",
-        "description": "모든 용병의 강타 배수 +0.017",
+        "value": 0.034,
+        "value_display": "0.034",
+        "description": "모든 용병의 강타 배수 +0.034",
         "source_slot": 1
       }
     ],
@@ -28582,7 +28606,8 @@
         "captured_at": "2026-11-02T07:53:41.007665+09:00",
         "effects_verified": true
       }
-    ]
+    ],
+    "gameValues": "1903"
   },
   {
     "index": 368,
@@ -28648,7 +28673,7 @@
       35
     ],
     "aEffect": [
-      0.021,
+      0.042,
       1200.0
     ],
     "effects_resolved": [
@@ -28656,9 +28681,9 @@
         "type_code": 21,
         "namespace": "artifact_aType",
         "type_name": "모든 용병의 강타 배수",
-        "value": 0.021,
-        "value_display": "0.021",
-        "description": "모든 용병의 강타 배수 +0.021",
+        "value": 0.042,
+        "value_display": "0.042",
+        "description": "모든 용병의 강타 배수 +0.042",
         "source_slot": 1
       },
       {
@@ -28689,7 +28714,8 @@
         "captured_at": "2026-11-02T07:55:05.408800+09:00",
         "effects_verified": true
       }
-    ]
+    ],
+    "gameValues": "1903"
   },
   {
     "index": 370,
@@ -28708,7 +28734,7 @@
     ],
     "aEffect": [
       0.0045,
-      0.036
+      0.072
     ],
     "effects_resolved": [
       {
@@ -28724,9 +28750,9 @@
         "type_code": 320,
         "namespace": "artifact_aType",
         "type_name": "(개성 델로어 마법학교 장착시) 모든 용병의 강타 배수",
-        "value": 0.036,
-        "value_display": "0.036",
-        "description": "(개성 델로어 마법학교 장착시) 모든 용병의 강타 배수 +0.036",
+        "value": 0.072,
+        "value_display": "0.072",
+        "description": "(개성 델로어 마법학교 장착시) 모든 용병의 강타 배수 +0.072",
         "source_slot": 2,
         "condition": {
           "kind": "personality",
@@ -28755,7 +28781,8 @@
         "captured_at": "2026-11-02T07:56:49.371681+09:00",
         "effects_verified": true
       }
-    ]
+    ],
+    "gameValues": "1903"
   },
   {
     "index": 371,
@@ -28774,7 +28801,7 @@
       321
     ],
     "aEffect": [
-      0.03,
+      0.06,
       0.5,
       0.04
     ],
@@ -28783,9 +28810,9 @@
         "type_code": 21,
         "namespace": "artifact_aType",
         "type_name": "모든 용병의 강타 배수",
-        "value": 0.03,
-        "value_display": "0.03",
-        "description": "모든 용병의 강타 배수 +0.03",
+        "value": 0.06,
+        "value_display": "0.06",
+        "description": "모든 용병의 강타 배수 +0.06",
         "source_slot": 1
       },
       {
@@ -28832,7 +28859,8 @@
         "captured_at": "2026-11-02T07:59:15.993976+09:00",
         "effects_verified": true
       }
-    ]
+    ],
+    "gameValues": "1903"
   },
   {
     "index": 372,
@@ -28929,7 +28957,7 @@
       323
     ],
     "aEffect": [
-      0.038,
+      0.076,
       0.5,
       0.05,
       0.02
@@ -28939,9 +28967,9 @@
         "type_code": 21,
         "namespace": "artifact_aType",
         "type_name": "모든 용병의 강타 배수",
-        "value": 0.038,
-        "value_display": "0.038",
-        "description": "모든 용병의 강타 배수 +0.038",
+        "value": 0.076,
+        "value_display": "0.076",
+        "description": "모든 용병의 강타 배수 +0.076",
         "source_slot": 1
       },
       {
@@ -28997,7 +29025,8 @@
         "captured_at": "2026-11-02T08:03:11.510412+09:00",
         "effects_verified": true
       }
-    ]
+    ],
+    "gameValues": "1903"
   },
   {
     "index": 374,
@@ -29015,7 +29044,7 @@
       543
     ],
     "aEffect": [
-      0.019,
+      0.038,
       0.004
     ],
     "effects_resolved": [
@@ -29023,9 +29052,9 @@
         "type_code": 21,
         "namespace": "artifact_aType",
         "type_name": "모든 용병의 강타 배수",
-        "value": 0.019,
-        "value_display": "0.019",
-        "description": "모든 용병의 강타 배수 +0.019",
+        "value": 0.038,
+        "value_display": "0.038",
+        "description": "모든 용병의 강타 배수 +0.038",
         "source_slot": 1
       },
       {
@@ -29063,7 +29092,8 @@
         "captured_at": "2026-11-02T07:55:11.088041+09:00",
         "effects_verified": true
       }
-    ]
+    ],
+    "gameValues": "1903"
   },
   {
     "index": 375,
@@ -29147,7 +29177,7 @@
       324
     ],
     "aEffect": [
-      0.028,
+      0.056,
       0.027
     ],
     "effects_resolved": [
@@ -29155,9 +29185,9 @@
         "type_code": 21,
         "namespace": "artifact_aType",
         "type_name": "모든 용병의 강타 배수",
-        "value": 0.028,
-        "value_display": "0.028",
-        "description": "모든 용병의 강타 배수 +0.028",
+        "value": 0.056,
+        "value_display": "0.056",
+        "description": "모든 용병의 강타 배수 +0.056",
         "source_slot": 1
       },
       {
@@ -29195,7 +29225,8 @@
         "captured_at": "2026-11-02T07:56:55.430061+09:00",
         "effects_verified": true
       }
-    ]
+    ],
+    "gameValues": "1903"
   },
   {
     "index": 377,
@@ -29293,7 +29324,7 @@
     "aEffect": [
       4.0,
       0.005,
-      0.72
+      1.1
     ],
     "effects_resolved": [
       {
@@ -29318,9 +29349,9 @@
         "type_code": 545,
         "namespace": "artifact_aType",
         "type_name": "(아티팩트 헌터 햇 장착시) 모든 용병의 성 장 데미지",
-        "value": 0.72,
-        "value_display": "2.88",
-        "description": "(아티팩트 헌터 햇 장착시) 모든 용병의 성 장 데미지 +2.88",
+        "value": 1.1,
+        "value_display": "1.1",
+        "description": "(아티팩트 헌터 햇 장착시) 모든 용병의 성 장 데미지 +1.1",
         "source_slot": 3,
         "condition": {
           "kind": "artifact_equipped",
@@ -29329,7 +29360,7 @@
           "operator": "requires",
           "negated": false
         },
-        "display_factor": 4.0
+        "display_factor": 1.0
       }
     ],
     "captureEvidence": {
@@ -29355,7 +29386,7 @@
         "source_scope": "game_data values 1890 TEST_6"
       }
     ],
-    "gameValues": "1890"
+    "gameValues": "1903"
   },
   {
     "index": 379,
@@ -29375,7 +29406,7 @@
     ],
     "aEffect": [
       0.004,
-      0.035,
+      0.07,
       0.02
     ],
     "effects_resolved": [
@@ -29392,9 +29423,9 @@
         "type_code": 21,
         "namespace": "artifact_aType",
         "type_name": "모든 용병의 강타 배수",
-        "value": 0.035,
-        "value_display": "0.035",
-        "description": "모든 용병의 강타 배수 +0.035",
+        "value": 0.07,
+        "value_display": "0.07",
+        "description": "모든 용병의 강타 배수 +0.07",
         "source_slot": 2
       },
       {
@@ -29432,7 +29463,8 @@
         "captured_at": "2026-11-02T08:01:06.406960+09:00",
         "effects_verified": true
       }
-    ]
+    ],
+    "gameValues": "1903"
   },
   {
     "index": 380,
@@ -29452,7 +29484,7 @@
       547
     ],
     "aEffect": [
-      0.027,
+      0.054,
       0.024,
       0.005,
       0.005
@@ -29462,9 +29494,9 @@
         "type_code": 21,
         "namespace": "artifact_aType",
         "type_name": "모든 용병의 강타 배수",
-        "value": 0.027,
-        "value_display": "0.027",
-        "description": "모든 용병의 강타 배수 +0.027",
+        "value": 0.054,
+        "value_display": "0.054",
+        "description": "모든 용병의 강타 배수 +0.054",
         "source_slot": 1
       },
       {
@@ -29527,7 +29559,8 @@
         "captured_at": "2026-11-02T08:03:19.234927+09:00",
         "effects_verified": true
       }
-    ]
+    ],
+    "gameValues": "1903"
   },
   {
     "index": 381,
@@ -29550,7 +29583,7 @@
       0.007,
       0.15,
       0.032,
-      0.01
+      0.02
     ],
     "effects_resolved": [
       {
@@ -29591,9 +29624,9 @@
         "type_code": 548,
         "namespace": "artifact_aType",
         "type_name": "(아티팩트 네이처 크라운 장착시) 모든 용 병의 추가 클릭 데미지",
-        "value": 0.01,
-        "value_display": "1%",
-        "description": "(아티팩트 네이처 크라운 장착시) 모든 용 병의 추가 클릭 데미지 +1%",
+        "value": 0.02,
+        "value_display": "2%",
+        "description": "(아티팩트 네이처 크라운 장착시) 모든 용 병의 추가 클릭 데미지 +2%",
         "source_slot": 4,
         "condition": {
           "kind": "artifact_equipped",
@@ -29622,7 +29655,8 @@
         "captured_at": "2026-11-02T08:03:19.234927+09:00",
         "effects_verified": true
       }
-    ]
+    ],
+    "gameValues": "1903"
   },
   {
     "index": 382,
@@ -29849,7 +29883,7 @@
     ],
     "aEffect": [
       9.6,
-      0.026,
+      0.052,
       0.016,
       0.36
     ],
@@ -29867,9 +29901,9 @@
         "type_code": 21,
         "namespace": "artifact_aType",
         "type_name": "모든 용병의 강타 배수",
-        "value": 0.026,
-        "value_display": "0.026",
-        "description": "모든 용병의 강타 배수 +0.026",
+        "value": 0.052,
+        "value_display": "0.052",
+        "description": "모든 용병의 강타 배수 +0.052",
         "source_slot": 2
       },
       {
@@ -29909,7 +29943,8 @@
         "captured_at": "2026-11-02T08:05:14.218193+09:00",
         "effects_verified": true
       }
-    ]
+    ],
+    "gameValues": "1903"
   },
   {
     "index": 386,
@@ -30020,7 +30055,7 @@
       0.12,
       0.024,
       0.8,
-      0.03
+      0.045
     ],
     "effects_resolved": [
       {
@@ -30061,9 +30096,9 @@
         "type_code": 549,
         "namespace": "artifact_aType",
         "type_name": "(아티팩트 헬 포지드 아머 장착시) 모든 용 병의 추가 클릭 데미지",
-        "value": 0.03,
-        "value_display": "3%",
-        "description": "(아티팩트 헬 포지드 아머 장착시) 모든 용 병의 추가 클릭 데미지 +3%",
+        "value": 0.045,
+        "value_display": "4.5%",
+        "description": "(아티팩트 헬 포지드 아머 장착시) 모든 용 병의 추가 클릭 데미지 +4.5%",
         "source_slot": 4,
         "condition": {
           "kind": "artifact_equipped",
@@ -30092,7 +30127,8 @@
         "captured_at": "2026-11-02T08:08:35.298313+09:00",
         "effects_verified": true
       }
-    ]
+    ],
+    "gameValues": "1903"
   },
   {
     "index": 388,
@@ -30113,7 +30149,7 @@
     ],
     "aEffect": [
       1.0,
-      0.03,
+      0.06,
       0.024,
       0.03
     ],
@@ -30131,9 +30167,9 @@
         "type_code": 21,
         "namespace": "artifact_aType",
         "type_name": "모든 용병의 강타 배수",
-        "value": 0.03,
-        "value_display": "0.03",
-        "description": "모든 용병의 강타 배수 +0.03",
+        "value": 0.06,
+        "value_display": "0.06",
+        "description": "모든 용병의 강타 배수 +0.06",
         "source_slot": 2
       },
       {
@@ -30180,7 +30216,8 @@
         "captured_at": "2026-11-02T08:08:35.298313+09:00",
         "effects_verified": true
       }
-    ]
+    ],
+    "gameValues": "1903"
   },
   {
     "index": 389,
@@ -30527,7 +30564,7 @@
       10.0,
       0.8,
       0.01,
-      0.076
+      0.1
     ],
     "effects_resolved": [
       {
@@ -30561,9 +30598,9 @@
         "type_code": 21,
         "namespace": "artifact_aType",
         "type_name": "모든 용병의 강타 배수",
-        "value": 0.076,
-        "value_display": "0.076",
-        "description": "모든 용병의 강타 배수 +0.076",
+        "value": 0.1,
+        "value_display": "0.1",
+        "description": "모든 용병의 강타 배수 +0.1",
         "source_slot": 4
       }
     ],
@@ -30585,7 +30622,8 @@
         "captured_at": "2026-11-02T08:10:23.328238+09:00",
         "effects_verified": true
       }
-    ]
+    ],
+    "gameValues": "1903"
   },
   {
     "index": 394,
@@ -31148,7 +31186,7 @@
     ],
     "aEffect": [
       0.5,
-      0.003,
+      0.006,
       0.003
     ],
     "effects_resolved": [
@@ -31165,9 +31203,9 @@
         "type_code": 92,
         "namespace": "artifact_aType",
         "type_name": "모든 용병의 추가 클릭 데미지",
-        "value": 0.003,
-        "value_display": "0.3%",
-        "description": "모든 용병의 추가 클릭 데미지 +0.3%",
+        "value": 0.006,
+        "value_display": "0.6%",
+        "description": "모든 용병의 추가 클릭 데미지 +0.6%",
         "source_slot": 2
       },
       {
@@ -31205,7 +31243,8 @@
         "captured_at": "2026-11-02T07:59:22.531839+09:00",
         "effects_verified": true
       }
-    ]
+    ],
+    "gameValues": "1903"
   },
   {
     "index": 401,
@@ -31323,7 +31362,7 @@
       0.08,
       0.01,
       0.1,
-      0.01
+      0.02
     ],
     "effects_resolved": [
       {
@@ -31364,9 +31403,9 @@
         "type_code": 553,
         "namespace": "artifact_aType",
         "type_name": "(아티팩트 인퍼널 본 플레이트 장착시) 모 든 용병의 추가 클릭 데미지",
-        "value": 0.01,
-        "value_display": "1%",
-        "description": "(아티팩트 인퍼널 본 플레이트 장착시) 모 든 용병의 추가 클릭 데미지 +1%",
+        "value": 0.02,
+        "value_display": "2%",
+        "description": "(아티팩트 인퍼널 본 플레이트 장착시) 모 든 용병의 추가 클릭 데미지 +2%",
         "source_slot": 4,
         "condition": {
           "kind": "artifact_equipped",
@@ -31395,7 +31434,8 @@
         "captured_at": "2026-11-02T08:10:30.806470+09:00",
         "effects_verified": true
       }
-    ]
+    ],
+    "gameValues": "1903"
   },
   {
     "index": 403,
@@ -31906,7 +31946,7 @@
     ],
     "aEffect": [
       0.006,
-      0.03,
+      0.06,
       0.07
     ],
     "effects_resolved": [
@@ -31923,9 +31963,9 @@
         "type_code": 21,
         "namespace": "artifact_aType",
         "type_name": "모든 용병의 강타 배수",
-        "value": 0.03,
-        "value_display": "0.03",
-        "description": "모든 용병의 강타 배수 +0.03",
+        "value": 0.06,
+        "value_display": "0.06",
+        "description": "모든 용병의 강타 배수 +0.06",
         "source_slot": 2
       },
       {
@@ -31963,7 +32003,8 @@
         "captured_at": "2026-11-02T08:01:14.020315+09:00",
         "effects_verified": true
       }
-    ]
+    ],
+    "gameValues": "1903"
   },
   {
     "index": 409,
@@ -31983,8 +32024,8 @@
       344
     ],
     "aEffect": [
-      0.006,
-      0.033,
+      0.012,
+      0.066,
       0.5,
       0.08
     ],
@@ -31993,18 +32034,18 @@
         "type_code": 92,
         "namespace": "artifact_aType",
         "type_name": "모든 용병의 추가 클릭 데미지",
-        "value": 0.006,
-        "value_display": "0.6%",
-        "description": "모든 용병의 추가 클릭 데미지 +0.6%",
+        "value": 0.012,
+        "value_display": "1.2%",
+        "description": "모든 용병의 추가 클릭 데미지 +1.2%",
         "source_slot": 1
       },
       {
         "type_code": 21,
         "namespace": "artifact_aType",
         "type_name": "모든 용병의 강타 배수",
-        "value": 0.033,
-        "value_display": "0.033",
-        "description": "모든 용병의 강타 배수 +0.033",
+        "value": 0.066,
+        "value_display": "0.066",
+        "description": "모든 용병의 강타 배수 +0.066",
         "source_slot": 2
       },
       {
@@ -32051,7 +32092,8 @@
         "captured_at": "2026-11-02T08:03:33.074051+09:00",
         "effects_verified": true
       }
-    ]
+    ],
+    "gameValues": "1903"
   },
   {
     "index": 410,
@@ -32072,7 +32114,7 @@
     ],
     "aEffect": [
       0.36,
-      0.036,
+      0.072,
       0.6,
       0.08
     ],
@@ -32090,9 +32132,9 @@
         "type_code": 21,
         "namespace": "artifact_aType",
         "type_name": "모든 용병의 강타 배수",
-        "value": 0.036,
-        "value_display": "0.036",
-        "description": "모든 용병의 강타 배수 +0.036",
+        "value": 0.072,
+        "value_display": "0.072",
+        "description": "모든 용병의 강타 배수 +0.072",
         "source_slot": 2
       },
       {
@@ -32139,7 +32181,8 @@
         "captured_at": "2026-11-02T08:05:21.503119+09:00",
         "effects_verified": true
       }
-    ]
+    ],
+    "gameValues": "1903"
   },
   {
     "index": 411,
@@ -32313,7 +32356,7 @@
     ],
     "aEffect": [
       0.24,
-      0.04,
+      0.06,
       0.08
     ],
     "effects_resolved": [
@@ -32330,9 +32373,9 @@
         "type_code": 21,
         "namespace": "artifact_aType",
         "type_name": "모든 용병의 강타 배수",
-        "value": 0.04,
-        "value_display": "0.04",
-        "description": "모든 용병의 강타 배수 +0.04",
+        "value": 0.06,
+        "value_display": "0.06",
+        "description": "모든 용병의 강타 배수 +0.06",
         "source_slot": 2
       },
       {
@@ -32370,7 +32413,8 @@
         "captured_at": "2026-11-02T08:01:20.894637+09:00",
         "effects_verified": true
       }
-    ]
+    ],
+    "gameValues": "1903"
   },
   {
     "index": 414,
@@ -32878,7 +32922,7 @@
     "aEffect": [
       2.4,
       0.06,
-      0.012,
+      0.024,
       0.2
     ],
     "effects_resolved": [
@@ -32904,9 +32948,9 @@
         "type_code": 92,
         "namespace": "artifact_aType",
         "type_name": "모든 용병의 추가 클릭 데미지",
-        "value": 0.012,
-        "value_display": "1.2%",
-        "description": "모든 용병의 추가 클릭 데미지 +1.2%",
+        "value": 0.024,
+        "value_display": "2.4%",
+        "description": "모든 용병의 추가 클릭 데미지 +2.4%",
         "source_slot": 3
       },
       {
@@ -32944,7 +32988,8 @@
         "captured_at": "2026-11-02T08:12:01.721849+09:00",
         "effects_verified": true
       }
-    ]
+    ],
+    "gameValues": "1903"
   },
   {
     "index": 421,
@@ -33054,7 +33099,7 @@
     "aEffect": [
       0.05,
       0.6,
-      0.03,
+      0.045,
       0.3
     ],
     "effects_resolved": [
@@ -33080,9 +33125,9 @@
         "type_code": 347,
         "namespace": "artifact_aType",
         "type_name": "[종교 로카히] 모든 용병의 추가 클릭 데미지",
-        "value": 0.03,
-        "value_display": "3%",
-        "description": "[종교 로카히] 모든 용병의 추가 클릭 데미지 +3%",
+        "value": 0.045,
+        "value_display": "4.5%",
+        "description": "[종교 로카히] 모든 용병의 추가 클릭 데미지 +4.5%",
         "source_slot": 3
       },
       {
@@ -33117,7 +33162,8 @@
         "source_type": "legacy_guide",
         "source_scope": "effects_unverified"
       }
-    ]
+    ],
+    "gameValues": "1903"
   },
   {
     "index": 423,
@@ -34149,7 +34195,7 @@
     ],
     "aEffect": [
       0.032,
-      0.11,
+      0.14,
       1.2,
       0.06
     ],
@@ -34167,9 +34213,9 @@
         "type_code": 21,
         "namespace": "artifact_aType",
         "type_name": "모든 용병의 강타 배수",
-        "value": 0.11,
-        "value_display": "0.11",
-        "description": "모든 용병의 강타 배수 +0.11",
+        "value": 0.14,
+        "value_display": "0.14",
+        "description": "모든 용병의 강타 배수 +0.14",
         "source_slot": 2
       },
       {
@@ -34223,7 +34269,8 @@
         "captured_at": "2026-11-02T08:11:33.971570+09:00",
         "effects_verified": true
       }
-    ]
+    ],
+    "gameValues": "1903"
   },
   {
     "index": 435,
@@ -34689,8 +34736,8 @@
     "aEffect": [
       0.9,
       0.01,
-      18.0,
-      18.0
+      29.0,
+      29.0
     ],
     "effects_resolved": [
       {
@@ -34731,9 +34778,9 @@
         "type_code": 357,
         "namespace": "artifact_aType",
         "type_name": "(종족개장착시) 성장 데미지",
-        "value": 18.0,
-        "value_display": "28.08",
-        "description": "(종족개장착시) 성장 데미지 +28.08",
+        "value": 29.0,
+        "value_display": "29",
+        "description": "(종족개장착시) 성장 데미지 +29",
         "source_slot": 3,
         "condition": {
           "kind": "race",
@@ -34742,15 +34789,15 @@
           "operator": "requires",
           "negated": false
         },
-        "display_factor": 1.56
+        "display_factor": 1.0
       },
       {
         "type_code": 358,
         "namespace": "artifact_aType",
         "type_name": "(개성 잔인함 장착시) 성장 데미지",
-        "value": 18.0,
-        "value_display": "28.08",
-        "description": "(개성 잔인함 장착시) 성장 데미지 +28.08",
+        "value": 29.0,
+        "value_display": "29",
+        "description": "(개성 잔인함 장착시) 성장 데미지 +29",
         "source_slot": 4,
         "condition": {
           "kind": "personality",
@@ -34759,7 +34806,7 @@
           "operator": "requires",
           "negated": false
         },
-        "display_factor": 1.56
+        "display_factor": 1.0
       }
     ],
     "captureEvidence": {
@@ -34780,7 +34827,8 @@
         "captured_at": "2026-11-02T08:12:43.160385+09:00",
         "effects_verified": true
       }
-    ]
+    ],
+    "gameValues": "1903"
   },
   {
     "index": 441,
@@ -34889,9 +34937,9 @@
     ],
     "aEffect": [
       0.62,
-      0.33,
-      8.0,
-      10.0
+      0.5,
+      12.8,
+      16.0
     ],
     "effects_resolved": [
       {
@@ -34907,19 +34955,19 @@
         "type_code": 59,
         "namespace": "artifact_aType",
         "type_name": "모든 용병의 클릭 성장 데미지",
-        "value": 0.33,
-        "value_display": "0.231",
-        "description": "모든 용병의 클릭 성장 데미지 +0.231",
+        "value": 0.5,
+        "value_display": "0.497",
+        "description": "모든 용병의 클릭 성장 데미지 +0.497",
         "source_slot": 2,
-        "display_factor": 0.7
+        "display_factor": 0.994
       },
       {
         "type_code": 360,
         "namespace": "artifact_aType",
         "type_name": "(성별 남성 장착시) 모든 용병의 성장 데미지",
-        "value": 8.0,
-        "value_display": "32",
-        "description": "(성별 남성 장착시) 모든 용병의 성장 데미지 +32",
+        "value": 12.8,
+        "value_display": "12.8",
+        "description": "(성별 남성 장착시) 모든 용병의 성장 데미지 +12.8",
         "source_slot": 3,
         "condition": {
           "kind": "gender",
@@ -34928,15 +34976,15 @@
           "operator": "requires",
           "negated": false
         },
-        "display_factor": 4.0
+        "display_factor": 1.0
       },
       {
         "type_code": 361,
         "namespace": "artifact_aType",
         "type_name": "(성별 여성 장착시) 모든 용병의 성장 데미지",
-        "value": 10.0,
-        "value_display": "40",
-        "description": "(성별 여성 장착시) 모든 용병의 성장 데미지 +40",
+        "value": 16.0,
+        "value_display": "16",
+        "description": "(성별 여성 장착시) 모든 용병의 성장 데미지 +16",
         "source_slot": 4,
         "condition": {
           "kind": "gender",
@@ -34945,7 +34993,7 @@
           "operator": "requires",
           "negated": false
         },
-        "display_factor": 4.0
+        "display_factor": 1.0
       }
     ],
     "captureEvidence": {
@@ -34971,7 +35019,7 @@
         "source_scope": "game_data values 1890 TEST_6"
       }
     ],
-    "gameValues": "1890"
+    "gameValues": "1903"
   },
   {
     "index": 443,
@@ -35517,7 +35565,7 @@
     ],
     "aEffect": [
       3.0,
-      0.09,
+      0.12,
       0.015,
       0.02
     ],
@@ -35535,9 +35583,9 @@
         "type_code": 21,
         "namespace": "artifact_aType",
         "type_name": "모든 용병의 강타 배수",
-        "value": 0.09,
-        "value_display": "0.09",
-        "description": "모든 용병의 강타 배수 +0.09",
+        "value": 0.12,
+        "value_display": "0.12",
+        "description": "모든 용병의 강타 배수 +0.12",
         "source_slot": 2
       },
       {
@@ -35584,7 +35632,8 @@
         "captured_at": "2026-11-02T08:13:08.639232+09:00",
         "effects_verified": true
       }
-    ]
+    ],
+    "gameValues": "1903"
   },
   {
     "index": 450,
@@ -36039,9 +36088,9 @@
     ],
     "aEffect": [
       0.4,
-      50.0,
+      80.0,
       0.24,
-      40.0
+      64.0
     ],
     "effects_resolved": [
       {
@@ -36057,11 +36106,11 @@
         "type_code": 79,
         "namespace": "artifact_aType",
         "type_name": "성장 데미지",
-        "value": 50.0,
-        "value_display": "78",
-        "description": "성장 데미지 +78",
+        "value": 80.0,
+        "value_display": "80",
+        "description": "성장 데미지 +80",
         "source_slot": 2,
-        "display_factor": 1.56
+        "display_factor": 1.0
       },
       {
         "type_code": 43,
@@ -36076,9 +36125,9 @@
         "type_code": 371,
         "namespace": "artifact_aType",
         "type_name": "(종족 언데드 장착시) 성장 데미지",
-        "value": 40.0,
-        "value_display": "62.4",
-        "description": "(종족 언데드 장착시) 성장 데미지 +62.4",
+        "value": 64.0,
+        "value_display": "64",
+        "description": "(종족 언데드 장착시) 성장 데미지 +64",
         "source_slot": 4,
         "condition": {
           "kind": "race",
@@ -36087,7 +36136,7 @@
           "operator": "requires",
           "negated": false
         },
-        "display_factor": 1.56
+        "display_factor": 1.0
       }
     ],
     "captureEvidence": {
@@ -36108,7 +36157,8 @@
         "captured_at": "2026-11-02T08:13:21.439326+09:00",
         "effects_verified": true
       }
-    ]
+    ],
+    "gameValues": "1903"
   },
   {
     "index": 456,
@@ -36213,7 +36263,7 @@
       380
     ],
     "aEffect": [
-      56.0,
+      90.0,
       3.6,
       3.0,
       0.06
@@ -36223,11 +36273,11 @@
         "type_code": 79,
         "namespace": "artifact_aType",
         "type_name": "성장 데미지",
-        "value": 56.0,
-        "value_display": "87.36",
-        "description": "성장 데미지 +87.36",
+        "value": 90.0,
+        "value_display": "90",
+        "description": "성장 데미지 +90",
         "source_slot": 1,
-        "display_factor": 1.56
+        "display_factor": 1.0
       },
       {
         "type_code": 80,
@@ -36279,7 +36329,8 @@
         "source_type": "legacy_guide",
         "source_scope": "effects_unverified"
       }
-    ]
+    ],
+    "gameValues": "1903"
   },
   {
     "index": 458,
@@ -36855,7 +36906,7 @@
       0.3,
       0.036,
       0.01,
-      0.024
+      0.036
     ],
     "effects_resolved": [
       {
@@ -36896,9 +36947,9 @@
         "type_code": 602,
         "namespace": "artifact_aType",
         "type_name": "(미들랜드 세트 완성시) 모든 용병의 추가 클릭 데미지",
-        "value": 0.024,
-        "value_display": "2.4%",
-        "description": "(미들랜드 세트 완성시) 모든 용병의 추가 클릭 데미지 +2.4%",
+        "value": 0.036,
+        "value_display": "3.6%",
+        "description": "(미들랜드 세트 완성시) 모든 용병의 추가 클릭 데미지 +3.6%",
         "source_slot": 4,
         "condition": {
           "kind": "set_completed",
@@ -36927,7 +36978,8 @@
         "captured_at": "2026-11-02T08:05:35.312810+09:00",
         "effects_verified": true
       }
-    ]
+    ],
+    "gameValues": "1903"
   },
   {
     "index": 465,
@@ -37384,7 +37436,7 @@
       0.08,
       0.7,
       0.2,
-      0.044
+      0.066
     ],
     "effects_resolved": [
       {
@@ -37418,9 +37470,9 @@
         "type_code": 607,
         "namespace": "artifact_aType",
         "type_name": "(오파츠 세트 완성시) 모든 용병의 추가 클 릭 데미지",
-        "value": 0.044,
-        "value_display": "4.4%",
-        "description": "(오파츠 세트 완성시) 모든 용병의 추가 클 릭 데미지 +4.4%",
+        "value": 0.066,
+        "value_display": "6.6%",
+        "description": "(오파츠 세트 완성시) 모든 용병의 추가 클 릭 데미지 +6.6%",
         "source_slot": 4,
         "condition": {
           "kind": "set_completed",
@@ -37449,7 +37501,8 @@
         "captured_at": "2026-11-02T08:13:35.970986+09:00",
         "effects_verified": true
       }
-    ]
+    ],
+    "gameValues": "1903"
   },
   {
     "index": 471,
@@ -39269,7 +39322,7 @@
     "aEffect": [
       0.04,
       0.06,
-      0.036,
+      0.072,
       96000.0
     ],
     "effects_resolved": [
@@ -39295,9 +39348,9 @@
         "type_code": 21,
         "namespace": "artifact_aType",
         "type_name": "모든 용병의 강타 배수",
-        "value": 0.036,
-        "value_display": "0.036",
-        "description": "모든 용병의 강타 배수 +0.036",
+        "value": 0.072,
+        "value_display": "0.072",
+        "description": "모든 용병의 강타 배수 +0.072",
         "source_slot": 3
       },
       {
@@ -39335,7 +39388,8 @@
         "captured_at": "2026-11-02T08:03:46.699176+09:00",
         "effects_verified": true
       }
-    ]
+    ],
+    "gameValues": "1903"
   },
   {
     "index": 493,
@@ -39357,7 +39411,7 @@
     "aEffect": [
       0.033,
       0.66,
-      0.066,
+      0.1,
       0.066
     ],
     "effects_resolved": [
@@ -39383,9 +39437,9 @@
         "type_code": 21,
         "namespace": "artifact_aType",
         "type_name": "모든 용병의 강타 배수",
-        "value": 0.066,
-        "value_display": "0.066",
-        "description": "모든 용병의 강타 배수 +0.066",
+        "value": 0.1,
+        "value_display": "0.1",
+        "description": "모든 용병의 강타 배수 +0.1",
         "source_slot": 3
       },
       {
@@ -39423,7 +39477,8 @@
         "captured_at": "2026-11-02T08:05:50.328392+09:00",
         "effects_verified": true
       }
-    ]
+    ],
+    "gameValues": "1903"
   },
   {
     "index": 494,
@@ -40867,7 +40922,7 @@
     ],
     "aEffect": [
       0.18,
-      0.008,
+      0.016,
       0.012,
       0.008
     ],
@@ -40885,9 +40940,9 @@
         "type_code": 92,
         "namespace": "artifact_aType",
         "type_name": "모든 용병의 추가 클릭 데미지",
-        "value": 0.008,
-        "value_display": "0.8%",
-        "description": "모든 용병의 추가 클릭 데미지 +0.8%",
+        "value": 0.016,
+        "value_display": "1.6%",
+        "description": "모든 용병의 추가 클릭 데미지 +1.6%",
         "source_slot": 2
       },
       {
@@ -40934,7 +40989,8 @@
         "captured_at": "2026-11-02T08:11:48.927766+09:00",
         "effects_verified": true
       }
-    ]
+    ],
+    "gameValues": "1903"
   },
   {
     "index": 510,
@@ -41555,7 +41611,7 @@
       0.19,
       0.035,
       0.012,
-      0.015
+      0.03
     ],
     "effects_resolved": [
       {
@@ -41589,9 +41645,9 @@
         "type_code": 3025,
         "namespace": "artifact_aType",
         "type_name": "(New박제사의 모자 장착시) 모든 용병의 추가 클릭 데미지",
-        "value": 0.015,
-        "value_display": "1.5%",
-        "description": "(New박제사의 모자 장착시) 모든 용병의 추가 클릭 데미지 +1.5%",
+        "value": 0.03,
+        "value_display": "3%",
+        "description": "(New박제사의 모자 장착시) 모든 용병의 추가 클릭 데미지 +3%",
         "source_slot": 4
       }
     ],
@@ -41617,7 +41673,8 @@
         "source_type": "legacy_guide",
         "source_scope": "effects_unverified"
       }
-    ]
+    ],
+    "gameValues": "1903"
   },
   {
     "index": 518,
@@ -43182,21 +43239,21 @@
       59
     ],
     "aEffect": [
-      66.0,
+      105.0,
       4.4,
-      14.6,
-      0.37
+      23.0,
+      0.55
     ],
     "effects_resolved": [
       {
         "type_code": 79,
         "namespace": "artifact_aType",
         "type_name": "성장 데미지",
-        "value": 66.0,
-        "value_display": "102.96",
-        "description": "성장 데미지 +102.96",
+        "value": 105.0,
+        "value_display": "105",
+        "description": "성장 데미지 +105",
         "source_slot": 1,
-        "display_factor": 1.56
+        "display_factor": 1.0
       },
       {
         "type_code": 80,
@@ -43211,21 +43268,21 @@
         "type_code": 55,
         "namespace": "artifact_aType",
         "type_name": "모든 용병의 성장 데미지",
-        "value": 14.6,
-        "value_display": "58.4",
-        "description": "모든 용병의 성장 데미지 +58.4",
+        "value": 23.0,
+        "value_display": "23",
+        "description": "모든 용병의 성장 데미지 +23",
         "source_slot": 3,
-        "display_factor": 4.0
+        "display_factor": 1.0
       },
       {
         "type_code": 59,
         "namespace": "artifact_aType",
         "type_name": "모든 용병의 클릭 성장 데미지",
-        "value": 0.37,
-        "value_display": "0.259",
-        "description": "모든 용병의 클릭 성장 데미지 +0.259",
+        "value": 0.55,
+        "value_display": "0.547",
+        "description": "모든 용병의 클릭 성장 데미지 +0.547",
         "source_slot": 4,
-        "display_factor": 0.7
+        "display_factor": 0.994
       }
     ],
     "captureEvidence": {
@@ -43396,7 +43453,7 @@
         "status": "color_model_inference"
       }
     ],
-    "gameValues": "1890"
+    "gameValues": "1903"
   },
   {
     "index": 535,
@@ -45880,7 +45937,7 @@
       3058
     ],
     "aEffect": [
-      62.0,
+      100.0,
       4.4,
       0.18,
       0.24
@@ -45890,11 +45947,11 @@
         "type_code": 79,
         "namespace": "artifact_aType",
         "type_name": "성장 데미지",
-        "value": 62.0,
-        "value_display": "96.72",
-        "description": "성장 데미지 +96.72",
+        "value": 100.0,
+        "value_display": "100",
+        "description": "성장 데미지 +100",
         "source_slot": 1,
-        "display_factor": 1.56
+        "display_factor": 1.0
       },
       {
         "type_code": 80,
@@ -45946,7 +46003,8 @@
         "source_type": "legacy_guide",
         "source_scope": "effects_unverified"
       }
-    ]
+    ],
+    "gameValues": "1903"
   },
   {
     "name": "볼보레타 실크 클록",
@@ -47004,7 +47062,7 @@
     "aEffect": [
       0.18,
       -9.0,
-      16.0,
+      25.0,
       0.18
     ],
     "effects_resolved": [
@@ -47031,11 +47089,11 @@
         "type_code": 55,
         "namespace": "artifact_aType",
         "type_name": "모든 용병의 성장 데미지",
-        "value": 16.0,
-        "value_display": "64",
-        "description": "모든 용병의 성장 데미지 +64",
+        "value": 25.0,
+        "value_display": "25",
+        "description": "모든 용병의 성장 데미지 +25",
         "source_slot": 3,
-        "display_factor": 4.0
+        "display_factor": 1.0
       },
       {
         "type_code": 452,
@@ -47061,7 +47119,8 @@
         "source_scope": "game_data 1890"
       }
     ],
-    "addedIn": "1890"
+    "addedIn": "1890",
+    "gameValues": "1903"
   },
   {
     "index": 562,
@@ -47549,7 +47608,7 @@
       0.22,
       0.11,
       0.016,
-      0.02
+      0.04
     ],
     "effects_resolved": [
       {
@@ -47583,9 +47642,9 @@
         "type_code": 3076,
         "namespace": "artifact_aType",
         "type_name": "(아티팩트 New에버그린 코트 장착시) 모든 용병의 추가 클릭 데미지",
-        "value": 0.02,
-        "value_display": "2%",
-        "description": "(아티팩트 New에버그린 코트 장착시) 모든 용병의 추가 클릭 데미지 +2%",
+        "value": 0.04,
+        "value_display": "4%",
+        "description": "(아티팩트 New에버그린 코트 장착시) 모든 용병의 추가 클릭 데미지 +4%",
         "source_slot": 4,
         "condition": {
           "kind": "artifact_equipped",
@@ -47603,7 +47662,8 @@
         "source_scope": "game_data 1890"
       }
     ],
-    "addedIn": "1890"
+    "addedIn": "1890",
+    "gameValues": "1903"
   },
   {
     "index": 569,
@@ -48773,7 +48833,7 @@
       3091
     ],
     "aEffect": [
-      66.0,
+      105.0,
       4.4,
       0.01,
       0.05
@@ -48783,11 +48843,11 @@
         "type_code": 79,
         "namespace": "artifact_aType",
         "type_name": "성장 데미지",
-        "value": 66.0,
-        "value_display": "102.96",
-        "description": "성장 데미지 +102.96",
+        "value": 105.0,
+        "value_display": "105",
+        "description": "성장 데미지 +105",
         "source_slot": 1,
-        "display_factor": 1.56
+        "display_factor": 1.0
       },
       {
         "type_code": 80,
@@ -48831,7 +48891,8 @@
         "source_scope": "game_data 1890"
       }
     ],
-    "addedIn": "1890"
+    "addedIn": "1890",
+    "gameValues": "1903"
   },
   {
     "index": 585,
@@ -48930,8 +48991,8 @@
     "aEffect": [
       0.088,
       0.14,
-      14.6,
-      0.37
+      23.0,
+      0.55
     ],
     "effects_resolved": [
       {
@@ -48956,21 +49017,21 @@
         "type_code": 55,
         "namespace": "artifact_aType",
         "type_name": "모든 용병의 성장 데미지",
-        "value": 14.6,
-        "value_display": "58.4",
-        "description": "모든 용병의 성장 데미지 +58.4",
+        "value": 23.0,
+        "value_display": "23",
+        "description": "모든 용병의 성장 데미지 +23",
         "source_slot": 3,
-        "display_factor": 4.0
+        "display_factor": 1.0
       },
       {
         "type_code": 59,
         "namespace": "artifact_aType",
         "type_name": "모든 용병의 클릭 성장 데미지",
-        "value": 0.37,
-        "value_display": "0.259",
-        "description": "모든 용병의 클릭 성장 데미지 +0.259",
+        "value": 0.55,
+        "value_display": "0.547",
+        "description": "모든 용병의 클릭 성장 데미지 +0.547",
         "source_slot": 4,
-        "display_factor": 0.7
+        "display_factor": 0.994
       }
     ],
     "captureStatus": "game_data",
@@ -48980,7 +49041,8 @@
         "source_scope": "game_data 1890"
       }
     ],
-    "addedIn": "1890"
+    "addedIn": "1890",
+    "gameValues": "1903"
   },
   {
     "index": 587,
@@ -49462,7 +49524,7 @@
       100
     ],
     "aEffect": [
-      72.0,
+      115.0,
       4.8,
       0.0003,
       0.0002
@@ -49472,11 +49534,11 @@
         "type_code": 79,
         "namespace": "artifact_aType",
         "type_name": "성장 데미지",
-        "value": 72.0,
-        "value_display": "112.32",
-        "description": "성장 데미지 +112.32",
+        "value": 115.0,
+        "value_display": "115",
+        "description": "성장 데미지 +115",
         "source_slot": 1,
-        "display_factor": 1.56
+        "display_factor": 1.0
       },
       {
         "type_code": 80,
@@ -49513,7 +49575,8 @@
         "source_scope": "game_data 1890"
       }
     ],
-    "addedIn": "1890"
+    "addedIn": "1890",
+    "gameValues": "1903"
   },
   {
     "index": 594,
@@ -50940,8 +51003,8 @@
       3112
     ],
     "aEffect": [
-      17.0,
-      4.5,
+      34.0,
+      7.2,
       0.12,
       0.24
     ],
@@ -50950,21 +51013,21 @@
         "type_code": 79,
         "namespace": "artifact_aType",
         "type_name": "성장 데미지",
-        "value": 17.0,
-        "value_display": "26.52",
-        "description": "성장 데미지 +26.52",
+        "value": 34.0,
+        "value_display": "34",
+        "description": "성장 데미지 +34",
         "source_slot": 1,
-        "display_factor": 1.56
+        "display_factor": 1.0
       },
       {
         "type_code": 55,
         "namespace": "artifact_aType",
         "type_name": "모든 용병의 성장 데미지",
-        "value": 4.5,
-        "value_display": "18",
-        "description": "모든 용병의 성장 데미지 +18",
+        "value": 7.2,
+        "value_display": "7.2",
+        "description": "모든 용병의 성장 데미지 +7.2",
         "source_slot": 2,
-        "display_factor": 4.0
+        "display_factor": 1.0
       },
       {
         "type_code": 3111,
@@ -51006,6 +51069,7 @@
         "source_scope": "game_data 1890"
       }
     ],
-    "addedIn": "1890"
+    "addedIn": "1890",
+    "gameValues": "1903"
   }
 ]

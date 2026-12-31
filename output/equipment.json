@@ -14486,11 +14486,11 @@
     "icon": 159,
     "mainType": 21,
     "mainType_name": "모든 용병의 강타 배수",
-    "mainEffect": 0.03,
-    "mainEffect_display": 0.03,
-    "mainEffect_desc": "모든 용병의 강타 배수 +0.03",
-    "effect_0": "모든 용병의 강타 배수 +0.03",
-    "effect_20": "모든 용병의 강타 배수 +0.18",
+    "mainEffect": 0.06,
+    "mainEffect_display": 0.06,
+    "mainEffect_desc": "모든 용병의 강타 배수 +0.06",
+    "effect_0": "모든 용병의 강타 배수 +0.06",
+    "effect_20": "모든 용병의 강타 배수 +0.36",
     "effect_0_g": "",
     "effect_20_g": "",
     "mainEffectG": 0,
@@ -14515,12 +14515,12 @@
       ""
     ],
     "apkSpecializedEffect": 0.99,
-    "effect_0_value": 0.03,
-    "effect_20_value": 0.18,
-    "coefficient_0": 0.03,
-    "coefficient_20": 0.18,
+    "effect_0_value": 0.06,
+    "effect_20_value": 0.36,
+    "coefficient_0": 0.06,
+    "coefficient_20": 0.36,
     "effect_unit": "",
-    "effect_20_source": "calculated_from_screen_0",
+    "effect_20_source": "apk_game_data",
     "can_enhance": true,
     "specializedHeroes": [
       {
@@ -14551,24 +14551,27 @@
     },
     "enhancement": {
       "0": {
-        "value": 0.03,
+        "value": 0.06,
         "unit": "",
-        "coefficient": 0.03,
-        "text": "모든 용병의 강타 배수 +0.03",
-        "source": "screen_main_minus_red_enhancement"
+        "coefficient": 0.06,
+        "text": "모든 용병의 강타 배수 +0.06",
+        "source": "apk_game_data"
       },
       "20": {
-        "value": 0.18,
+        "value": 0.36,
         "unit": "",
-        "coefficient": 0.18,
-        "text": "모든 용병의 강타 배수 +0.18",
-        "source": "calculated_from_screen_0"
-      },
-      "observed": {
-        "level": 0,
-        "displayed_value": 0.03,
-        "red_delta": 0
+        "coefficient": 0.36,
+        "text": "모든 용병의 강타 배수 +0.36",
+        "source": "apk_game_data"
       }
+    },
+    "gameDataUpdate": {
+      "version": "1903",
+      "source": "game_data",
+      "date": "2026-12-31",
+      "fields": [
+        "mainEffect"
+      ]
     }
   },
   {
@@ -14578,11 +14581,11 @@
     "icon": 155,
     "mainType": 21,
     "mainType_name": "모든 용병의 강타 배수",
-    "mainEffect": 0.04,
-    "mainEffect_display": 0.04,
-    "mainEffect_desc": "모든 용병의 강타 배수 +0.04",
-    "effect_0": "모든 용병의 강타 배수 +0.04",
-    "effect_20": "모든 용병의 강타 배수 +0.24",
+    "mainEffect": 0.08,
+    "mainEffect_display": 0.08,
+    "mainEffect_desc": "모든 용병의 강타 배수 +0.08",
+    "effect_0": "모든 용병의 강타 배수 +0.08",
+    "effect_20": "모든 용병의 강타 배수 +0.48",
     "effect_0_g": "",
     "effect_20_g": "",
     "mainEffectG": 0,
@@ -14607,12 +14610,12 @@
       ""
     ],
     "apkSpecializedEffect": 8.88,
-    "effect_0_value": 0.04,
-    "effect_20_value": 0.24,
-    "coefficient_0": 0.04,
-    "coefficient_20": 0.24,
+    "effect_0_value": 0.08,
+    "effect_20_value": 0.48,
+    "coefficient_0": 0.08,
+    "coefficient_20": 0.48,
     "effect_unit": "",
-    "effect_20_source": "screen",
+    "effect_20_source": "apk_game_data",
     "can_enhance": true,
     "specializedHeroes": [
       {
@@ -14643,24 +14646,27 @@
     },
     "enhancement": {
       "0": {
-        "value": 0.04,
+        "value": 0.08,
         "unit": "",
-        "coefficient": 0.04,
-        "text": "모든 용병의 강타 배수 +0.04",
-        "source": "screen_main_minus_red_enhancement"
+        "coefficient": 0.08,
+        "text": "모든 용병의 강타 배수 +0.08",
+        "source": "apk_game_data"
       },
       "20": {
-        "value": 0.24,
+        "value": 0.48,
         "unit": "",
-        "coefficient": 0.24,
-        "text": "모든 용병의 강타 배수 +0.24",
-        "source": "screen"
-      },
-      "observed": {
-        "level": 20,
-        "displayed_value": 0.24,
-        "red_delta": 0.2
+        "coefficient": 0.48,
+        "text": "모든 용병의 강타 배수 +0.48",
+        "source": "apk_game_data"
       }
+    },
+    "gameDataUpdate": {
+      "version": "1903",
+      "source": "game_data",
+      "date": "2026-12-31",
+      "fields": [
+        "mainEffect"
+      ]
     }
   },
   {
@@ -18662,11 +18668,11 @@
     "icon": 209,
     "mainType": 21,
     "mainType_name": "모든 용병의 강타 배수",
-    "mainEffect": 0.045,
-    "mainEffect_display": 0.045,
-    "mainEffect_desc": "모든 용병의 강타 배수 +0.045",
-    "effect_0": "모든 용병의 강타 배수 +0.045",
-    "effect_20": "모든 용병의 강타 배수 +0.27",
+    "mainEffect": 0.09,
+    "mainEffect_display": 0.09,
+    "mainEffect_desc": "모든 용병의 강타 배수 +0.09",
+    "effect_0": "모든 용병의 강타 배수 +0.09",
+    "effect_20": "모든 용병의 강타 배수 +0.54",
     "effect_0_g": "",
     "effect_20_g": "",
     "mainEffectG": 1027101164,
@@ -18691,12 +18697,12 @@
       ""
     ],
     "apkSpecializedEffect": 0.0,
-    "effect_0_value": 0.045,
-    "effect_20_value": 0.27,
-    "coefficient_0": 0.045,
-    "coefficient_20": 0.27,
+    "effect_0_value": 0.09,
+    "effect_20_value": 0.54,
+    "coefficient_0": 0.09,
+    "coefficient_20": 0.54,
     "effect_unit": "",
-    "effect_20_source": "calculated_from_screen_0",
+    "effect_20_source": "apk_game_data",
     "can_enhance": true,
     "specializedHeroes": [],
     "legacySpecializedTargets": [],
@@ -18716,24 +18722,27 @@
     },
     "enhancement": {
       "0": {
-        "value": 0.045,
+        "value": 0.09,
         "unit": "",
-        "coefficient": 0.045,
-        "text": "모든 용병의 강타 배수 +0.045",
-        "source": "screen_main_minus_red_enhancement"
+        "coefficient": 0.09,
+        "text": "모든 용병의 강타 배수 +0.09",
+        "source": "apk_game_data"
       },
       "20": {
-        "value": 0.27,
+        "value": 0.54,
         "unit": "",
-        "coefficient": 0.27,
-        "text": "모든 용병의 강타 배수 +0.27",
-        "source": "calculated_from_screen_0"
-      },
-      "observed": {
-        "level": 0,
-        "displayed_value": 0.045,
-        "red_delta": 0
+        "coefficient": 0.54,
+        "text": "모든 용병의 강타 배수 +0.54",
+        "source": "apk_game_data"
       }
+    },
+    "gameDataUpdate": {
+      "version": "1903",
+      "source": "game_data",
+      "date": "2026-12-31",
+      "fields": [
+        "mainEffect"
+      ]
     }
   },
   {
@@ -20494,11 +20503,11 @@
     "icon": 215,
     "mainType": 21,
     "mainType_name": "모든 용병의 강타 배수",
-    "mainEffect": 0.05,
-    "mainEffect_display": 0.05,
-    "mainEffect_desc": "모든 용병의 강타 배수 +0.05",
-    "effect_0": "모든 용병의 강타 배수 +0.05",
-    "effect_20": "모든 용병의 강타 배수 +0.3",
+    "mainEffect": 0.1,
+    "mainEffect_display": 0.1,
+    "mainEffect_desc": "모든 용병의 강타 배수 +0.1",
+    "effect_0": "모든 용병의 강타 배수 +0.1",
+    "effect_20": "모든 용병의 강타 배수 +0.6",
     "effect_0_g": "",
     "effect_20_g": "",
     "mainEffectG": 1028443341,
@@ -20523,12 +20532,12 @@
       ""
     ],
     "apkSpecializedEffect": 0.0,
-    "effect_0_value": 0.05,
-    "effect_20_value": 0.3,
-    "coefficient_0": 0.05,
-    "coefficient_20": 0.3,
+    "effect_0_value": 0.1,
+    "effect_20_value": 0.6,
+    "coefficient_0": 0.1,
+    "coefficient_20": 0.6,
     "effect_unit": "",
-    "effect_20_source": "calculated_from_screen_0",
+    "effect_20_source": "apk_game_data",
     "can_enhance": true,
     "specializedHeroes": [],
     "legacySpecializedTargets": [],
@@ -20548,24 +20557,27 @@
     },
     "enhancement": {
       "0": {
-        "value": 0.05,
+        "value": 0.1,
         "unit": "",
-        "coefficient": 0.05,
-        "text": "모든 용병의 강타 배수 +0.05",
-        "source": "screen_main_minus_red_enhancement"
+        "coefficient": 0.1,
+        "text": "모든 용병의 강타 배수 +0.1",
+        "source": "apk_game_data"
       },
       "20": {
-        "value": 0.3,
+        "value": 0.6,
         "unit": "",
-        "coefficient": 0.3,
-        "text": "모든 용병의 강타 배수 +0.3",
-        "source": "calculated_from_screen_0"
-      },
-      "observed": {
-        "level": 0,
-        "displayed_value": 0.05,
-        "red_delta": 0
+        "coefficient": 0.6,
+        "text": "모든 용병의 강타 배수 +0.6",
+        "source": "apk_game_data"
       }
+    },
+    "gameDataUpdate": {
+      "version": "1903",
+      "source": "game_data",
+      "date": "2026-12-31",
+      "fields": [
+        "mainEffect"
+      ]
     }
   },
   {
@@ -35421,7 +35433,7 @@
   },
   {
     "index": 396,
-    "name": "[핑크-보] 쥐얼",
+    "name": "핑크 쥬얼",
     "grade": "H",
     "icon": 396,
     "mainType": 70,
@@ -38400,11 +38412,11 @@
     "icon": 430,
     "mainType": 21,
     "mainType_name": "모든 용병의 강타 배수",
-    "mainEffect": 0.053,
-    "mainEffect_display": 0.053,
-    "mainEffect_desc": "모든 용병의 강타 배수 +0.053",
-    "effect_0": "모든 용병의 강타 배수 +0.053",
-    "effect_20": "모든 용병의 강타 배수 +0.318",
+    "mainEffect": 0.106,
+    "mainEffect_display": 0.106,
+    "mainEffect_desc": "모든 용병의 강타 배수 +0.106",
+    "effect_0": "모든 용병의 강타 배수 +0.106",
+    "effect_20": "모든 용병의 강타 배수 +0.636",
     "effect_0_g": "",
     "effect_20_g": "",
     "mainEffectG": 1029248647,
@@ -38429,12 +38441,12 @@
       ""
     ],
     "apkSpecializedEffect": 0.0,
-    "effect_0_value": 0.053,
-    "effect_20_value": 0.318,
-    "coefficient_0": 0.053,
-    "coefficient_20": 0.318,
+    "effect_0_value": 0.106,
+    "effect_20_value": 0.636,
+    "coefficient_0": 0.106,
+    "coefficient_20": 0.636,
     "effect_unit": "",
-    "effect_20_source": "calculated_from_screen_0",
+    "effect_20_source": "apk_game_data",
     "can_enhance": true,
     "specializedHeroes": [],
     "legacySpecializedTargets": [],
@@ -38454,24 +38466,27 @@
     },
     "enhancement": {
       "0": {
-        "value": 0.053,
+        "value": 0.106,
         "unit": "",
-        "coefficient": 0.053,
-        "text": "모든 용병의 강타 배수 +0.053",
-        "source": "screen_main_minus_red_enhancement"
+        "coefficient": 0.106,
+        "text": "모든 용병의 강타 배수 +0.106",
+        "source": "apk_game_data"
       },
       "20": {
-        "value": 0.318,
+        "value": 0.636,
         "unit": "",
-        "coefficient": 0.318,
-        "text": "모든 용병의 강타 배수 +0.318",
-        "source": "calculated_from_screen_0"
-      },
-      "observed": {
-        "level": 0,
-        "displayed_value": 0.053,
-        "red_delta": 0
+        "coefficient": 0.636,
+        "text": "모든 용병의 강타 배수 +0.636",
+        "source": "apk_game_data"
       }
+    },
+    "gameDataUpdate": {
+      "version": "1903",
+      "source": "game_data",
+      "date": "2026-12-31",
+      "fields": [
+        "mainEffect"
+      ]
     }
   },
   {
@@ -38481,11 +38496,11 @@
     "icon": 431,
     "mainType": 197,
     "mainType_name": "모든 트리니티 용병의 강타 배수",
-    "mainEffect": 0.08,
-    "mainEffect_display": 0.08,
-    "mainEffect_desc": "모든 트리니티 용병의 강타 배수 +0.08",
-    "effect_0": "모든 트리니티 용병의 강타 배수 +0.08",
-    "effect_20": "모든 트리니티 용병의 강타 배수 +0.48",
+    "mainEffect": 0.16,
+    "mainEffect_display": 0.16,
+    "mainEffect_desc": "모든 트리니티 용병의 강타 배수 +0.16",
+    "effect_0": "모든 트리니티 용병의 강타 배수 +0.16",
+    "effect_20": "모든 트리니티 용병의 강타 배수 +0.96",
     "effect_0_g": "",
     "effect_20_g": "",
     "mainEffectG": 1034147594,
@@ -38510,12 +38525,12 @@
       ""
     ],
     "apkSpecializedEffect": 2.5,
-    "effect_0_value": 0.08,
-    "effect_20_value": 0.48,
-    "coefficient_0": 0.08,
-    "coefficient_20": 0.48,
+    "effect_0_value": 0.16,
+    "effect_20_value": 0.96,
+    "coefficient_0": 0.16,
+    "coefficient_20": 0.96,
     "effect_unit": "",
-    "effect_20_source": "calculated_from_screen_0",
+    "effect_20_source": "apk_game_data",
     "can_enhance": true,
     "specializedHeroes": [
       {
@@ -38546,24 +38561,27 @@
     },
     "enhancement": {
       "0": {
-        "value": 0.08,
+        "value": 0.16,
         "unit": "",
-        "coefficient": 0.08,
-        "text": "모든 트리니티 용병의 강타 배수 +0.08",
-        "source": "screen_main_minus_red_enhancement"
+        "coefficient": 0.16,
+        "text": "모든 트리니티 용병의 강타 배수 +0.16",
+        "source": "apk_game_data"
       },
       "20": {
-        "value": 0.48,
+        "value": 0.96,
         "unit": "",
-        "coefficient": 0.48,
-        "text": "모든 트리니티 용병의 강타 배수 +0.48",
-        "source": "calculated_from_screen_0"
-      },
-      "observed": {
-        "level": 0,
-        "displayed_value": 0.08,
-        "red_delta": 0
+        "coefficient": 0.96,
+        "text": "모든 트리니티 용병의 강타 배수 +0.96",
+        "source": "apk_game_data"
       }
+    },
+    "gameDataUpdate": {
+      "version": "1903",
+      "source": "game_data",
+      "date": "2026-12-31",
+      "fields": [
+        "mainEffect"
+      ]
     }
   },
   {
@@ -49058,5 +49076,473 @@
       "status": "apk_game_data"
     },
     "addedIn": "1890"
+  },
+  {
+    "index": 565,
+    "name": "아리엘 홀리 소드",
+    "grade": "★",
+    "icon": 565,
+    "mainType": 1001,
+    "mainType_name": "강타 배수 증폭",
+    "mainEffect": 0.014,
+    "mainEffect_display": 0.014,
+    "mainEffect_desc": "강타 배수 증폭 +1.4%",
+    "effect_0": "강타 배수 증폭 +1.4%",
+    "effect_20": "강타 배수 증폭 +8.4%",
+    "effect_0_g": "",
+    "effect_20_g": "",
+    "rank": 566,
+    "specializedHero": [
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1
+    ],
+    "specializedEffect": 0.0,
+    "isAvailableG": false,
+    "cantPowerUp": false,
+    "specialized_names": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "apkSpecializedEffect": 0.0,
+    "effect_0_value": 1.4,
+    "effect_20_value": 8.4,
+    "coefficient_0": 0.014,
+    "coefficient_20": 0.084,
+    "effect_unit": "%",
+    "effect_20_source": "apk_game_data",
+    "can_enhance": true,
+    "specializedHeroes": [],
+    "image": "images/equip-icon/565.png",
+    "effectCode": {
+      "namespace": "equipment_mainType",
+      "type_code": 1001,
+      "effect_key": "equipment_mainType:1001",
+      "status": "apk_game_data"
+    },
+    "addedIn": "1903"
+  },
+  {
+    "index": 566,
+    "name": "아리엘 디바인 헤일로",
+    "grade": "★",
+    "icon": 566,
+    "mainType": 1005,
+    "mainType_name": "추가 클릭 데미지 증폭",
+    "mainEffect": 0.007,
+    "mainEffect_display": 0.007,
+    "mainEffect_desc": "추가 클릭 데미지 증폭 +0.7%",
+    "effect_0": "추가 클릭 데미지 증폭 +0.7%",
+    "effect_20": "추가 클릭 데미지 증폭 +4.2%",
+    "effect_0_g": "",
+    "effect_20_g": "",
+    "rank": 567,
+    "specializedHero": [
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1
+    ],
+    "specializedEffect": 0.0,
+    "isAvailableG": false,
+    "cantPowerUp": false,
+    "specialized_names": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "apkSpecializedEffect": 0.0,
+    "effect_0_value": 0.7,
+    "effect_20_value": 4.2,
+    "coefficient_0": 0.007,
+    "coefficient_20": 0.042,
+    "effect_unit": "%",
+    "effect_20_source": "apk_game_data",
+    "can_enhance": true,
+    "specializedHeroes": [],
+    "image": "images/equip-icon/566.png",
+    "effectCode": {
+      "namespace": "equipment_mainType",
+      "type_code": 1005,
+      "effect_key": "equipment_mainType:1005",
+      "status": "apk_game_data"
+    },
+    "addedIn": "1903"
+  },
+  {
+    "index": 567,
+    "name": "아리엘 셀레스티얼 아머",
+    "grade": "★",
+    "icon": 567,
+    "mainType": 1205,
+    "mainType_name": "기적 확률",
+    "mainEffect": 0.015,
+    "mainEffect_display": 0.015,
+    "mainEffect_desc": "기적 확률 +1.5%",
+    "effect_0": "기적 확률 +1.5%",
+    "effect_20": "기적 확률 +9%",
+    "effect_0_g": "",
+    "effect_20_g": "",
+    "rank": 568,
+    "specializedHero": [
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1
+    ],
+    "specializedEffect": 0.0,
+    "isAvailableG": false,
+    "cantPowerUp": false,
+    "specialized_names": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "apkSpecializedEffect": 0.0,
+    "effect_0_value": 1.5,
+    "effect_20_value": 9,
+    "coefficient_0": 0.015,
+    "coefficient_20": 0.09,
+    "effect_unit": "%",
+    "effect_20_source": "apk_game_data",
+    "can_enhance": true,
+    "specializedHeroes": [],
+    "image": "images/equip-icon/567.png",
+    "effectCode": {
+      "namespace": "equipment_mainType",
+      "type_code": 1205,
+      "effect_key": "equipment_mainType:1205",
+      "status": "apk_game_data"
+    },
+    "addedIn": "1903"
+  },
+  {
+    "index": 568,
+    "name": "아리엘 엔젤릭 윙",
+    "grade": "★",
+    "icon": 568,
+    "mainType": 1205,
+    "mainType_name": "기적 확률",
+    "mainEffect": 0.015,
+    "mainEffect_display": 0.015,
+    "mainEffect_desc": "기적 확률 +1.5%",
+    "effect_0": "기적 확률 +1.5%",
+    "effect_20": "기적 확률 +9%",
+    "effect_0_g": "",
+    "effect_20_g": "",
+    "rank": 569,
+    "specializedHero": [
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1
+    ],
+    "specializedEffect": 0.0,
+    "isAvailableG": false,
+    "cantPowerUp": false,
+    "specialized_names": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "apkSpecializedEffect": 0.0,
+    "effect_0_value": 1.5,
+    "effect_20_value": 9,
+    "coefficient_0": 0.015,
+    "coefficient_20": 0.09,
+    "effect_unit": "%",
+    "effect_20_source": "apk_game_data",
+    "can_enhance": true,
+    "specializedHeroes": [],
+    "image": "images/equip-icon/568.png",
+    "effectCode": {
+      "namespace": "equipment_mainType",
+      "type_code": 1205,
+      "effect_key": "equipment_mainType:1205",
+      "status": "apk_game_data"
+    },
+    "addedIn": "1903"
+  },
+  {
+    "index": 569,
+    "name": "인내의 폰",
+    "grade": "A",
+    "icon": 569,
+    "mainType": 1012,
+    "mainType_name": "모든 용병의 성장 데미지",
+    "mainEffect": 0.006,
+    "mainEffect_display": 0.006,
+    "mainEffect_desc": "모든 용병의 성장 데미지 +0.6%",
+    "effect_0": "모든 용병의 성장 데미지 +0.6%",
+    "effect_20": "모든 용병의 성장 데미지 +3.6%",
+    "effect_0_g": "",
+    "effect_20_g": "",
+    "rank": 570,
+    "specializedHero": [
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1
+    ],
+    "specializedEffect": 0.0,
+    "isAvailableG": false,
+    "cantPowerUp": false,
+    "specialized_names": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "apkSpecializedEffect": 0.0,
+    "effect_0_value": 0.6,
+    "effect_20_value": 3.6,
+    "coefficient_0": 0.006,
+    "coefficient_20": 0.036,
+    "effect_unit": "%",
+    "effect_20_source": "apk_game_data",
+    "can_enhance": true,
+    "specializedHeroes": [],
+    "image": "images/equip-icon/569.png",
+    "effectCode": {
+      "namespace": "equipment_mainType",
+      "type_code": 1012,
+      "effect_key": "equipment_mainType:1012",
+      "status": "apk_game_data"
+    },
+    "addedIn": "1903"
+  },
+  {
+    "index": 570,
+    "name": "용감한 나이트",
+    "grade": "S",
+    "icon": 570,
+    "mainType": 1012,
+    "mainType_name": "모든 용병의 성장 데미지",
+    "mainEffect": 0.0065,
+    "mainEffect_display": 0.0065,
+    "mainEffect_desc": "모든 용병의 성장 데미지 +0.65%",
+    "effect_0": "모든 용병의 성장 데미지 +0.65%",
+    "effect_20": "모든 용병의 성장 데미지 +3.9%",
+    "effect_0_g": "",
+    "effect_20_g": "",
+    "rank": 571,
+    "specializedHero": [
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1
+    ],
+    "specializedEffect": 0.0,
+    "isAvailableG": false,
+    "cantPowerUp": false,
+    "specialized_names": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "apkSpecializedEffect": 0.0,
+    "effect_0_value": 0.65,
+    "effect_20_value": 3.9,
+    "coefficient_0": 0.0065,
+    "coefficient_20": 0.039,
+    "effect_unit": "%",
+    "effect_20_source": "apk_game_data",
+    "can_enhance": true,
+    "specializedHeroes": [],
+    "image": "images/equip-icon/570.png",
+    "effectCode": {
+      "namespace": "equipment_mainType",
+      "type_code": 1012,
+      "effect_key": "equipment_mainType:1012",
+      "status": "apk_game_data"
+    },
+    "addedIn": "1903"
+  },
+  {
+    "index": 571,
+    "name": "굳건한 룩",
+    "grade": "G",
+    "icon": 571,
+    "mainType": 1012,
+    "mainType_name": "모든 용병의 성장 데미지",
+    "mainEffect": 0.007,
+    "mainEffect_display": 0.007,
+    "mainEffect_desc": "모든 용병의 성장 데미지 +0.7%",
+    "effect_0": "모든 용병의 성장 데미지 +0.7%",
+    "effect_20": "모든 용병의 성장 데미지 +4.2%",
+    "effect_0_g": "",
+    "effect_20_g": "",
+    "rank": 572,
+    "specializedHero": [
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1
+    ],
+    "specializedEffect": 0.0,
+    "isAvailableG": false,
+    "cantPowerUp": false,
+    "specialized_names": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "apkSpecializedEffect": 0.0,
+    "effect_0_value": 0.7,
+    "effect_20_value": 4.2,
+    "coefficient_0": 0.007,
+    "coefficient_20": 0.042,
+    "effect_unit": "%",
+    "effect_20_source": "apk_game_data",
+    "can_enhance": true,
+    "specializedHeroes": [],
+    "image": "images/equip-icon/571.png",
+    "effectCode": {
+      "namespace": "equipment_mainType",
+      "type_code": 1012,
+      "effect_key": "equipment_mainType:1012",
+      "status": "apk_game_data"
+    },
+    "addedIn": "1903"
+  },
+  {
+    "index": 572,
+    "name": "고고한 퀸",
+    "grade": "X",
+    "icon": 572,
+    "mainType": 1012,
+    "mainType_name": "모든 용병의 성장 데미지",
+    "mainEffect": 0.0075,
+    "mainEffect_display": 0.0075,
+    "mainEffect_desc": "모든 용병의 성장 데미지 +0.75%",
+    "effect_0": "모든 용병의 성장 데미지 +0.75%",
+    "effect_20": "모든 용병의 성장 데미지 +4.5%",
+    "effect_0_g": "",
+    "effect_20_g": "",
+    "rank": 573,
+    "specializedHero": [
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1
+    ],
+    "specializedEffect": 0.0,
+    "isAvailableG": false,
+    "cantPowerUp": false,
+    "specialized_names": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "apkSpecializedEffect": 0.0,
+    "effect_0_value": 0.75,
+    "effect_20_value": 4.5,
+    "coefficient_0": 0.0075,
+    "coefficient_20": 0.045,
+    "effect_unit": "%",
+    "effect_20_source": "apk_game_data",
+    "can_enhance": true,
+    "specializedHeroes": [],
+    "image": "images/equip-icon/572.png",
+    "effectCode": {
+      "namespace": "equipment_mainType",
+      "type_code": 1012,
+      "effect_key": "equipment_mainType:1012",
+      "status": "apk_game_data"
+    },
+    "addedIn": "1903"
+  },
+  {
+    "index": 573,
+    "name": "위대한 킹",
+    "grade": "H",
+    "icon": 573,
+    "mainType": 1012,
+    "mainType_name": "모든 용병의 성장 데미지",
+    "mainEffect": 0.008,
+    "mainEffect_display": 0.008,
+    "mainEffect_desc": "모든 용병의 성장 데미지 +0.8%",
+    "effect_0": "모든 용병의 성장 데미지 +0.8%",
+    "effect_20": "모든 용병의 성장 데미지 +4.8%",
+    "effect_0_g": "",
+    "effect_20_g": "",
+    "rank": 574,
+    "specializedHero": [
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1
+    ],
+    "specializedEffect": 0.0,
+    "isAvailableG": false,
+    "cantPowerUp": false,
+    "specialized_names": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "apkSpecializedEffect": 0.0,
+    "effect_0_value": 0.8,
+    "effect_20_value": 4.8,
+    "coefficient_0": 0.008,
+    "coefficient_20": 0.048,
+    "effect_unit": "%",
+    "effect_20_source": "apk_game_data",
+    "can_enhance": true,
+    "specializedHeroes": [],
+    "image": "images/equip-icon/573.png",
+    "effectCode": {
+      "namespace": "equipment_mainType",
+      "type_code": 1012,
+      "effect_key": "equipment_mainType:1012",
+      "status": "apk_game_data"
+    },
+    "addedIn": "1903"
   }
 ]

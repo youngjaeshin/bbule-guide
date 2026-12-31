@@ -175,6 +175,9 @@ def main():
                     entry["set"] = set_rec["set"]
                 if set_rec.get("opt2"):
                     entry["opt2"] = set_rec["opt2"]
+                for field in ("opt3", "fixed"):
+                    if set_rec.get(field):
+                        entry[field] = set_rec[field]
         result.append(entry)
 
     with open(OUTPUT_JSON, "w", encoding="utf-8") as f:

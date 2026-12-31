@@ -22,7 +22,7 @@
     const DATA = await response.json();
     root.innerHTML = /* HTML */ `<div class="heading">
         <h1>몬스터</h1>
-        <span class="source">몬스터 자료 v.1890 TEST_6 · 2026년 11월 23일</span>
+        <span class="source">몬스터 자료 v.1903 · 난이도 수치 v.1890 TEST_6</span>
       </div>
       <nav class="tabs" role="tablist" aria-label="몬스터 정보">
         <button role="tab" data-view="regions" aria-selected="true">
@@ -95,11 +95,11 @@
       <details class="source-details">
         <summary>분석 기준과 자료</summary>
         <p>
-          몬스터 자료는 v.1890 TEST_6의 APK 코드와 원본 데이터를 기준으로
+          몬스터 이름·저항·출현층은 v.1903, 난이도별 수치는 v.1890 TEST_6 게임 데이터를 기준으로
           정리했습니다.
         </p>
         <p>
-          일반 387개·보스 109개 원본 항목을 사용합니다. 실제 단말 화면 전수
+          일반 400개·보스 109개 원본 항목을 사용합니다. 실제 단말 화면 전수
           대조와 무작위 발생 빈도 측정은 추가 확인 항목입니다.
         </p>
         <a href="data_monsters.json" download>몬스터 자료 받기</a>

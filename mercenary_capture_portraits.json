@@ -544,7 +544,7 @@
     "sha256": "f885e4cfbd4ec185fc122391146a6fe7cdf2c4ad5a2b4799f37e2f565854409e"
   },
   {
-    "key": "D/그린윙",
+    "key": "D/더스크윙",
     "portrait": "codex20261101_D_그린윙.png",
     "source": "output/mercenary_codex_capture/20261101/images/D/D_그린윙_784549cb46_card.png",
     "source_sha256": "bb4037c38edad430b1bb1ea930297553ac2a69a7c7cbc8ed765ddcafa3e01159",
@@ -2091,7 +2091,7 @@
     "sha256": "034961e34366eca16e0f3819bf618437501cc0f968b8396c0d8740b669b00a48"
   },
   {
-    "key": "B/무스콜리",
+    "key": "B/리토스",
     "portrait": "codex20261101_B_무스콜리.png",
     "source": "output/mercenary_codex_capture/20261101/images/B/B_무스콜리_9f77d0d967_card.png",
     "source_sha256": "761da78408e8a92c56167995612960755f3854e63e9a2125c604f071ddb0f1ed",

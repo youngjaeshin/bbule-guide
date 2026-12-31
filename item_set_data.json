@@ -1,6 +1,6 @@
 {
- "_source": "game data 1890. set = item set membership; opt2 = second option (0-enh value v0, 20-enh v20 = v0 x 6 unless noEnh). Set options apply only when the mercenary equips setNeed or more items of the same set (the item itself counts); need counts are taken from game code.",
- "gameVersion": "1890",
+ "_source": "game data 1903. set = item set membership; opt2 = second option (0-enh value v0, 20-enh v20 = v0 x 6 unless noEnh). Set options apply only when the mercenary equips setNeed or more items of the same set (the item itself counts); need counts are taken from game code.",
+ "gameVersion": "1903",
  "sets": [
   {
    "key": "10th",
@@ -63,6 +63,10 @@
    "name": "아리만"
   },
   {
+   "key": "Angel",
+   "name": "아리엘"
+  },
+  {
    "key": "Soul",
    "name": "영혼"
   },
@@ -73,6 +77,10 @@
   {
    "key": "Creation",
    "name": "창조"
+  },
+  {
+   "key": "Chess",
+   "name": "체스"
   },
   {
    "key": "Newbie",
@@ -571,6 +579,50 @@
    "grade": "X"
   },
   {
+   "set": "아리엘",
+   "n": 2,
+   "what": "적들의 방어막 효과 감소",
+   "v0": 0.6,
+   "pct": true,
+   "noEnh": false,
+   "item": "아리엘 엔젤릭 윙",
+   "itemIndex": 568,
+   "grade": "★"
+  },
+  {
+   "set": "아리엘",
+   "n": 3,
+   "what": "적들의 피해 면제 효과 감소",
+   "v0": 0.6,
+   "pct": true,
+   "noEnh": false,
+   "item": "아리엘 셀레스티얼 아머",
+   "itemIndex": 567,
+   "grade": "★"
+  },
+  {
+   "set": "아리엘",
+   "n": 4,
+   "what": "모든 용병의 기적 배수",
+   "v0": 0.09,
+   "pct": false,
+   "noEnh": false,
+   "item": "아리엘 디바인 헤일로",
+   "itemIndex": 566,
+   "grade": "★"
+  },
+  {
+   "set": "아리엘",
+   "n": 4,
+   "what": "모든 용병의 기적 확률",
+   "v0": 0.3,
+   "pct": true,
+   "noEnh": false,
+   "item": "아리엘 홀리 소드",
+   "itemIndex": 565,
+   "grade": "★"
+  },
+  {
    "set": "영혼",
    "n": 3,
    "what": "모든 용병의 클릭 데미지",
@@ -624,6 +676,28 @@
    "item": "창조의 모자",
    "itemIndex": 258,
    "grade": "X"
+  },
+  {
+   "set": "체스",
+   "n": 3,
+   "what": "모든 용병의 성장 데미지",
+   "v0": 0.2,
+   "pct": true,
+   "noEnh": false,
+   "item": "고고한 퀸",
+   "itemIndex": 572,
+   "grade": "X"
+  },
+  {
+   "set": "체스",
+   "n": 4,
+   "what": "모든 용병의 성장 데미지",
+   "v0": 0.3,
+   "pct": true,
+   "noEnh": false,
+   "item": "위대한 킹",
+   "itemIndex": 573,
+   "grade": "H"
   },
   {
    "set": "초보자",
@@ -3525,6 +3599,174 @@
     "text": "초보자템 5개 이상 장착 시 최종 데미지 +25%",
     "v20": 25.0,
     "noEnh": true
+   }
+  },
+  "565": {
+   "name": "아리엘 홀리 소드",
+   "grade": "★",
+   "set": "아리엘",
+   "opt2": {
+    "code": 1018,
+    "v0": 0.4,
+    "pct": true,
+    "text": "모든 용병의 강타 배수 증폭 +0.4%",
+    "v20": 2.4
+   },
+   "opt3": {
+    "code": 5067,
+    "setNeed": 4,
+    "what": "모든 용병의 기적 확률",
+    "v0": 0.3,
+    "pct": true,
+    "v20": 1.8,
+    "text": "아리엘템 4개 이상 장착 시 모든 용병의 기적 확률 +0.3%"
+   },
+   "fixed": [
+    "최종 데미지 +18%",
+    "공격 속도 +6%",
+    "공격 무효화 관통 +0.6%"
+   ]
+  },
+  "566": {
+   "name": "아리엘 디바인 헤일로",
+   "grade": "★",
+   "set": "아리엘",
+   "opt2": {
+    "code": 1083,
+    "v0": 0.3,
+    "pct": true,
+    "text": "모든 용병의 추가 클릭 데미지 증폭 +0.3%",
+    "v20": 1.8
+   },
+   "opt3": {
+    "code": 5068,
+    "setNeed": 4,
+    "what": "모든 용병의 기적 배수",
+    "v0": 0.09,
+    "pct": false,
+    "v20": 0.54,
+    "text": "아리엘템 4개 이상 장착 시 모든 용병의 기적 배수 +0.09"
+   },
+   "fixed": [
+    "최종 데미지 +18%",
+    "공격 속도 +6%",
+    "적들의 회피 확률 감소 +0.6%"
+   ]
+  },
+  "567": {
+   "name": "아리엘 셀레스티얼 아머",
+   "grade": "★",
+   "set": "아리엘",
+   "opt2": {
+    "code": 1028,
+    "v0": 1.0,
+    "pct": true,
+    "text": "뿔레 입자 획득 확률 +1%",
+    "v20": 6.0
+   },
+   "opt3": {
+    "code": 5069,
+    "setNeed": 3,
+    "what": "적들의 피해 면제 효과 감소",
+    "v0": 0.6,
+    "pct": true,
+    "v20": 3.6,
+    "text": "아리엘템 3개 이상 장착 시 적들의 피해 면제 효과 감소 +0.6%"
+   },
+   "fixed": [
+    "최종 데미지 +18%",
+    "공격 속도 +6%",
+    "모든 용병의 공포 극복 확률 +0.6%"
+   ]
+  },
+  "568": {
+   "name": "아리엘 엔젤릭 윙",
+   "grade": "★",
+   "set": "아리엘",
+   "opt2": {
+    "code": 1224,
+    "v0": 1.0,
+    "pct": true,
+    "text": "뿔레 코어 획득 확률 +1%",
+    "v20": 6.0
+   },
+   "opt3": {
+    "code": 5070,
+    "setNeed": 2,
+    "what": "적들의 방어막 효과 감소",
+    "v0": 0.6,
+    "pct": true,
+    "v20": 3.6,
+    "text": "아리엘템 2개 이상 장착 시 적들의 방어막 효과 감소 +0.6%"
+   },
+   "fixed": [
+    "최종 데미지 +18%",
+    "공격 속도 +6%",
+    "적들의 흡수 확률 감소 +0.6%"
+   ]
+  },
+  "569": {
+   "name": "인내의 폰",
+   "grade": "A",
+   "set": "체스",
+   "opt2": {
+    "code": 1011,
+    "v0": 5.0,
+    "pct": true,
+    "text": "성장 데미지 +5%",
+    "v20": 30.0
+   }
+  },
+  "570": {
+   "name": "용감한 나이트",
+   "grade": "S",
+   "set": "체스",
+   "opt2": {
+    "code": 79,
+    "v0": 10.0,
+    "pct": false,
+    "text": "성장 데미지 +10",
+    "v20": 60.0
+   }
+  },
+  "571": {
+   "name": "굳건한 룩",
+   "grade": "G",
+   "set": "체스",
+   "opt2": {
+    "code": 1011,
+    "v0": 6.0,
+    "pct": true,
+    "text": "성장 데미지 +6%",
+    "v20": 36.0
+   }
+  },
+  "572": {
+   "name": "고고한 퀸",
+   "grade": "X",
+   "set": "체스",
+   "opt2": {
+    "code": 5071,
+    "setNeed": 3,
+    "what": "모든 용병의 성장 데미지",
+    "v0": 0.2,
+    "pct": true,
+    "text": "체스템 3개 이상 장착 시 모든 용병의 성장 데미지 +0.2%",
+    "v20": 1.2
+   }
+  },
+  "573": {
+   "name": "위대한 킹",
+   "grade": "H",
+   "set": "체스",
+   "opt2": {
+    "code": 5072,
+    "setNeed": 4,
+    "what": "모든 용병의 성장 데미지",
+    "v0": 0.3,
+    "pct": true,
+    "text": "체스템 4개 이상 장착 시 모든 용병의 성장 데미지 +0.3%",
+    "v20": 1.8
    }
   }
  }
